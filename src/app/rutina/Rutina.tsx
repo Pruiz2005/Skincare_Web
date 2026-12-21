@@ -5,6 +5,7 @@ import { useMemo, useState, useSyncExternalStore } from "react";
 import { PasoCard } from "@/components/rutina/PasoCard";
 import { ETIQUETA_MOMENTO, formatearEuros } from "@/lib/dominio/etiquetas";
 import type { Perfil } from "@/lib/dominio/perfil";
+import type { Producto } from "@/lib/dominio/producto";
 import type { Regla } from "@/lib/dominio/regla";
 import { pasosDelMomento, type Momento, type OpcionProducto, type PasoConProductos } from "@/lib/dominio/rutina";
 import { generarRutina } from "@/lib/motor/generar-rutina";
@@ -22,7 +23,7 @@ function elegidoPara(item: PasoConProductos, elecciones: Readonly<Record<string,
   return [item.recomendado, ...item.alternativas].find((o) => o?.producto.id === id) ?? item.recomendado;
 }
 
-export function Rutina() {
+export function Rutina({ productos }: { productos: readonly Producto[] }) {
   const texto = useSyncExternalStore(suscribirPerfil, leerPerfilGuardado, () => null);
   const perfil = useMemo(() => perfilDesdeTexto(texto), [texto]);
 
@@ -38,11 +39,11 @@ export function Rutina() {
     );
   }
   // La key reinicia las elecciones de producto cuando cambia el presupuesto.
-  return <RutinaParaPerfil key={String(perfil.presupuestoMaximo)} perfil={perfil} />;
+  return <RutinaParaPerfil key={String(perfil.presupuestoMaximo)} perfil={perfil} productos={productos} />;
 }
 
-function RutinaParaPerfil({ perfil }: { perfil: Perfil }) {
-  const rutina = useMemo(() => generarRutina(perfil), [perfil]);
+function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: readonly Producto[] }) {
+  const rutina = useMemo(() => generarRutina(perfil, productos), [perfil, productos]);
   const [elecciones, setElecciones] = useState<Record<string, string>>({});
   const [presupuestoLibre, setPresupuestoLibre] = useState("");
 

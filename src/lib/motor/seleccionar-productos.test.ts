@@ -149,12 +149,12 @@ describe("generarRutina con el catálogo real", () => {
   ];
 
   it.each(perfiles.map((p, i) => [i, p] as const))("perfil %i: cada paso tiene un producto recomendado", (_i, perfil) => {
-    const rutina = generarRutina(perfil);
+    const rutina = generarRutina(perfil, PRODUCTOS);
     for (const p of rutina.pasos) expect(p.recomendado, `paso ${p.paso.id}`).not.toBeNull();
   });
 
   it("el embarazo nunca recibe productos con retinoides", () => {
-    const rutina = generarRutina({ ...BASE, embarazoOLactancia: true, problemas: ["arrugas", "acne"] });
+    const rutina = generarRutina({ ...BASE, embarazoOLactancia: true, problemas: ["arrugas", "acne"] }, PRODUCTOS);
     const todos = rutina.pasos.flatMap((p) => [p.recomendado, ...p.alternativas]).filter((o) => o !== null);
     expect(todos.some((o) => o.producto.ingredientesClave.includes("retinoide"))).toBe(false);
   });
@@ -165,13 +165,13 @@ describe("generarRutina con el catálogo real", () => {
       tipoPiel: "mixta",
       problemas: ["manchas", "arrugas", "acne"],
       presupuestoMaximo: presupuesto,
-    });
+    }, PRODUCTOS);
     expect(rutina.coste.total).toBeLessThanOrEqual(presupuesto);
     expect(rutina.coste.excedePresupuesto).toBe(false);
   });
 
   it("un presupuesto imposible conserva los pasos esenciales y lo avisa", () => {
-    const rutina = generarRutina({ ...BASE, presupuestoMaximo: 3 });
+    const rutina = generarRutina({ ...BASE, presupuestoMaximo: 3 }, PRODUCTOS);
     expect(rutina.pasos.map((p) => p.paso.id)).toEqual(expect.arrayContaining(["fotoprotector", "hidratante", "limpiador"]));
     expect(rutina.coste.excedePresupuesto).toBe(true);
     expect(rutina.avisos.some((a) => a.regla === "presupuesto")).toBe(true);
@@ -179,14 +179,14 @@ describe("generarRutina con el catálogo real", () => {
 
   it("más presupuesto nunca da menos pasos", () => {
     const perfil = { ...BASE, problemas: ["manchas", "arrugas", "textura"] as const };
-    const pasos = [25, 50, 100, null].map((presupuestoMaximo) => generarRutina({ ...perfil, presupuestoMaximo }).pasos.length);
+    const pasos = [25, 50, 100, null].map((presupuestoMaximo) => generarRutina({ ...perfil, presupuestoMaximo }, PRODUCTOS).pasos.length);
     for (let i = 1; i < pasos.length; i++) expect(pasos[i]).toBeGreaterThanOrEqual(pasos[i - 1] ?? 0);
   });
 
   it("todos los productos del catálogo son alcanzables por algún paso", () => {
     // Detecta productos huérfanos (categorías o ingredientes que ninguna regla pide).
     const categoriasUsadas = new Set(
-      perfiles.flatMap((p) => generarRutina(p).pasos.map((x) => x.paso.categoria)),
+      perfiles.flatMap((p) => generarRutina(p, PRODUCTOS).pasos.map((x) => x.paso.categoria)),
     );
     for (const p of PRODUCTOS) expect(categoriasUsadas.has(p.categoria), p.id).toBe(true);
   });

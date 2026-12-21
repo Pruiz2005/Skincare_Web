@@ -1,4 +1,3 @@
-import { PRODUCTOS } from "@/data/productos";
 import type { Perfil } from "@/lib/dominio/perfil";
 import type { Producto } from "@/lib/dominio/producto";
 import type { Regla } from "@/lib/dominio/regla";
@@ -9,15 +8,15 @@ import { seleccionarProductos } from "./seleccionar-productos";
 
 /**
  * Punto de entrada del motor: perfil → rutina con productos.
- * Es una función pura (sin React ni estado), así se puede probar y, más
- * adelante, ejecutar en el servidor o con datos de Supabase.
+ * Es una función pura (sin React ni estado), así se puede probar y ejecutar
+ * con cualquier catálogo: el de Supabase o el del archivo.
  */
 export function generarRutina(
   perfil: Perfil,
-  opciones: { reglas?: readonly Regla[]; productos?: readonly Producto[] } = {},
+  productos: readonly Producto[],
+  opciones: { reglas?: readonly Regla[] } = {},
 ): Rutina {
   const reglas = opciones.reglas ?? REGLAS;
-  const productos = opciones.productos ?? PRODUCTOS;
 
   const r = aplicarReglas(perfil, reglas);
   const seleccion = seleccionarProductos(

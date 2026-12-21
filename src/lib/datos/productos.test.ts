@@ -113,7 +113,7 @@ describe("catalogoDesdeFilas", () => {
               experienciaActivos: "algo",
               presupuestoMaximo,
             };
-            expect(generarRutina(perfil, { productos: desdeBd })).toEqual(generarRutina(perfil, { productos: PRODUCTOS }));
+            expect(generarRutina(perfil, desdeBd)).toEqual(generarRutina(perfil, PRODUCTOS));
           }
         }
       }
