@@ -21,6 +21,7 @@ def test_lee_los_datos_de_un_ensayo() -> None:
     a = por_pmid()["27874885"]
     assert "azelaic" in a.titulo.lower()
     assert a.anio == 2016
+    assert a.autores.endswith(" et al.")
     assert a.doi is None  # en PubMed no consta: el DOI es opcional
     assert "Randomized Controlled Trial" in a.tipos
     assert a.idiomas == ("eng",)
@@ -63,6 +64,7 @@ ARTICULO_SIMPLE = """<Article>
     <AbstractText Label="OBJETIVO">Medir.</AbstractText>
     <AbstractText Label="RESULTADOS">Mejora.</AbstractText>
   </Abstract>
+  <AuthorList><Author><CollectiveName>Grupo de Acné</CollectiveName></Author></AuthorList>
   <ELocationID EIdType="doi">10.1/abc</ELocationID>
   <PublicationTypeList><PublicationType UI="D016428">Journal Article</PublicationType></PublicationTypeList>
 </Article>"""
@@ -71,6 +73,7 @@ ARTICULO_SIMPLE = """<Article>
 def test_casos_que_no_estan_en_la_muestra() -> None:
     [a] = leer_articulos(xml(ARTICULO_SIMPLE))  # el libro se ignora
     assert a.titulo == "Efecto del retinol tópico"
+    assert a.autores == "Grupo de Acné"  # autor colectivo y único: sin "et al."
     assert a.anio == 2019  # sacado de MedlineDate
     assert a.revista == "Revista larga"  # sin abreviatura ISO
     assert a.doi == "10.1/abc"  # desde ELocationID

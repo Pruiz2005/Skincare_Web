@@ -15,6 +15,7 @@ def entrada(pmid: str, tipo: TipoEstudio, nivel: Nivel, anio: int, consultas: tu
     return Entrada(
         pmid=pmid,
         titulo=f"Artículo {pmid}",
+        autores="Pérez A",
         revista="J Dermatol",
         anio=anio,
         doi=None,

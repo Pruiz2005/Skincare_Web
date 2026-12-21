@@ -38,6 +38,7 @@ class Revision:
 class Entrada:
     pmid: str
     titulo: str
+    autores: str
     revista: str
     anio: int | None
     doi: str | None
@@ -64,6 +65,7 @@ def entrada_desde_articulo(articulo: Articulo, consultas: tuple[str, ...], hoy: 
     return Entrada(
         pmid=articulo.pmid,
         titulo=articulo.titulo,
+        autores=articulo.autores,
         revista=articulo.revista,
         anio=articulo.anio,
         doi=articulo.doi,
@@ -148,6 +150,7 @@ def _entrada(pmid: str, datos: object) -> Entrada:
     return Entrada(
         pmid=pmid,
         titulo=_campo(datos, "titulo", str, pmid),
+        autores=_campo(datos, "autores", str, pmid),
         revista=_campo(datos, "revista", str, pmid),
         anio=_opcional(datos, "anio", int, pmid),
         doi=_opcional(datos, "doi", str, pmid),

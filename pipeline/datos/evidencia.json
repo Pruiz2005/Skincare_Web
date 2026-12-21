@@ -4,6 +4,7 @@
     "2022087": {
       "pmid": "2022087",
       "titulo": "Eye cosmetics.",
+      "autores": "Draelos ZK",
       "revista": "Dermatol Clin",
       "anio": 1991,
       "doi": null,
@@ -31,6 +32,7 @@
     "2138180": {
       "pmid": "2138180",
       "titulo": "A clinical trial comparing the safety and efficacy of a topical erythromycin-zinc formulation with a topical clindamycin formulation.",
+      "autores": "Schachner L et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 1990,
       "doi": "10.1016/0190-9622(90)70069-t",
@@ -61,6 +63,7 @@
     "2186791": {
       "pmid": "2186791",
       "titulo": "Topical tretinoin: its use in daily practice to reverse photoageing.",
+      "autores": "Goldfarb MT et al.",
       "revista": "Br J Dermatol",
       "anio": 1990,
       "doi": "10.1111/j.1365-2133.1990.tb16131.x",
@@ -90,6 +93,7 @@
     "2529576": {
       "pmid": "2529576",
       "titulo": "Acne vulgaris.",
+      "autores": "Wilson BB",
       "revista": "Prim Care",
       "anio": 1989,
       "doi": null,
@@ -117,6 +121,7 @@
     "3884673": {
       "pmid": "3884673",
       "titulo": "Perfume dermatitis.",
+      "autores": "Larsen WG",
       "revista": "J Am Acad Dermatol",
       "anio": 1985,
       "doi": "10.1016/s0190-9622(85)70001-1",
@@ -144,6 +149,7 @@
     "6234335": {
       "pmid": "6234335",
       "titulo": "Acne treatment with topical erythromycin and zinc: effect of Propionibacterium acnes and free fatty acid composition.",
+      "autores": "Strauss JS et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 1984,
       "doi": "10.1016/s0190-9622(84)70139-3",
@@ -172,6 +178,7 @@
     "7657446": {
       "pmid": "7657446",
       "titulo": "Topical nicotinamide compared with clindamycin gel in the treatment of inflammatory acne vulgaris.",
+      "autores": "Shalita AR et al.",
       "revista": "Int J Dermatol",
       "anio": 1995,
       "doi": "10.1111/j.1365-4362.1995.tb04449.x",
@@ -203,6 +210,7 @@
     "8751022": {
       "pmid": "8751022",
       "titulo": "A double-blind controlled evaluation of the sebosuppressive activity of topical erythromycin-zinc complex.",
+      "autores": "Piérard-Franchimont C et al.",
       "revista": "Eur J Clin Pharmacol",
       "anio": 1995,
       "doi": "10.1007/BF00192359",
@@ -231,6 +239,7 @@
     "9035704": {
       "pmid": "9035704",
       "titulo": "Oral retinoids--efficacy and toxicity in psoriasis.",
+      "autores": "Gollnick HP",
       "revista": "Br J Dermatol",
       "anio": 1996,
       "doi": "10.1111/j.1365-2133.1996.tb15661.x",
@@ -258,6 +267,7 @@
     "9204089": {
       "pmid": "9204089",
       "titulo": "Adapalene 0.1% gel is better tolerated than tretinoin 0.025% gel in acne patients.",
+      "autores": "Clucas A et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 1997,
       "doi": "10.1016/s0190-9622(97)70054-9",
@@ -288,6 +298,7 @@
     "9522243": {
       "pmid": "9522243",
       "titulo": "Topical isotretinoin vs. topical retinoic acid in the treatment of acne vulgaris.",
+      "autores": "Domínguez J et al.",
       "revista": "Int J Dermatol",
       "anio": 1998,
       "doi": "10.1046/j.1365-4362.1998.00254.x",
@@ -317,6 +328,7 @@
     "9585866": {
       "pmid": "9585866",
       "titulo": "Tazarotene.",
+      "autores": "Foster RH et al.",
       "revista": "Drugs",
       "anio": 1998,
       "doi": "10.2165/00003495-199855050-00008",
@@ -344,6 +356,7 @@
     "9891904": {
       "pmid": "9891904",
       "titulo": "Transdermal absorption of topical anti-acne agents in man; review of clinical pharmacokinetic data.",
+      "autores": "van Hoogdalem EJ",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 1998,
       "doi": "10.1111/j.1468-3083.1998.tb00902.x",
@@ -371,6 +384,7 @@
     "10026402": {
       "pmid": "10026402",
       "titulo": "Effect of topical antioxidants on UV-induced erythema formation when administered after exposure.",
+      "autores": "Dreher F et al.",
       "revista": "Dermatology",
       "anio": 1999,
       "doi": "10.1159/000018064",
@@ -400,6 +414,7 @@
     "10598761": {
       "pmid": "10598761",
       "titulo": "Stinging and rosacea.",
+      "autores": "Lonne-Rahm SB et al.",
       "revista": "Acta Derm Venereol",
       "anio": 1999,
       "doi": "10.1080/000155599750009915",
@@ -429,6 +444,7 @@
     "10728136": {
       "pmid": "10728136",
       "titulo": "Topical therapy for acne vulgaris. How do you choose the best drug for each patient?",
+      "autores": "Johnson BA et al.",
       "revista": "Postgrad Med",
       "anio": 2000,
       "doi": "10.3810/pgm.2000.03.945",
@@ -456,6 +472,7 @@
     "11059364": {
       "pmid": "11059364",
       "titulo": "Modern skin cleansers.",
+      "autores": "Ertel K",
       "revista": "Dermatol Clin",
       "anio": 2000,
       "doi": "10.1016/s0733-8635(05)70207-2",
@@ -483,6 +500,7 @@
     "11705089": {
       "pmid": "11705089",
       "titulo": "Photoprotection by sunscreens.",
+      "autores": "Scherschun L et al.",
       "revista": "Am J Clin Dermatol",
       "anio": 2001,
       "doi": "10.2165/00128071-200102030-00001",
@@ -510,6 +528,7 @@
     "12100180": {
       "pmid": "12100180",
       "titulo": "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer.",
+      "autores": "Hakozaki T et al.",
       "revista": "Br J Dermatol",
       "anio": 2002,
       "doi": "10.1046/j.1365-2133.2002.04834.x",
@@ -539,6 +558,7 @@
     "12218915": {
       "pmid": "12218915",
       "titulo": "[Doxycycline].",
+      "autores": "Bonnetblanc JM",
       "revista": "Ann Dermatol Venereol",
       "anio": 2002,
       "doi": null,
@@ -567,6 +587,7 @@
     "12553851": {
       "pmid": "12553851",
       "titulo": "Ceramides and skin function.",
+      "autores": "Coderch L et al.",
       "revista": "Am J Clin Dermatol",
       "anio": 2003,
       "doi": "10.2165/00128071-200304020-00004",
@@ -594,6 +615,7 @@
     "12627995": {
       "pmid": "12627995",
       "titulo": "Optimizing treatment with topical tazarotene.",
+      "autores": "Guenther LC",
       "revista": "Am J Clin Dermatol",
       "anio": 2003,
       "doi": "10.2165/00128071-200304030-00006",
@@ -622,6 +644,7 @@
     "12821280": {
       "pmid": "12821280",
       "titulo": "UV-induced skin damage.",
+      "autores": "Ichihashi M et al.",
       "revista": "Toxicology",
       "anio": 2003,
       "doi": "10.1016/s0300-483x(03)00150-1",
@@ -649,6 +672,7 @@
     "12823436": {
       "pmid": "12823436",
       "titulo": "Topical ascorbic acid on photoaged skin. Clinical, topographical and ultrastructural evaluation: double-blind study vs. placebo.",
+      "autores": "Humbert PG et al.",
       "revista": "Exp Dermatol",
       "anio": 2003,
       "doi": "10.1034/j.1600-0625.2003.00008.x",
@@ -677,6 +701,7 @@
     "14572299": {
       "pmid": "14572299",
       "titulo": "Role of topical emollients and moisturizers in the treatment of dry skin barrier disorders.",
+      "autores": "Lodén M",
       "revista": "Am J Clin Dermatol",
       "anio": 2003,
       "doi": "10.2165/00128071-200304110-00005",
@@ -707,6 +732,7 @@
     "14704335": {
       "pmid": "14704335",
       "titulo": "Retinoyl beta-glucuronide: a biologically active interesting retinoid.",
+      "autores": "Barua AB et al.",
       "revista": "J Nutr",
       "anio": 2004,
       "doi": "10.1093/jn/134.1.286S",
@@ -736,6 +762,7 @@
     "14728695": {
       "pmid": "14728695",
       "titulo": "Cleansing without compromise: the impact of cleansers on the skin barrier and the technology of mild cleansing.",
+      "autores": "Ananthapadmanabhan KP et al.",
       "revista": "Dermatol Ther",
       "anio": 2004,
       "doi": "10.1111/j.1396-0296.2004.04s1002.x",
@@ -763,6 +790,7 @@
     "14974010": {
       "pmid": "14974010",
       "titulo": "Interventions for rosacea.",
+      "autores": "van Zuuren EJ et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2004,
       "doi": "10.1002/14651858.CD003262.pub2",
@@ -791,6 +819,7 @@
     "15109272": {
       "pmid": "15109272",
       "titulo": "Topical antibacterial treatments for acne vulgaris : comparative review and guide to selection.",
+      "autores": "Tan HH",
       "revista": "Am J Clin Dermatol",
       "anio": 2004,
       "doi": "10.2165/00128071-200405020-00002",
@@ -819,6 +848,7 @@
     "15507111": {
       "pmid": "15507111",
       "titulo": "Skin aging and sex hormones in women -- clinical perspectives for intervention by hormone replacement therapy.",
+      "autores": "Sator PG et al.",
       "revista": "Exp Dermatol",
       "anio": 2004,
       "doi": "10.1111/j.1600-0625.2004.00259.x",
@@ -846,6 +876,7 @@
     "15724091": {
       "pmid": "15724091",
       "titulo": "Rosacea: an update.",
+      "autores": "Buechner SA",
       "revista": "Dermatology",
       "anio": 2005,
       "doi": "10.1159/000082564",
@@ -873,6 +904,7 @@
     "15810804": {
       "pmid": "15810804",
       "titulo": "Evidence-based dermatology.",
+      "autores": "Margolis DJ",
       "revista": "Cutis",
       "anio": 2005,
       "doi": null,
@@ -900,6 +932,7 @@
     "16034895": {
       "pmid": "16034895",
       "titulo": "Interventions for rosacea.",
+      "autores": "van Zuuren EJ et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2005,
       "doi": "10.1002/14651858.CD003262.pub3",
@@ -928,6 +961,7 @@
     "16243460": {
       "pmid": "16243460",
       "titulo": "Repeated topical treatment, in contrast to single oral doses, with Vitamin A-containing preparations does not affect plasma concentrations of retinol, retinyl esters or retinoic acids in female subjects of child-bearing age.",
+      "autores": "Nohynek GJ et al.",
       "revista": "Toxicol Lett",
       "anio": 2006,
       "doi": "10.1016/j.toxlet.2005.09.029",
@@ -957,6 +991,7 @@
     "16766489": {
       "pmid": "16766489",
       "titulo": "The effect of 2% niacinamide on facial sebum production.",
+      "autores": "Draelos ZD et al.",
       "revista": "J Cosmet Laser Ther",
       "anio": 2006,
       "doi": "10.1080/14764170600717704",
@@ -986,6 +1021,7 @@
     "16778460": {
       "pmid": "16778460",
       "titulo": "'Keratolytic' properties of benzoyl peroxide and retinoic acid resemble salicylic acid in man.",
+      "autores": "Waller JM et al.",
       "revista": "Skin Pharmacol Physiol",
       "anio": 2006,
       "doi": "10.1159/000093984",
@@ -1013,6 +1049,7 @@
     "16864974": {
       "pmid": "16864974",
       "titulo": "The pH of the skin surface and its impact on the barrier function.",
+      "autores": "Schmid-Wendtner MH et al.",
       "revista": "Skin Pharmacol Physiol",
       "anio": 2006,
       "doi": "10.1159/000094670",
@@ -1040,6 +1077,7 @@
     "17014485": {
       "pmid": "17014485",
       "titulo": "The use of retinoids in the treatment of photoaging.",
+      "autores": "Singh M et al.",
       "revista": "Dermatol Ther",
       "anio": 2006,
       "doi": "10.1111/j.1529-8019.2006.00087.x",
@@ -1067,6 +1105,7 @@
     "17298101": {
       "pmid": "17298101",
       "titulo": "Acquired palmoplantar keratoderma.",
+      "autores": "Patel S et al.",
       "revista": "Am J Clin Dermatol",
       "anio": 2007,
       "doi": "10.2165/00128071-200708010-00001",
@@ -1094,6 +1133,7 @@
     "17326003": {
       "pmid": "17326003",
       "titulo": "Vitamins as hormones.",
+      "autores": "Reichrath J et al.",
       "revista": "Horm Metab Res",
       "anio": 2007,
       "doi": "10.1055/s-2007-958715",
@@ -1121,6 +1161,7 @@
     "17515510": {
       "pmid": "17515510",
       "titulo": "Improvement of naturally aged skin with vitamin A (retinol).",
+      "autores": "Kafi R et al.",
       "revista": "Arch Dermatol",
       "anio": 2007,
       "doi": "10.1001/archderm.143.5.606",
@@ -1150,6 +1191,7 @@
     "17872588": {
       "pmid": "17872588",
       "titulo": "Thematic review series: skin lipids. The role of epidermal lipids in cutaneous permeability barrier homeostasis.",
+      "autores": "Feingold KR",
       "revista": "J Lipid Res",
       "anio": 2007,
       "doi": "10.1194/jlr.R700013-JLR200",
@@ -1179,6 +1221,7 @@
     "18046911": {
       "pmid": "18046911",
       "titulo": "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety.",
+      "autores": "Mukherjee S et al.",
       "revista": "Clin Interv Aging",
       "anio": 2006,
       "doi": "10.2147/ciia.2006.1.4.327",
@@ -1207,6 +1250,7 @@
     "18377339": {
       "pmid": "18377339",
       "titulo": "Pharmacotherapy of acne.",
+      "autores": "Degitz K et al.",
       "revista": "Expert Opin Pharmacother",
       "anio": 2008,
       "doi": "10.1517/14656566.9.6.955",
@@ -1235,6 +1279,7 @@
     "18490597": {
       "pmid": "18490597",
       "titulo": "Looking older: fibroblast collapse and therapeutic implications.",
+      "autores": "Fisher GJ et al.",
       "revista": "Arch Dermatol",
       "anio": 2008,
       "doi": "10.1001/archderm.144.5.666",
@@ -1263,6 +1308,7 @@
     "18561584": {
       "pmid": "18561584",
       "titulo": "Azelaic acid 15% gel once daily versus twice daily in papulopustular rosacea.",
+      "autores": "Thiboutot DM et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2008,
       "doi": null,
@@ -1292,6 +1338,7 @@
     "18709289": {
       "pmid": "18709289",
       "titulo": "Skin aging.",
+      "autores": "Puizina-Ivić N",
       "revista": "Acta Dermatovenerol Alp Pannonica Adriat",
       "anio": 2008,
       "doi": null,
@@ -1319,6 +1366,7 @@
     "18786494": {
       "pmid": "18786494",
       "titulo": "Effective over-the-counter acne treatments.",
+      "autores": "Bowe WP et al.",
       "revista": "Semin Cutan Med Surg",
       "anio": 2008,
       "doi": "10.1016/j.sder.2008.07.004",
@@ -1346,6 +1394,7 @@
     "19082228": {
       "pmid": "19082228",
       "titulo": "Topical therapy of acne vulgaris using 2% tea lotion in comparison with 5% zinc sulphate solution.",
+      "autores": "Sharquie KE et al.",
       "revista": "Saudi Med J",
       "anio": 2008,
       "doi": null,
@@ -1374,6 +1423,7 @@
     "19137128": {
       "pmid": "19137128",
       "titulo": "Epiceram for the treatment of atopic dermatitis.",
+      "autores": "Madaan A",
       "revista": "Drugs Today (Barc)",
       "anio": 2008,
       "doi": "10.1358/dot.2008.44.10.1276838",
@@ -1401,6 +1451,7 @@
     "19287262": {
       "pmid": "19287262",
       "titulo": "Nursing interventions to reduce the risk of catheter-associated urinary tract infection: part 2: staff education, monitoring, and care techniques.",
+      "autores": "Willson M et al.",
       "revista": "J Wound Ostomy Continence Nurs",
       "anio": 2009,
       "doi": "10.1097/01.WON.0000347655.56851.04",
@@ -1428,6 +1479,7 @@
     "19445782": {
       "pmid": "19445782",
       "titulo": "Wrinkles.",
+      "autores": "Manríquez JJ et al.",
       "revista": "BMJ Clin Evid",
       "anio": 2008,
       "doi": null,
@@ -1455,6 +1507,7 @@
     "19450306": {
       "pmid": "19450306",
       "titulo": "Acne vulgaris.",
+      "autores": "Purdy S et al.",
       "revista": "BMJ Clin Evid",
       "anio": 2008,
       "doi": null,
@@ -1484,6 +1537,7 @@
     "19746672": {
       "pmid": "19746672",
       "titulo": "Clinical role and application of superficial chemical peels in today's practice.",
+      "autores": "Berson DS et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2009,
       "doi": null,
@@ -1512,6 +1566,7 @@
     "19772370": {
       "pmid": "19772370",
       "titulo": "Emerging drugs for acne.",
+      "autores": "James KA et al.",
       "revista": "Expert Opin Emerg Drugs",
       "anio": 2009,
       "doi": "10.1517/14728210903251690",
@@ -1539,6 +1594,7 @@
     "20027938": {
       "pmid": "20027938",
       "titulo": "Efficacy of a lipid-based barrier repair formulation in moderate-to-severe pediatric atopic dermatitis.",
+      "autores": "Sugarman JL et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2009,
       "doi": null,
@@ -1568,6 +1624,7 @@
     "20213916": {
       "pmid": "20213916",
       "titulo": "Efficacy and safety of topical tazarotene: a review.",
+      "autores": "Talpur R et al.",
       "revista": "Expert Opin Drug Metab Toxicol",
       "anio": 2009,
       "doi": "10.1517/17425250902721250",
@@ -1595,6 +1652,7 @@
     "20465648": {
       "pmid": "20465648",
       "titulo": "A randomized and controlled trial about the use of oral isotretinoin for photoaging.",
+      "autores": "Bagatin E et al.",
       "revista": "Int J Dermatol",
       "anio": 2010,
       "doi": "10.1111/j.1365-4632.2009.04310.x",
@@ -1623,6 +1681,7 @@
     "20614435": {
       "pmid": "20614435",
       "titulo": "Interventions for melasma.",
+      "autores": "Rajaratnam R et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2010,
       "doi": "10.1002/14651858.CD003583.pub2",
@@ -1651,6 +1710,7 @@
     "20883261": {
       "pmid": "20883261",
       "titulo": "Ultraviolet radiation and skin cancer.",
+      "autores": "Narayanan DL et al.",
       "revista": "Int J Dermatol",
       "anio": 2010,
       "doi": "10.1111/j.1365-4632.2010.04474.x",
@@ -1678,6 +1738,7 @@
     "21261751": {
       "pmid": "21261751",
       "titulo": "Skin ageing.",
+      "autores": "Kohl E et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2011,
       "doi": "10.1111/j.1468-3083.2010.03963.x",
@@ -1705,6 +1766,7 @@
     "21412882": {
       "pmid": "21412882",
       "titulo": "Interventions for rosacea.",
+      "autores": "van Zuuren EJ et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2011,
       "doi": "10.1002/14651858.CD003262.pub4",
@@ -1733,6 +1795,7 @@
     "21477388": {
       "pmid": "21477388",
       "titulo": "Acne vulgaris.",
+      "autores": "Purdy S et al.",
       "revista": "BMJ Clin Evid",
       "anio": 2011,
       "doi": null,
@@ -1762,6 +1825,7 @@
     "21533301": {
       "pmid": "21533301",
       "titulo": "An over-the-counter moisturizer is as clinically effective as, and more cost-effective than, prescription barrier creams in the treatment of children with mild-to-moderate atopic dermatitis: a randomized, controlled trial.",
+      "autores": "Miller DW et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2011,
       "doi": null,
@@ -1790,6 +1854,7 @@
     "21880356": {
       "pmid": "21880356",
       "titulo": "Acne vulgaris.",
+      "autores": "Williams HC et al.",
       "revista": "Lancet",
       "anio": 2012,
       "doi": "10.1016/S0140-6736(11)60321-8",
@@ -1817,6 +1882,7 @@
     "21896129": {
       "pmid": "21896129",
       "titulo": "A clinical evaluation of the comparable efficacy of hyaluronic acid-based foam and ceramide-containing emulsion cream in the treatment of mild-to-moderate atopic dermatitis.",
+      "autores": "Draelos ZD",
       "revista": "J Cosmet Dermatol",
       "anio": 2011,
       "doi": "10.1111/j.1473-2165.2011.00568.x",
@@ -1844,6 +1910,7 @@
     "22052267": {
       "pmid": "22052267",
       "titulo": "Efficacy of cream-based novel formulations of hyaluronic acid of different molecular weights in anti-wrinkle treatment.",
+      "autores": "Pavicic T et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2011,
       "doi": null,
@@ -1873,6 +1940,7 @@
     "22220462": {
       "pmid": "22220462",
       "titulo": "Melasma--updated treatments.",
+      "autores": "Situm M et al.",
       "revista": "Coll Antropol",
       "anio": 2011,
       "doi": null,
@@ -1901,6 +1969,7 @@
     "22672280": {
       "pmid": "22672280",
       "titulo": "Melasma in men.",
+      "autores": "Vachiramon V et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2012,
       "doi": "10.1111/j.1473-2165.2012.00613.x",
@@ -1928,6 +1997,7 @@
     "22812593": {
       "pmid": "22812593",
       "titulo": "Improvement of skin barrier function in atopic dermatitis patients with a new moisturizer containing a ceramide precursor.",
+      "autores": "Simpson E et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2013,
       "doi": "10.3109/09546634.2012.713461",
@@ -1957,6 +2027,7 @@
     "23574571": {
       "pmid": "23574571",
       "titulo": "The skin aging index: a new approach for documenting anti-aging products or procedures.",
+      "autores": "Nkengne A et al.",
       "revista": "Skin Res Technol",
       "anio": 2013,
       "doi": "10.1111/srt.12040",
@@ -1985,6 +2056,7 @@
     "23637225": {
       "pmid": "23637225",
       "titulo": "Evidence-based recommendations for the diagnosis and treatment of pediatric acne.",
+      "autores": "Eichenfield LF et al.",
       "revista": "Pediatrics",
       "anio": 2013,
       "doi": "10.1542/peds.2013-0490B",
@@ -2013,6 +2085,7 @@
     "23732711": {
       "pmid": "23732711",
       "titulo": "Sunscreen and prevention of skin aging: a randomized trial.",
+      "autores": "Hughes MC et al.",
       "revista": "Ann Intern Med",
       "anio": 2013,
       "doi": "10.7326/0003-4819-158-11-201306040-00002",
@@ -2041,6 +2114,7 @@
     "24101860": {
       "pmid": "24101860",
       "titulo": "Corticosteroid transdermal delivery to target swelling, edema and inflammation following facial rejuvenation procedures.",
+      "autores": "Iannitti T et al.",
       "revista": "Drug Des Devel Ther",
       "anio": 2013,
       "doi": "10.2147/DDDT.S45722",
@@ -2069,6 +2143,7 @@
     "24314376": {
       "pmid": "24314376",
       "titulo": "Rosacea and rhinophyma.",
+      "autores": "Tüzün Y et al.",
       "revista": "Clin Dermatol",
       "anio": 2014,
       "doi": "10.1016/j.clindermatol.2013.05.024",
@@ -2096,6 +2171,7 @@
     "24456350": {
       "pmid": "24456350",
       "titulo": "Health benefits of kimchi (Korean fermented vegetables) as a probiotic food.",
+      "autores": "Park KY et al.",
       "revista": "J Med Food",
       "anio": 2014,
       "doi": "10.1089/jmf.2013.3083",
@@ -2124,6 +2200,7 @@
     "24635060": {
       "pmid": "24635060",
       "titulo": "What's new in acne? An analysis of systematic reviews published in 2011-2012.",
+      "autores": "Bhate K et al.",
       "revista": "Clin Exp Dermatol",
       "anio": 2014,
       "doi": "10.1111/ced.12270",
@@ -2152,6 +2229,7 @@
     "24656778": {
       "pmid": "24656778",
       "titulo": "Allergic contact dermatitis caused by cosmetic products.",
+      "autores": "González-Muñoz P et al.",
       "revista": "Actas Dermosifiliogr",
       "anio": 2014,
       "doi": "10.1016/j.ad.2013.12.018",
@@ -2180,6 +2258,7 @@
     "24720588": {
       "pmid": "24720588",
       "titulo": "Immunological and molecular targets of atopic dermatitis treatment.",
+      "autores": "Wollenberg A et al.",
       "revista": "Br J Dermatol",
       "anio": 2014,
       "doi": "10.1111/bjd.12975",
@@ -2208,6 +2287,7 @@
     "24721699": {
       "pmid": "24721699",
       "titulo": "Recommendations for adjunctive basic skin care in patients with psoriasis.",
+      "autores": "Luger T et al.",
       "revista": "Eur J Dermatol",
       "anio": 2014,
       "doi": "10.1684/ejd.2014.2294",
@@ -2236,6 +2316,7 @@
     "25046338": {
       "pmid": "25046338",
       "titulo": "Comparative effectiveness of topical drugs in dermatologic priority diseases: geometry of randomized trial networks.",
+      "autores": "Maruani A et al.",
       "revista": "J Invest Dermatol",
       "anio": 2015,
       "doi": "10.1038/jid.2014.296",
@@ -2265,6 +2346,7 @@
     "25255817": {
       "pmid": "25255817",
       "titulo": "Stretch marks during pregnancy: a review of topical prevention.",
+      "autores": "Korgavkar K et al.",
       "revista": "Br J Dermatol",
       "anio": 2015,
       "doi": "10.1111/bjd.13426",
@@ -2292,6 +2374,7 @@
     "25399625": {
       "pmid": "25399625",
       "titulo": "A review of nicotinamide: treatment of skin diseases and potential side effects.",
+      "autores": "Rolfe HM",
       "revista": "J Cosmet Dermatol",
       "anio": 2014,
       "doi": "10.1111/jocd.12119",
@@ -2320,6 +2403,7 @@
     "25557211": {
       "pmid": "25557211",
       "titulo": "Pimecrolimus in atopic dermatitis: consensus on safety and the need to allow use in infants.",
+      "autores": "Luger T et al.",
       "revista": "Pediatr Allergy Immunol",
       "anio": 2015,
       "doi": "10.1111/pai.12331",
@@ -2348,6 +2432,7 @@
     "25890456": {
       "pmid": "25890456",
       "titulo": "Rosacea: part II. Topical and systemic therapies in the treatment of rosacea.",
+      "autores": "Two AM et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 2015,
       "doi": "10.1016/j.jaad.2014.08.027",
@@ -2376,6 +2461,7 @@
     "25900923": {
       "pmid": "25900923",
       "titulo": "Acupuncture for melasma in women: a systematic review of randomised controlled trials.",
+      "autores": "Chai Q et al.",
       "revista": "Acupunct Med",
       "anio": 2015,
       "doi": "10.1136/acupmed-2014-010633",
@@ -2405,6 +2491,7 @@
     "25919144": {
       "pmid": "25919144",
       "titulo": "Interventions for rosacea.",
+      "autores": "van Zuuren EJ et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2015,
       "doi": "10.1002/14651858.CD003262.pub5",
@@ -2435,6 +2522,7 @@
     "26078626": {
       "pmid": "26078626",
       "titulo": "Acne vulgaris.",
+      "autores": "Aydemir EH",
       "revista": "Turk Pediatri Ars",
       "anio": 2014,
       "doi": "10.5152/tpa.2014.1943",
@@ -2462,6 +2550,7 @@
     "26208767": {
       "pmid": "26208767",
       "titulo": "Skin Care.",
+      "autores": "Clark A et al.",
       "revista": "Facial Plast Surg Clin North Am",
       "anio": 2015,
       "doi": "10.1016/j.fsc.2015.04.002",
@@ -2489,6 +2578,7 @@
     "26347269": {
       "pmid": "26347269",
       "titulo": "Salicylic acid as a peeling agent: a comprehensive review.",
+      "autores": "Arif T",
       "revista": "Clin Cosmet Investig Dermatol",
       "anio": 2015,
       "doi": "10.2147/CCID.S84765",
@@ -2516,6 +2606,7 @@
     "26522401": {
       "pmid": "26522401",
       "titulo": "[Not Available].",
+      "autores": "Le Cleach L et al.",
       "revista": "Ann Dermatol Venereol",
       "anio": 2015,
       "doi": "10.1016/j.annder.2015.09.004",
@@ -2543,6 +2634,7 @@
     "26551771": {
       "pmid": "26551771",
       "titulo": "Trichloroacetic Acid Versus Salicylic Acid in the Treatment of Acne Vulgaris in Dark-Skinned Patients.",
+      "autores": "Abdel Meguid AM et al.",
       "revista": "Dermatol Surg",
       "anio": 2015,
       "doi": "10.1097/DSS.0000000000000522",
@@ -2570,6 +2662,7 @@
     "26743054": {
       "pmid": "26743054",
       "titulo": "[Porphyria cutanea tara].",
+      "autores": "Merk HF",
       "revista": "Hautarzt",
       "anio": 2016,
       "doi": "10.1007/s00105-015-3744-4",
@@ -2597,6 +2690,7 @@
     "26774894": {
       "pmid": "26774894",
       "titulo": "[Not Available].",
+      "autores": "Le Cleach L et al.",
       "revista": "Arch Pediatr",
       "anio": 2016,
       "doi": "10.1016/j.arcped.2015.11.019",
@@ -2624,6 +2718,7 @@
     "26805416": {
       "pmid": "26805416",
       "titulo": "Sensitive skin.",
+      "autores": "Misery L et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2016,
       "doi": "10.1111/jdv.13532",
@@ -2651,6 +2746,7 @@
     "26852728": {
       "pmid": "26852728",
       "titulo": "Systematic review of antibiotic resistance in acne: an increasing topical and oral threat.",
+      "autores": "Walsh TR et al.",
       "revista": "Lancet Infect Dis",
       "anio": 2016,
       "doi": "10.1016/S1473-3099(15)00527-7",
@@ -2678,6 +2774,7 @@
     "26957383": {
       "pmid": "26957383",
       "titulo": "Treatment of Acne in Pregnancy.",
+      "autores": "Chien AL et al.",
       "revista": "J Am Board Fam Med",
       "anio": 2016,
       "doi": "10.3122/jabfm.2016.02.150165",
@@ -2705,6 +2802,7 @@
     "27051311": {
       "pmid": "27051311",
       "titulo": "New developments in the treatment of rosacea - role of once-daily ivermectin cream.",
+      "autores": "Cardwell LA et al.",
       "revista": "Clin Cosmet Investig Dermatol",
       "anio": 2016,
       "doi": "10.2147/CCID.S98091",
@@ -2732,6 +2830,7 @@
     "27169342": {
       "pmid": "27169342",
       "titulo": "Non-rinse skin cleansers: the way forward in preventing incontinence related moisture lesions?",
+      "autores": "Harries FJ et al.",
       "revista": "J Wound Care",
       "anio": 2016,
       "doi": "10.12968/jowc.2016.25.5.268",
@@ -2759,6 +2858,7 @@
     "27224897": {
       "pmid": "27224897",
       "titulo": "Melasma and Post Inflammatory Hyperpigmentation: Management Update and Expert Opinion.",
+      "autores": "Sofen B et al.",
       "revista": "Skin Therapy Lett",
       "anio": 2016,
       "doi": null,
@@ -2786,6 +2886,7 @@
     "27762647": {
       "pmid": "27762647",
       "titulo": "Clinical comparison of salicylic acid peel and LED-Laser phototherapy for the treatment of Acne vulgaris in teenagers.",
+      "autores": "Alba MN et al.",
       "revista": "J Cosmet Laser Ther",
       "anio": 2017,
       "doi": "10.1080/14764172.2016.1247961",
@@ -2814,6 +2915,7 @@
     "27841440": {
       "pmid": "27841440",
       "titulo": "Interventions for preventing and treating incontinence-associated dermatitis in adults.",
+      "autores": "Beeckman D et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2016,
       "doi": "10.1002/14651858.CD011627.pub2",
@@ -2842,6 +2944,7 @@
     "27843919": {
       "pmid": "27843919",
       "titulo": "Rosacea Management.",
+      "autores": "Abokwidir M et al.",
       "revista": "Skin Appendage Disord",
       "anio": 2016,
       "doi": "10.1159/000446215",
@@ -2870,6 +2973,7 @@
     "28092212": {
       "pmid": "28092212",
       "titulo": "Systemic medications used in treatment of common dermatological conditions: safety profile with respect to pregnancy, breast feeding and content in seminal fluid.",
+      "autores": "Brown SM et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2019,
       "doi": "10.1080/09546634.2016.1202402",
@@ -2897,6 +3001,7 @@
     "28166390": {
       "pmid": "28166390",
       "titulo": "Emollients and moisturisers for eczema.",
+      "autores": "van Zuuren EJ et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2017,
       "doi": "10.1002/14651858.CD012119.pub2",
@@ -2926,6 +3031,7 @@
     "28210389": {
       "pmid": "28210389",
       "titulo": "The Use of Lipohydroxy Acid in Skin Care and Acne Treatment.",
+      "autores": "Zeichner JA",
       "revista": "J Clin Aesthet Dermatol",
       "anio": 2016,
       "doi": null,
@@ -2953,6 +3059,7 @@
     "28220628": {
       "pmid": "28220628",
       "titulo": "The role of nicotinamide in acne treatment.",
+      "autores": "Walocko FM et al.",
       "revista": "Dermatol Ther",
       "anio": 2017,
       "doi": "10.1111/dth.12481",
@@ -2980,6 +3087,7 @@
     "28318351": {
       "pmid": "28318351",
       "titulo": "Retinoids: a journey from the molecular structures and mechanisms of action to clinical uses in dermatology and adverse effects.",
+      "autores": "Khalil S et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2017,
       "doi": "10.1080/09546634.2017.1309349",
@@ -3007,6 +3115,7 @@
     "28441605": {
       "pmid": "28441605",
       "titulo": "Biological effects and medical applications of infrared radiation.",
+      "autores": "Tsai SR et al.",
       "revista": "J Photochem Photobiol B",
       "anio": 2017,
       "doi": "10.1016/j.jphotobiol.2017.04.014",
@@ -3034,6 +3143,7 @@
     "28503966": {
       "pmid": "28503966",
       "titulo": "Topical use of dexpanthenol: a 70th anniversary article.",
+      "autores": "Proksch E et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2017,
       "doi": "10.1080/09546634.2017.1325310",
@@ -3061,6 +3171,7 @@
     "28510141": {
       "pmid": "28510141",
       "titulo": "Sunscreens: An Update.",
+      "autores": "Mancuso JB et al.",
       "revista": "Am J Clin Dermatol",
       "anio": 2017,
       "doi": "10.1007/s40257-017-0290-0",
@@ -3088,6 +3199,7 @@
     "28542914": {
       "pmid": "28542914",
       "titulo": "Efficacy and adverse events of oral isotretinoin for acne: a systematic review.",
+      "autores": "Vallerand IA et al.",
       "revista": "Br J Dermatol",
       "anio": 2018,
       "doi": "10.1111/bjd.15668",
@@ -3115,6 +3227,7 @@
     "28560300": {
       "pmid": "28560300",
       "titulo": "Striae gravidarum: Risk factors, prevention, and management.",
+      "autores": "Farahnik B et al.",
       "revista": "Int J Womens Dermatol",
       "anio": 2017,
       "doi": "10.1016/j.ijwd.2016.11.001",
@@ -3142,6 +3255,7 @@
     "28705050": {
       "pmid": "28705050",
       "titulo": "Association of Isotretinoin With Depression and Suicide: A Review of Current Literature.",
+      "autores": "Oliveira JM et al.",
       "revista": "J Cutan Med Surg",
       "anio": 2018,
       "doi": "10.1177/1203475417719052",
@@ -3169,6 +3283,7 @@
     "28726212": {
       "pmid": "28726212",
       "titulo": "Melasma: an Up-to-Date Comprehensive Review.",
+      "autores": "Ogbechie-Godec OA et al.",
       "revista": "Dermatol Ther (Heidelb)",
       "anio": 2017,
       "doi": "10.1007/s13555-017-0194-1",
@@ -3196,6 +3311,7 @@
     "28789577": {
       "pmid": "28789577",
       "titulo": "Utility of boron in dermatology.",
+      "autores": "Jackson DG et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2020,
       "doi": "10.1080/09546634.2017.1363850",
@@ -3223,6 +3339,7 @@
     "28805671": {
       "pmid": "28805671",
       "titulo": "The Roles of Vitamin C in Skin Health.",
+      "autores": "Pullar JM et al.",
       "revista": "Nutrients",
       "anio": 2017,
       "doi": "10.3390/nu9080866",
@@ -3250,6 +3367,7 @@
     "28917452": {
       "pmid": "28917452",
       "titulo": "Postinflammatory hyperpigmentation: A comprehensive overview: Treatment options and prevention.",
+      "autores": "Chaowattanapanit S et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 2017,
       "doi": "10.1016/j.jaad.2017.01.036",
@@ -3277,6 +3395,7 @@
     "29104718": {
       "pmid": "29104718",
       "titulo": "Topical Vitamin C and the Skin: Mechanisms of Action and Clinical Applications.",
+      "autores": "Al-Niaimi F et al.",
       "revista": "J Clin Aesthet Dermatol",
       "anio": 2017,
       "doi": null,
@@ -3304,6 +3423,7 @@
     "29193602": {
       "pmid": "29193602",
       "titulo": "The role of zinc in the treatment of acne: A review of the literature.",
+      "autores": "Cervantes J et al.",
       "revista": "Dermatol Ther",
       "anio": 2018,
       "doi": "10.1111/dth.12576",
@@ -3331,6 +3451,7 @@
     "29231284": {
       "pmid": "29231284",
       "titulo": "The science behind skin care: Cleansers.",
+      "autores": "Draelos ZD",
       "revista": "J Cosmet Dermatol",
       "anio": 2018,
       "doi": "10.1111/jocd.12469",
@@ -3358,6 +3479,7 @@
     "29387602": {
       "pmid": "29387602",
       "titulo": "Tacrolimus for the management of psoriasis: clinical utility and place in therapy.",
+      "autores": "Malecic N et al.",
       "revista": "Psoriasis (Auckl)",
       "anio": 2016,
       "doi": "10.2147/PTT.S101233",
@@ -3385,6 +3507,7 @@
     "29452653": {
       "pmid": "29452653",
       "titulo": "[Post-inflammatory hyperpigmentation].",
+      "autores": "Passeron T",
       "revista": "Ann Dermatol Venereol",
       "anio": 2016,
       "doi": "10.1016/S0151-9638(18)30079-6",
@@ -3412,6 +3535,7 @@
     "29460655": {
       "pmid": "29460655",
       "titulo": "Clinical evidence for washing and cleansers in acne vulgaris: a systematic review.",
+      "autores": "Stringer T et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2018,
       "doi": "10.1080/09546634.2018.1442552",
@@ -3439,6 +3563,7 @@
     "29499797": {
       "pmid": "29499797",
       "titulo": "A Review of the Current Modalities for the Treatment of Papulopustular Rosacea.",
+      "autores": "McGregor SP et al.",
       "revista": "Dermatol Clin",
       "anio": 2018,
       "doi": "10.1016/j.det.2017.11.009",
@@ -3466,6 +3591,7 @@
     "29642579": {
       "pmid": "29642579",
       "titulo": "Dual Effects of Alpha-Hydroxy Acids on the Skin.",
+      "autores": "Tang SC et al.",
       "revista": "Molecules",
       "anio": 2018,
       "doi": "10.3390/molecules23040863",
@@ -3493,6 +3619,7 @@
     "29676534": {
       "pmid": "29676534",
       "titulo": "Consensus-based European guidelines for treatment of atopic eczema (atopic dermatitis) in adults and children: part I.",
+      "autores": "Wollenberg A et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2018,
       "doi": "10.1111/jdv.14891",
@@ -3520,6 +3647,7 @@
     "29677015": {
       "pmid": "29677015",
       "titulo": "Oral Tranexamic Acid for the Treatment of Melasma: A Review.",
+      "autores": "Bala HR et al.",
       "revista": "Dermatol Surg",
       "anio": 2018,
       "doi": "10.1097/DSS.0000000000001518",
@@ -3547,6 +3675,7 @@
     "29705755": {
       "pmid": "29705755",
       "titulo": "Chemical peels for acne vulgaris: a systematic review of randomised controlled trials.",
+      "autores": "Chen X et al.",
       "revista": "BMJ Open",
       "anio": 2018,
       "doi": "10.1136/bmjopen-2017-019607",
@@ -3575,6 +3704,7 @@
     "29761211": {
       "pmid": "29761211",
       "titulo": "Comparative Study of UMA Jeunesse Classic® and UMA Jeunesse Ultra®.",
+      "autores": "Sharma PP et al.",
       "revista": "Aesthetic Plast Surg",
       "anio": 2018,
       "doi": "10.1007/s00266-018-1144-8",
@@ -3603,6 +3733,7 @@
     "29863755": {
       "pmid": "29863755",
       "titulo": "pH in nature, humans and skin.",
+      "autores": "Proksch E",
       "revista": "J Dermatol",
       "anio": 2018,
       "doi": "10.1111/1346-8138.14489",
@@ -3630,6 +3761,7 @@
     "29947134": {
       "pmid": "29947134",
       "titulo": "Prospective, randomized, double-blind assessment of topical bakuchiol and retinol for facial photoageing.",
+      "autores": "Dhaliwal S et al.",
       "revista": "Br J Dermatol",
       "anio": 2019,
       "doi": "10.1111/bjd.16918",
@@ -3661,6 +3793,7 @@
     "30130782": {
       "pmid": "30130782",
       "titulo": "The Relation of pH and Skin Cleansing.",
+      "autores": "Blaak J et al.",
       "revista": "Curr Probl Dermatol",
       "anio": 2018,
       "doi": "10.1159/000489527",
@@ -3688,6 +3821,7 @@
     "30173582": {
       "pmid": "30173582",
       "titulo": "Efficacy and safety of 2% supramolecular salicylic acid compared with 5% benzoyl peroxide/0.1% adapalene in the acne treatment: a randomized, split-face, open-label, single-center study.",
+      "autores": "Zheng Y et al.",
       "revista": "Cutan Ocul Toxicol",
       "anio": 2019,
       "doi": "10.1080/15569527.2018.1518329",
@@ -3715,6 +3849,7 @@
     "30176066": {
       "pmid": "30176066",
       "titulo": "Hidradenitis suppurativa/acne inversa: a practical framework for treatment optimization - systematic review and recommendations from the HS ALLIANCE working group.",
+      "autores": "Zouboulis CC et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2019,
       "doi": "10.1111/jdv.15233",
@@ -3743,6 +3878,7 @@
     "30213422": {
       "pmid": "30213422",
       "titulo": "How to Use Oral and Topical Cosmeceuticals to Prevent and Treat Skin Aging.",
+      "autores": "Baumann L",
       "revista": "Facial Plast Surg Clin North Am",
       "anio": 2018,
       "doi": "10.1016/j.fsc.2018.06.002",
@@ -3770,6 +3906,7 @@
     "30287361": {
       "pmid": "30287361",
       "titulo": "Hyaluronic acid, a promising skin rejuvenating biomedicine: A review of recent updates and pre-clinical and clinical investigations on cosmetic and nutricosmetic effects.",
+      "autores": "Bukhari SNA et al.",
       "revista": "Int J Biol Macromol",
       "anio": 2018,
       "doi": "10.1016/j.ijbiomac.2018.09.188",
@@ -3797,6 +3934,7 @@
     "30288712": {
       "pmid": "30288712",
       "titulo": "Mechanism of Stomatal Closure in Plants Exposed to Drought and Cold Stress.",
+      "autores": "Agurla S et al.",
       "revista": "Adv Exp Med Biol",
       "anio": 2018,
       "doi": "10.1007/978-981-13-1244-1_12",
@@ -3825,6 +3963,7 @@
     "30336483": {
       "pmid": "30336483",
       "titulo": "Moisturizers versus Current and Next-Generation Barrier Repair Therapy for the Management of Atopic Dermatitis.",
+      "autores": "Elias PM et al.",
       "revista": "Skin Pharmacol Physiol",
       "anio": 2019,
       "doi": "10.1159/000493641",
@@ -3853,6 +3992,7 @@
     "30370565": {
       "pmid": "30370565",
       "titulo": "Prevalence of contact allergy in the general population: A systematic review and meta-analysis.",
+      "autores": "Alinaghi F et al.",
       "revista": "Contact Dermatitis",
       "anio": 2019,
       "doi": "10.1111/cod.13119",
@@ -3881,6 +4021,7 @@
     "30378232": {
       "pmid": "30378232",
       "titulo": "Topical urea in skincare: A review.",
+      "autores": "Celleno L",
       "revista": "Dermatol Ther",
       "anio": 2018,
       "doi": "10.1111/dth.12690",
@@ -3908,6 +4049,7 @@
     "30444533": {
       "pmid": "30444533",
       "titulo": "A review of inorganic UV filters zinc oxide and titanium dioxide.",
+      "autores": "Schneider SL et al.",
       "revista": "Photodermatol Photoimmunol Photomed",
       "anio": 2019,
       "doi": "10.1111/phpp.12439",
@@ -3935,6 +4077,7 @@
     "30466682": {
       "pmid": "30466682",
       "titulo": "Cosmeceuticals: What's Real, What's Not.",
+      "autores": "Draelos ZD",
       "revista": "Dermatol Clin",
       "anio": 2019,
       "doi": "10.1016/j.det.2018.07.001",
@@ -3962,6 +4105,7 @@
     "30484286": {
       "pmid": "30484286",
       "titulo": "Oral isotretinoin for acne.",
+      "autores": "Costa CS et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2018,
       "doi": "10.1002/14651858.CD009435.pub2",
@@ -3990,6 +4134,7 @@
     "30488745": {
       "pmid": "30488745",
       "titulo": "Computational approaches for skin sensitization prediction.",
+      "autores": "Wilm A et al.",
       "revista": "Crit Rev Toxicol",
       "anio": 2018,
       "doi": "10.1080/10408444.2018.1528207",
@@ -4017,6 +4162,7 @@
     "30550830": {
       "pmid": "30550830",
       "titulo": "Basic chemical peeling: Superficial and medium-depth peels.",
+      "autores": "Lee KC et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 2019,
       "doi": "10.1016/j.jaad.2018.10.079",
@@ -4045,6 +4191,7 @@
     "30585305": {
       "pmid": "30585305",
       "titulo": "Interventions for rosacea based on the phenotype approach: an updated systematic review including GRADE assessments.",
+      "autores": "van Zuuren EJ et al.",
       "revista": "Br J Dermatol",
       "anio": 2019,
       "doi": "10.1111/bjd.17590",
@@ -4072,6 +4219,7 @@
     "30656753": {
       "pmid": "30656753",
       "titulo": "Novel tretinoin 0.05% lotion for the once-daily treatment of moderate-to-severe acne vulgaris in a preadolescent population.",
+      "autores": "Eichenfield LF et al.",
       "revista": "Pediatr Dermatol",
       "anio": 2019,
       "doi": "10.1111/pde.13744",
@@ -4101,6 +4249,7 @@
     "30674002": {
       "pmid": "30674002",
       "titulo": "Topical Retinoids in Acne Vulgaris: A Systematic Review.",
+      "autores": "Kolli SS et al.",
       "revista": "Am J Clin Dermatol",
       "anio": 2019,
       "doi": "10.1007/s40257-019-00423-z",
@@ -4130,6 +4279,7 @@
     "30674003": {
       "pmid": "30674003",
       "titulo": "New Vision in Photoprotection and Photorepair.",
+      "autores": "Leccia MT et al.",
       "revista": "Dermatol Ther (Heidelb)",
       "anio": 2019,
       "doi": "10.1007/s13555-019-0282-5",
@@ -4157,6 +4307,7 @@
     "30681816": {
       "pmid": "30681816",
       "titulo": "Recent Advances in Mild and Moisturizing Cleansers.",
+      "autores": "Ananthapadmanabhan KP et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2019,
       "doi": null,
@@ -4184,6 +4335,7 @@
     "30731327": {
       "pmid": "30731327",
       "titulo": "Modern sun protection.",
+      "autores": "Singer S et al.",
       "revista": "Curr Opin Pharmacol",
       "anio": 2019,
       "doi": "10.1016/j.coph.2018.12.006",
@@ -4211,6 +4363,7 @@
     "30850040": {
       "pmid": "30850040",
       "titulo": "What's New in Pigmentary Disorders.",
+      "autores": "Zubair R et al.",
       "revista": "Dermatol Clin",
       "anio": 2019,
       "doi": "10.1016/j.det.2018.12.008",
@@ -4238,6 +4391,7 @@
     "30945430": {
       "pmid": "30945430",
       "titulo": "Efficacy and safety of moisturizer containing 5% panthenol, madecassoside, and copper-zinc-manganese versus 0.02% triamcinolone acetonide cream in decreasing adverse reaction and downtime after ablative fractional carbon dioxide laser resurfacing: A split-face, double-blinded, randomized, controlled trial.",
+      "autores": "Lueangarun S et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2019,
       "doi": "10.1111/jocd.12951",
@@ -4266,6 +4420,7 @@
     "30985993": {
       "pmid": "30985993",
       "titulo": "Facial cleansing with a sonic brush-A review of the literature and current recommendations.",
+      "autores": "Gold M et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2019,
       "doi": "10.1111/jocd.12906",
@@ -4293,6 +4448,7 @@
     "30998081": {
       "pmid": "30998081",
       "titulo": "Dry skin management: practical approach in light of latest research on skin structure and function.",
+      "autores": "Proksch E et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2020,
       "doi": "10.1080/09546634.2019.1607024",
@@ -4320,6 +4476,7 @@
     "31004751": {
       "pmid": "31004751",
       "titulo": "The impact of recent advances in lipidomics and redox lipidomics on dermatological research.",
+      "autores": "Gruber F et al.",
       "revista": "Free Radic Biol Med",
       "anio": 2019,
       "doi": "10.1016/j.freeradbiomed.2019.04.019",
@@ -4348,6 +4505,7 @@
     "31276265": {
       "pmid": "31276265",
       "titulo": "The benefit of a ceramide-linoleic acid-containing moisturizer as an adjunctive therapy for a set of xerotic dermatoses.",
+      "autores": "Yang Q et al.",
       "revista": "Dermatol Ther",
       "anio": 2019,
       "doi": "10.1111/dth.13017",
@@ -4376,6 +4534,7 @@
     "31313746": {
       "pmid": "31313746",
       "titulo": "Linalool Hydroperoxides.",
+      "autores": "de Groot A",
       "revista": "Dermatitis",
       "anio": 2019,
       "doi": "10.1097/DER.0000000000000471",
@@ -4403,6 +4562,7 @@
     "31320184": {
       "pmid": "31320184",
       "titulo": "[Sensitive skin, reactive skin].",
+      "autores": "Misery L",
       "revista": "Ann Dermatol Venereol",
       "anio": 2019,
       "doi": "10.1016/j.annder.2019.05.007",
@@ -4430,6 +4590,7 @@
     "31323753": {
       "pmid": "31323753",
       "titulo": "Breaking the Itch-Scratch Cycle: Topical Options for the Management of Chronic Cutaneous Itch in Atopic Dermatitis.",
+      "autores": "Harrison IP et al.",
       "revista": "Medicines (Basel)",
       "anio": 2019,
       "doi": "10.3390/medicines6030076",
@@ -4457,6 +4618,7 @@
     "31334056": {
       "pmid": "31334056",
       "titulo": "Striae Distensae Treatment Review and Update.",
+      "autores": "Lokhande AJ et al.",
       "revista": "Indian Dermatol Online J",
       "anio": 2019,
       "doi": "10.4103/idoj.IDOJ_336_18",
@@ -4485,6 +4647,7 @@
     "31380380": {
       "pmid": "31380380",
       "titulo": "Itch Processing in the Skin.",
+      "autores": "Schmelz M",
       "revista": "Front Med (Lausanne)",
       "anio": 2019,
       "doi": "10.3389/fmed.2019.00167",
@@ -4512,6 +4675,7 @@
     "31381544": {
       "pmid": "31381544",
       "titulo": "Drugs for psoriasis.",
+      "autores": "",
       "revista": "Med Lett Drugs Ther",
       "anio": 2019,
       "doi": null,
@@ -4539,6 +4703,7 @@
     "31396944": {
       "pmid": "31396944",
       "titulo": "Topical Non-Pharmacological Treatment for Facial Seborrheic Dermatitis.",
+      "autores": "Piquero-Casals J et al.",
       "revista": "Dermatol Ther (Heidelb)",
       "anio": 2019,
       "doi": "10.1007/s13555-019-00319-0",
@@ -4566,6 +4731,7 @@
     "31410612": {
       "pmid": "31410612",
       "titulo": "Role of Ceramides in Drug Delivery.",
+      "autores": "Alrbyawi H et al.",
       "revista": "AAPS PharmSciTech",
       "anio": 2019,
       "doi": "10.1208/s12249-019-1497-6",
@@ -4593,6 +4759,7 @@
     "31433385": {
       "pmid": "31433385",
       "titulo": "Limonene Hydroperoxides.",
+      "autores": "de Groot A",
       "revista": "Dermatitis",
       "anio": 2019,
       "doi": "10.1097/DER.0000000000000465",
@@ -4620,6 +4787,7 @@
     "31443157": {
       "pmid": "31443157",
       "titulo": "Derailed Ceramide Metabolism in Atopic Dermatitis (AD): A Causal Starting Point for a Personalized (Basic) Therapy.",
+      "autores": "Blaess M et al.",
       "revista": "Int J Mol Sci",
       "anio": 2019,
       "doi": "10.3390/ijms20163967",
@@ -4647,6 +4815,7 @@
     "31538217": {
       "pmid": "31538217",
       "titulo": "[Incontinence-associated dermatitis: a position paper].",
+      "autores": "Kottner J et al.",
       "revista": "Hautarzt",
       "anio": 2020,
       "doi": "10.1007/s00105-019-04480-7",
@@ -4675,6 +4844,7 @@
     "31802394": {
       "pmid": "31802394",
       "titulo": "Melasma Treatment: An Evidence-Based Review.",
+      "autores": "McKesey J et al.",
       "revista": "Am J Clin Dermatol",
       "anio": 2020,
       "doi": "10.1007/s40257-019-00488-w",
@@ -4703,6 +4873,7 @@
     "31860208": {
       "pmid": "31860208",
       "titulo": "Diabetic Skin Changes Can Benefit from Moisturizer and Cleanser Use: A Review.",
+      "autores": "Kirsner RS et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2019,
       "doi": null,
@@ -4731,6 +4902,7 @@
     "31945604": {
       "pmid": "31945604",
       "titulo": "Maintaining skin integrity in the aged: A systematic review.",
+      "autores": "Lichterfeld-Kottner A et al.",
       "revista": "Int J Nurs Stud",
       "anio": 2020,
       "doi": "10.1016/j.ijnurstu.2019.103509",
@@ -4758,6 +4930,7 @@
     "31958161": {
       "pmid": "31958161",
       "titulo": "Interventions for chronic palmoplantar pustulosis.",
+      "autores": "Obeid G et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2020,
       "doi": "10.1002/14651858.CD011628.pub2",
@@ -4787,6 +4960,7 @@
     "31975502": {
       "pmid": "31975502",
       "titulo": "Anti-aging and brightening effects of a topical treatment containing vitamin C, vitamin E, and raspberry leaf cell culture extract: A split-face, randomized controlled trial.",
+      "autores": "Rattanawiwatpong P et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2020,
       "doi": "10.1111/jocd.13305",
@@ -4814,6 +4988,7 @@
     "31985914": {
       "pmid": "31985914",
       "titulo": "Tazarotene 0.045% Lotion for Once-Daily Treatment of Moderate-to-Severe Acne Vulgaris: Results from Two Phase 3 Trials.",
+      "autores": "Tanghetti EA et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2020,
       "doi": "10.36849/JDD.2020.3977",
@@ -4843,6 +5018,7 @@
     "31997734": {
       "pmid": "31997734",
       "titulo": "[Not Available].",
+      "autores": "Braun C et al.",
       "revista": "Ann Dermatol Venereol",
       "anio": 2019,
       "doi": "10.1016/S0151-9638(20)30015-6",
@@ -4870,6 +5046,7 @@
     "31997737": {
       "pmid": "31997737",
       "titulo": "[Not Available].",
+      "autores": "Darrigade AS",
       "revista": "Ann Dermatol Venereol",
       "anio": 2019,
       "doi": "10.1016/S0151-9638(20)30018-1",
@@ -4897,6 +5074,7 @@
     "32036009": {
       "pmid": "32036009",
       "titulo": "Applications and delivery mechanisms of hyaluronic acid used for topical/transdermal delivery - A review.",
+      "autores": "Zhu J et al.",
       "revista": "Int J Pharm",
       "anio": 2020,
       "doi": "10.1016/j.ijpharm.2020.119127",
@@ -4924,6 +5102,7 @@
     "32107726": {
       "pmid": "32107726",
       "titulo": "Optimizing Isotretinoin Treatment of Acne: Update on Current Recommendations for Monitoring, Dosing, Safety, Adverse Effects, Compliance, and Outcomes.",
+      "autores": "Landis MN",
       "revista": "Am J Clin Dermatol",
       "anio": 2020,
       "doi": "10.1007/s40257-020-00508-0",
@@ -4951,6 +5130,7 @@
     "32113941": {
       "pmid": "32113941",
       "titulo": "European interdisciplinary guideline on invasive squamous cell carcinoma of the skin: Part 1. epidemiology, diagnostics and prevention.",
+      "autores": "Stratigos AJ et al.",
       "revista": "Eur J Cancer",
       "anio": 2020,
       "doi": "10.1016/j.ejca.2020.01.007",
@@ -4979,6 +5159,7 @@
     "32175593": {
       "pmid": "32175593",
       "titulo": "Topical benzoyl peroxide for acne.",
+      "autores": "Yang Z et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2020,
       "doi": "10.1002/14651858.CD011154.pub2",
@@ -5008,6 +5189,7 @@
     "32217811": {
       "pmid": "32217811",
       "titulo": "Aging-associated alterations in epidermal function and their clinical significance.",
+      "autores": "Wang Z et al.",
       "revista": "Aging (Albany NY)",
       "anio": 2020,
       "doi": "10.18632/aging.102946",
@@ -5037,6 +5219,7 @@
     "32335182": {
       "pmid": "32335182",
       "titulo": "Photoprotection beyond ultraviolet radiation: A review of tinted sunscreens.",
+      "autores": "Lyons AB et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 2021,
       "doi": "10.1016/j.jaad.2020.04.079",
@@ -5064,6 +5247,7 @@
     "32356369": {
       "pmid": "32356369",
       "titulo": "Topical azelaic acid, salicylic acid, nicotinamide, sulphur, zinc and fruit acid (alpha-hydroxy acid) for acne.",
+      "autores": "Liu H et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2020,
       "doi": "10.1002/14651858.CD011368.pub2",
@@ -5097,6 +5281,7 @@
     "32372509": {
       "pmid": "32372509",
       "titulo": "Oral isotretinoin and photoaging: A review.",
+      "autores": "Honeybrook A et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2020,
       "doi": "10.1111/jocd.13467",
@@ -5124,6 +5309,7 @@
     "32730109": {
       "pmid": "32730109",
       "titulo": "The versatility of azelaic acid in dermatology.",
+      "autores": "Searle T et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2022,
       "doi": "10.1080/09546634.2020.1800579",
@@ -5152,6 +5338,7 @@
     "32744074": {
       "pmid": "32744074",
       "titulo": "The use of isotretinoin for acne - an update on optimal dosing, surveillance, and adverse effects.",
+      "autores": "Bagatin E et al.",
       "revista": "Expert Rev Clin Pharmacol",
       "anio": 2020,
       "doi": "10.1080/17512433.2020.1796637",
@@ -5179,6 +5366,7 @@
     "32812270": {
       "pmid": "32812270",
       "titulo": "The effects of green tea on acne vulgaris: A systematic review and meta-analysis of randomized clinical trials.",
+      "autores": "Kim S et al.",
       "revista": "Phytother Res",
       "anio": 2021,
       "doi": "10.1002/ptr.6809",
@@ -5207,6 +5395,7 @@
     "32816566": {
       "pmid": "32816566",
       "titulo": "Trends in nanoformulations for atopic dermatitis treatment.",
+      "autores": "Ramos Campos EV et al.",
       "revista": "Expert Opin Drug Deliv",
       "anio": 2020,
       "doi": "10.1080/17425247.2020.1813107",
@@ -5235,6 +5424,7 @@
     "32860489": {
       "pmid": "32860489",
       "titulo": "Serum zinc levels and efficacy of zinc treatment in acne vulgaris: A systematic review and meta-analysis.",
+      "autores": "Yee BE et al.",
       "revista": "Dermatol Ther",
       "anio": 2020,
       "doi": "10.1111/dth.14252",
@@ -5264,6 +5454,7 @@
     "33360043": {
       "pmid": "33360043",
       "titulo": "Natural components in sunscreens: Topical formulations with sun protection factor (SPF).",
+      "autores": "He H et al.",
       "revista": "Biomed Pharmacother",
       "anio": 2021,
       "doi": "10.1016/j.biopha.2020.111161",
@@ -5291,6 +5482,7 @@
     "33583116": {
       "pmid": "33583116",
       "titulo": "History of sunscreen: An updated view.",
+      "autores": "Ma Y et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2021,
       "doi": "10.1111/jocd.14004",
@@ -5318,6 +5510,7 @@
     "33683070": {
       "pmid": "33683070",
       "titulo": "Tolerability and Efficacy of Clindamycin/Tretinoin versus Adapalene/Benzoyl Peroxide in the Treatment of Acne Vulgaris.",
+      "autores": "Aschoff R et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2021,
       "doi": "10.36849/JDD.2021.5641",
@@ -5346,6 +5539,7 @@
     "33764577": {
       "pmid": "33764577",
       "titulo": "Photoprotection according to skin phototype and dermatoses: practical recommendations from an expert panel.",
+      "autores": "Passeron T et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2021,
       "doi": "10.1111/jdv.17242",
@@ -5374,6 +5568,7 @@
     "33825196": {
       "pmid": "33825196",
       "titulo": "Topical preparations for the treatment of mild-to-moderate acne vulgaris: systematic review and network meta-analysis.",
+      "autores": "Stuart B et al.",
       "revista": "Br J Dermatol",
       "anio": 2021,
       "doi": "10.1111/bjd.20080",
@@ -5403,6 +5598,7 @@
     "33849384": {
       "pmid": "33849384",
       "titulo": "Melasma treatment: a systematic review.",
+      "autores": "Neagu N et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2022,
       "doi": "10.1080/09546634.2021.1914313",
@@ -5430,6 +5626,7 @@
     "33857549": {
       "pmid": "33857549",
       "titulo": "Microneedling as an adjuvant to topical therapies for melasma: A systematic review and meta-analysis.",
+      "autores": "Bailey AJM et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 2022,
       "doi": "10.1016/j.jaad.2021.03.116",
@@ -5459,6 +5656,7 @@
     "33896049": {
       "pmid": "33896049",
       "titulo": "Daily photoprotection to prevent photoaging.",
+      "autores": "Krutmann J et al.",
       "revista": "Photodermatol Photoimmunol Photomed",
       "anio": 2021,
       "doi": "10.1111/phpp.12688",
@@ -5486,6 +5684,7 @@
     "33928725": {
       "pmid": "33928725",
       "titulo": "African oils in dermatology.",
+      "autores": "Ayanlowo O et al.",
       "revista": "Dermatol Ther",
       "anio": 2022,
       "doi": "10.1111/dth.14968",
@@ -5513,6 +5712,7 @@
     "33998768": {
       "pmid": "33998768",
       "titulo": "Management of hyperpigmentation: Current treatments and emerging therapies.",
+      "autores": "Nautiyal A et al.",
       "revista": "Pigment Cell Melanoma Res",
       "anio": 2021,
       "doi": "10.1111/pcmr.12986",
@@ -5541,6 +5741,7 @@
     "34077579": {
       "pmid": "34077579",
       "titulo": "Adult skin acute stress responses to short-term environmental and internal aggression from exposome factors.",
+      "autores": "Passeron T et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2021,
       "doi": "10.1111/jdv.17432",
@@ -5568,6 +5769,7 @@
     "34181622": {
       "pmid": "34181622",
       "titulo": "Evidence-Based Nutritional Interventions in Wound Care.",
+      "autores": "Saeg F et al.",
       "revista": "Plast Reconstr Surg",
       "anio": 2021,
       "doi": "10.1097/PRS.0000000000008061",
@@ -5595,6 +5797,7 @@
     "34379039": {
       "pmid": "34379039",
       "titulo": "Isotretinoin for acne vulgaris - an update on adverse effects and laboratory monitoring.",
+      "autores": "Fallah H et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2022,
       "doi": "10.1080/09546634.2021.1967269",
@@ -5622,6 +5825,7 @@
     "34387824": {
       "pmid": "34387824",
       "titulo": "Sunscreens and Photoaging: A Review of Current Literature.",
+      "autores": "Guan LL et al.",
       "revista": "Am J Clin Dermatol",
       "anio": 2021,
       "doi": "10.1007/s40257-021-00632-5",
@@ -5649,6 +5853,7 @@
     "34439563": {
       "pmid": "34439563",
       "titulo": "Mechanistic Basis and Clinical Evidence for the Applications of Nicotinamide (Niacinamide) to Control Skin Aging and Pigmentation.",
+      "autores": "Boo YC",
       "revista": "Antioxidants (Basel)",
       "anio": 2021,
       "doi": "10.3390/antiox10081315",
@@ -5676,6 +5881,7 @@
     "34525885": {
       "pmid": "34525885",
       "titulo": "Topical treatment for postinflammatory hyperpigmentation: a systematic review.",
+      "autores": "Tan MG et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2022,
       "doi": "10.1080/09546634.2021.1981814",
@@ -5704,6 +5910,7 @@
     "34559950": {
       "pmid": "34559950",
       "titulo": "A review of topical vitamin C derivatives and their efficacy.",
+      "autores": "Enescu CD et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2022,
       "doi": "10.1111/jocd.14465",
@@ -5731,6 +5938,7 @@
     "34596890": {
       "pmid": "34596890",
       "titulo": "Urea in Dermatology: A Review of its Emollient, Moisturizing, Keratolytic, Skin Barrier Enhancing and Antimicrobial Properties.",
+      "autores": "Piquero-Casals J et al.",
       "revista": "Dermatol Ther (Heidelb)",
       "anio": 2021,
       "doi": "10.1007/s13555-021-00611-y",
@@ -5758,6 +5966,7 @@
     "34607697": {
       "pmid": "34607697",
       "titulo": "Topical Clascoterone: The First Novel Agent for Acne Vulgaris in 40 Years.",
+      "autores": "Piszczatoski CR et al.",
       "revista": "Clin Ther",
       "anio": 2021,
       "doi": "10.1016/j.clinthera.2021.08.007",
@@ -5785,6 +5994,7 @@
     "34647512": {
       "pmid": "34647512",
       "titulo": "Emulgel: an effective drug delivery system.",
+      "autores": "Talat M et al.",
       "revista": "Drug Dev Ind Pharm",
       "anio": 2021,
       "doi": "10.1080/03639045.2021.1993889",
@@ -5812,6 +6022,7 @@
     "34660626": {
       "pmid": "34660626",
       "titulo": "Comparison of the Efficacy of Melasma Treatments: A Network Meta-Analysis of Randomized Controlled Trials.",
+      "autores": "Liu Y et al.",
       "revista": "Front Med (Lausanne)",
       "anio": 2021,
       "doi": "10.3389/fmed.2021.713554",
@@ -5840,6 +6051,7 @@
     "34691199": {
       "pmid": "34691199",
       "titulo": "Dermatology: how to manage acne vulgaris.",
+      "autores": "Leung AK et al.",
       "revista": "Drugs Context",
       "anio": 2021,
       "doi": "10.7573/dic.2021-8-6",
@@ -5867,6 +6079,7 @@
     "34696155": {
       "pmid": "34696155",
       "titulo": "Effect of Blue Light on Acne Vulgaris: A Systematic Review.",
+      "autores": "Diogo MLG et al.",
       "revista": "Sensors (Basel)",
       "anio": 2021,
       "doi": "10.3390/s21206943",
@@ -5895,6 +6108,7 @@
     "34698021": {
       "pmid": "34698021",
       "titulo": "Challenges in Sun Protection.",
+      "autores": "Surber C et al.",
       "revista": "Curr Probl Dermatol",
       "anio": 2021,
       "doi": "10.1159/000517590",
@@ -5922,6 +6136,7 @@
     "34729012": {
       "pmid": "34729012",
       "titulo": "Prevention and Care for Incontinence-Associated Dermatitis Among Older Adults: A Systematic Review.",
+      "autores": "Banharak S et al.",
       "revista": "J Multidiscip Healthc",
       "anio": 2021,
       "doi": "10.2147/JMDH.S329672",
@@ -5949,6 +6164,7 @@
     "34812859": {
       "pmid": "34812859",
       "titulo": "Management of Acne Vulgaris: A Review.",
+      "autores": "Eichenfield DZ et al.",
       "revista": "JAMA",
       "anio": 2021,
       "doi": "10.1001/jama.2021.17633",
@@ -5976,6 +6192,7 @@
     "34828780": {
       "pmid": "34828780",
       "titulo": "Current Insights into Atopic March.",
+      "autores": "Tsuge M et al.",
       "revista": "Children (Basel)",
       "anio": 2021,
       "doi": "10.3390/children8111067",
@@ -6003,6 +6220,7 @@
     "34910367": {
       "pmid": "34910367",
       "titulo": "Evaluation of the anti-wrinkle effect of a lipophilic pro-vitamin C derivative, tetra-isopalmitoyl ascorbic acid.",
+      "autores": "Yokota M et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2022,
       "doi": "10.1111/jocd.14604",
@@ -6030,6 +6248,7 @@
     "34933842": {
       "pmid": "34933842",
       "titulo": "Oral intake of a new full-spectrum hyaluronan improves skin profilometry and ageing: a randomized, double-blind, placebo-controlled clinical trial.",
+      "autores": "Michelotti A et al.",
       "revista": "Eur J Dermatol",
       "anio": 2021,
       "doi": "10.1684/ejd.2021.4176",
@@ -6057,6 +6276,7 @@
     "34959294": {
       "pmid": "34959294",
       "titulo": "Vehicles for Drug Delivery and Cosmetic Moisturizers: Review and Comparison.",
+      "autores": "Barnes TM et al.",
       "revista": "Pharmaceutics",
       "anio": 2021,
       "doi": "10.3390/pharmaceutics13122012",
@@ -6084,6 +6304,7 @@
     "35076997": {
       "pmid": "35076997",
       "titulo": "Post-acne erythema treatment: A systematic review of the literature.",
+      "autores": "Kalantari Y et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2022,
       "doi": "10.1111/jocd.14804",
@@ -6111,6 +6332,7 @@
     "35104917": {
       "pmid": "35104917",
       "titulo": "Rosacea management: A comprehensive review.",
+      "autores": "Sharma A et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2022,
       "doi": "10.1111/jocd.14816",
@@ -6138,6 +6360,7 @@
     "35158001": {
       "pmid": "35158001",
       "titulo": "Disorders of hyperpigmentation. Part II. Review of management and treatment options for hyperpigmentation.",
+      "autores": "Ko D et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 2023,
       "doi": "10.1016/j.jaad.2021.12.065",
@@ -6165,6 +6388,7 @@
     "35217280": {
       "pmid": "35217280",
       "titulo": "Randomized trial of topical ascorbic acid in DMSO versus imiquimod for the treatment of basal cell carcinoma.",
+      "autores": "Burke B et al.",
       "revista": "Biomed Pharmacother",
       "anio": 2022,
       "doi": "10.1016/j.biopha.2022.112710",
@@ -6192,6 +6416,7 @@
     "35229368": {
       "pmid": "35229368",
       "titulo": "Melasma: The need for tailored photoprotection to improve clinical outcomes.",
+      "autores": "Morgado-Carrasco D et al.",
       "revista": "Photodermatol Photoimmunol Photomed",
       "anio": 2022,
       "doi": "10.1111/phpp.12783",
@@ -6220,6 +6445,7 @@
     "35335373": {
       "pmid": "35335373",
       "titulo": "Skin Cleansing without or with Compromise: Soaps and Syndets.",
+      "autores": "Mijaljica D et al.",
       "revista": "Molecules",
       "anio": 2022,
       "doi": "10.3390/molecules27062010",
@@ -6247,6 +6473,7 @@
     "35620028": {
       "pmid": "35620028",
       "titulo": "Topical tretinoin for treating photoaging: A systematic review of randomized controlled trials.",
+      "autores": "Sitohang IBS et al.",
       "revista": "Int J Womens Dermatol",
       "anio": 2022,
       "doi": "10.1097/JW9.0000000000000003",
@@ -6274,6 +6501,7 @@
     "35642229": {
       "pmid": "35642229",
       "titulo": "Topical Treatments for Melasma and Their Mechanism of Action.",
+      "autores": "González-Molina V et al.",
       "revista": "J Clin Aesthet Dermatol",
       "anio": 2022,
       "doi": null,
@@ -6304,6 +6532,7 @@
     "35674757": {
       "pmid": "35674757",
       "titulo": "A Prospective, Randomized, Double-Blind, Vehicle-Controlled Study Evaluating the Efficacy, Safety, and Patient Satisfaction of Tretinoin 0.05% Lotion for Chest Rejuvenation.",
+      "autores": "Wood E et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2022,
       "doi": "10.36849/JDD.6658",
@@ -6331,6 +6560,7 @@
     "35682048": {
       "pmid": "35682048",
       "titulo": "Adverse Events in Isotretinoin Therapy: A Single-Arm Meta-Analysis.",
+      "autores": "Kapała J et al.",
       "revista": "Int J Environ Res Public Health",
       "anio": 2022,
       "doi": "10.3390/ijerph19116463",
@@ -6359,6 +6589,7 @@
     "35720053": {
       "pmid": "35720053",
       "titulo": "Dermatology: how to manage acne in skin of colour.",
+      "autores": "Chiang C et al.",
       "revista": "Drugs Context",
       "anio": 2022,
       "doi": "10.7573/dic.2021-10-9",
@@ -6386,6 +6617,7 @@
     "35789996": {
       "pmid": "35789996",
       "titulo": "A systematic review and network meta-analysis of topical pharmacological, oral pharmacological, physical and combined treatments for acne vulgaris.",
+      "autores": "Mavranezouli I et al.",
       "revista": "Br J Dermatol",
       "anio": 2022,
       "doi": "10.1111/bjd.21739",
@@ -6415,6 +6647,7 @@
     "35841269": {
       "pmid": "35841269",
       "titulo": "Acne treatment review and future perspectives.",
+      "autores": "Mohsin N et al.",
       "revista": "Dermatol Ther",
       "anio": 2022,
       "doi": "10.1111/dth.15719",
@@ -6442,6 +6675,7 @@
     "35854432": {
       "pmid": "35854432",
       "titulo": "Medical therapies for melasma.",
+      "autores": "Mahajan VK et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2022,
       "doi": "10.1111/jocd.15242",
@@ -6469,6 +6703,7 @@
     "35888607": {
       "pmid": "35888607",
       "titulo": "Moisturizer in Patients with Inflammatory Skin Diseases.",
+      "autores": "Kang SY et al.",
       "revista": "Medicina (Kaunas)",
       "anio": 2022,
       "doi": "10.3390/medicina58070888",
@@ -6496,6 +6731,7 @@
     "35888655": {
       "pmid": "35888655",
       "titulo": "The Low-Fluence Q-Switched Nd:YAG Laser Treatment for Melasma: A Systematic Review.",
+      "autores": "Lee YS et al.",
       "revista": "Medicina (Kaunas)",
       "anio": 2022,
       "doi": "10.3390/medicina58070936",
@@ -6523,6 +6759,7 @@
     "35929658": {
       "pmid": "35929658",
       "titulo": "S2k guideline: Rosacea.",
+      "autores": "Clanner-Engelshofen BM et al.",
       "revista": "J Dtsch Dermatol Ges",
       "anio": 2022,
       "doi": "10.1111/ddg.14849",
@@ -6550,6 +6787,7 @@
     "35934431": {
       "pmid": "35934431",
       "titulo": "Photoaging and Topical Rejuvenation.",
+      "autores": "Berry K et al.",
       "revista": "Facial Plast Surg Clin North Am",
       "anio": 2022,
       "doi": "10.1016/j.fsc.2022.03.003",
@@ -6578,6 +6816,7 @@
     "36176207": {
       "pmid": "36176207",
       "titulo": "Applications of bakuchiol in dermatology: Systematic review of the literature.",
+      "autores": "Puyana C et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2022,
       "doi": "10.1111/jocd.15420",
@@ -6606,6 +6845,7 @@
     "36200921": {
       "pmid": "36200921",
       "titulo": "Benefits of topical hyaluronic acid for skin quality and signs of skin aging: From literature review to clinical evidence.",
+      "autores": "Bravo B et al.",
       "revista": "Dermatol Ther",
       "anio": 2022,
       "doi": "10.1111/dth.15903",
@@ -6633,6 +6873,7 @@
     "36206809": {
       "pmid": "36206809",
       "titulo": "Oral Supplementation and Systemic Drugs for Skin Aging: A Narrative Review.",
+      "autores": "Morgado-Carrasco D et al.",
       "revista": "Actas Dermosifiliogr",
       "anio": 2023,
       "doi": "10.1016/j.ad.2022.09.014",
@@ -6662,6 +6903,7 @@
     "36220974": {
       "pmid": "36220974",
       "titulo": "Use of Retinoids in Topical Antiaging Treatments: A Focused Review of Clinical Evidence for Conventional and Nanoformulations.",
+      "autores": "Milosheska D et al.",
       "revista": "Adv Ther",
       "anio": 2022,
       "doi": "10.1007/s12325-022-02319-7",
@@ -6690,6 +6932,7 @@
     "36409588": {
       "pmid": "36409588",
       "titulo": "Expert consensus on holistic skin care routine: Focus on acne, rosacea, atopic dermatitis, and sensitive skin syndrome.",
+      "autores": "Goh CL et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2023,
       "doi": "10.1111/jocd.15519",
@@ -6719,6 +6962,7 @@
     "36447117": {
       "pmid": "36447117",
       "titulo": "Treatment of Acne Vulgaris During Pregnancy and Lactation: A Narrative Review.",
+      "autores": "Ly S et al.",
       "revista": "Dermatol Ther (Heidelb)",
       "anio": 2023,
       "doi": "10.1007/s13555-022-00854-3",
@@ -6746,6 +6990,7 @@
     "36606378": {
       "pmid": "36606378",
       "titulo": "Tranexamic acid in melasma: A focused review on drug administration routes.",
+      "autores": "Konisky H et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2023,
       "doi": "10.1111/jocd.15589",
@@ -6773,6 +7018,7 @@
     "36717288": {
       "pmid": "36717288",
       "titulo": "The effectiveness of a hydrocolloid crusting method versus standard care in the treatment of incontinence-associated dermatitis among adult patients in an acute care setting: A randomised controlled trial.",
+      "autores": "Gunasegaran N et al.",
       "revista": "J Tissue Viability",
       "anio": 2023,
       "doi": "10.1016/j.jtv.2023.01.007",
@@ -6800,6 +7046,7 @@
     "36751330": {
       "pmid": "36751330",
       "titulo": "Ichthyosis vulgaris: An updated review.",
+      "autores": "Jaffar H et al.",
       "revista": "Skin Health Dis",
       "anio": 2023,
       "doi": "10.1002/ski2.187",
@@ -6827,6 +7074,7 @@
     "36835450": {
       "pmid": "36835450",
       "titulo": "Melatonin in Dermatologic Allergic Diseases and Other Skin Conditions: Current Trends and Reports.",
+      "autores": "Bešlić I et al.",
       "revista": "Int J Mol Sci",
       "anio": 2023,
       "doi": "10.3390/ijms24044039",
@@ -6854,6 +7102,7 @@
     "36999457": {
       "pmid": "36999457",
       "titulo": "A review of the use of beeswax in skincare.",
+      "autores": "Nong Y et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2023,
       "doi": "10.1111/jocd.15718",
@@ -6881,6 +7130,7 @@
     "37099847": {
       "pmid": "37099847",
       "titulo": "Skin assessments and interventions for maintaining skin integrity in nursing practice: An umbrella review.",
+      "autores": "Fastner A et al.",
       "revista": "Int J Nurs Stud",
       "anio": 2023,
       "doi": "10.1016/j.ijnurstu.2023.104495",
@@ -6908,6 +7158,7 @@
     "37128827": {
       "pmid": "37128827",
       "titulo": "Efficacy of topical vitamin C in melasma and photoaging: A systematic review.",
+      "autores": "Correia G et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2023,
       "doi": "10.1111/jocd.15748",
@@ -6935,6 +7186,7 @@
     "37169404": {
       "pmid": "37169404",
       "titulo": "Photoaging and Topical Rejuvenation.",
+      "autores": "Berry K et al.",
       "revista": "Clin Plast Surg",
       "anio": 2023,
       "doi": "10.1016/j.cps.2022.12.003",
@@ -6963,6 +7215,7 @@
     "37276158": {
       "pmid": "37276158",
       "titulo": "Ceramide-Containing Adjunctive Skin Care for Skin Barrier Restoration During Acne Vulgaris Treatment.",
+      "autores": "Draelos ZD et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2023,
       "doi": "10.36849/JDD.7142",
@@ -6993,6 +7246,7 @@
     "37315800": {
       "pmid": "37315800",
       "titulo": "Petroleum jelly: A comprehensive review of its history, uses, and safety.",
+      "autores": "Kamrani P et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 2024,
       "doi": "10.1016/j.jaad.2023.06.010",
@@ -7020,6 +7274,7 @@
     "37326860": {
       "pmid": "37326860",
       "titulo": "Effectiveness of laser and topical tranexamic acid combination therapy in melasma: An updated systematic review and meta-analysis of randomized controlled trials.",
+      "autores": "Khan QA et al.",
       "revista": "Lasers Med Sci",
       "anio": 2023,
       "doi": "10.1007/s10103-023-03810-5",
@@ -7048,6 +7303,7 @@
     "37383337": {
       "pmid": "37383337",
       "titulo": "Using injectable fillers for chin and jawline rejuvenation.",
+      "autores": "Go BC et al.",
       "revista": "World J Otorhinolaryngol Head Neck Surg",
       "anio": 2023,
       "doi": "10.1002/wjo2.93",
@@ -7075,6 +7331,7 @@
     "37457606": {
       "pmid": "37457606",
       "titulo": "Azelaic Acid Versus Hydroquinone for Managing Patients With Melasma: Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "autores": "Albzea W et al.",
       "revista": "Cureus",
       "anio": 2023,
       "doi": "10.7759/cureus.41796",
@@ -7102,6 +7359,7 @@
     "37487721": {
       "pmid": "37487721",
       "titulo": "Comparative Efficacy of Pharmacological Treatments for Acne Vulgaris: A Network Meta-Analysis of 221 Randomized Controlled Trials.",
+      "autores": "Huang CY et al.",
       "revista": "Ann Fam Med",
       "anio": 2023,
       "doi": "10.1370/afm.2995",
@@ -7130,6 +7388,7 @@
     "37550898": {
       "pmid": "37550898",
       "titulo": "A systematic review to evaluate the efficacy of azelaic acid in the management of acne, rosacea, melasma and skin aging.",
+      "autores": "King S et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2023,
       "doi": "10.1111/jocd.15923",
@@ -7159,6 +7418,7 @@
     "37577796": {
       "pmid": "37577796",
       "titulo": "A hyaluronic acid-based micro-filler improves superficial wrinkles and skin quality: a randomized prospective controlled multicenter study.",
+      "autores": "Fanian F et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2023,
       "doi": "10.1080/09546634.2023.2216323",
@@ -7187,6 +7447,7 @@
     "37584240": {
       "pmid": "37584240",
       "titulo": "The efficacy and safety of microneedling with topical tranexamic acid for melasma treatment: A systematic review and meta-analysis.",
+      "autores": "Feng X et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2024,
       "doi": "10.1111/jocd.15965",
@@ -7215,6 +7476,7 @@
     "37717558": {
       "pmid": "37717558",
       "titulo": "The Skin Barrier and Moisturization: Function, Disruption, and Mechanisms of Repair.",
+      "autores": "Rajkumar J et al.",
       "revista": "Skin Pharmacol Physiol",
       "anio": 2023,
       "doi": "10.1159/000534136",
@@ -7243,6 +7505,7 @@
     "37894698": {
       "pmid": "37894698",
       "titulo": "A Comprehensive Bibliographic Review Concerning the Efficacy of Organic Acids for Chemical Peels Treating Acne Vulgaris.",
+      "autores": "Măgerușan ȘE et al.",
       "revista": "Molecules",
       "anio": 2023,
       "doi": "10.3390/molecules28207219",
@@ -7270,6 +7533,7 @@
     "37903073": {
       "pmid": "37903073",
       "titulo": "Skin ageing and topical rejuvenation strategies.",
+      "autores": "Griffiths TW et al.",
       "revista": "Br J Dermatol",
       "anio": 2023,
       "doi": "10.1093/bjd/ljad282",
@@ -7297,6 +7561,7 @@
     "37977681": {
       "pmid": "37977681",
       "titulo": "Chemical Peels in Treatment of Melasma.",
+      "autores": "Sarkar R et al.",
       "revista": "Dermatol Clin",
       "anio": 2024,
       "doi": "10.1016/j.det.2023.06.003",
@@ -7324,6 +7589,7 @@
     "37998335": {
       "pmid": "37998335",
       "titulo": "Acne Transcriptomics: Fundamentals of Acne Pathogenesis and Isotretinoin Treatment.",
+      "autores": "Melnik BC",
       "revista": "Cells",
       "anio": 2023,
       "doi": "10.3390/cells12222600",
@@ -7351,6 +7617,7 @@
     "38002296": {
       "pmid": "38002296",
       "titulo": "Human Skin Aging and the Anti-Aging Properties of Retinol.",
+      "autores": "Quan T",
       "revista": "Biomolecules",
       "anio": 2023,
       "doi": "10.3390/biom13111614",
@@ -7380,6 +7647,7 @@
     "38076662": {
       "pmid": "38076662",
       "titulo": "Acne vulgaris: A review of the pathophysiology, treatment, and recent nanotechnology based advances.",
+      "autores": "Vasam M et al.",
       "revista": "Biochem Biophys Rep",
       "anio": 2023,
       "doi": "10.1016/j.bbrep.2023.101578",
@@ -7407,6 +7675,7 @@
     "38099013": {
       "pmid": "38099013",
       "titulo": "Topical and Systemic Therapies in Melasma: A Systematic Review.",
+      "autores": "Sarkar R et al.",
       "revista": "Indian Dermatol Online J",
       "anio": 2023,
       "doi": "10.4103/idoj.idoj_490_22",
@@ -7436,6 +7705,7 @@
     "38140732": {
       "pmid": "38140732",
       "titulo": "Epidermal barrier function in dry, flaky and sensitive skin: A narrative review.",
+      "autores": "Fluhr JW et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2024,
       "doi": "10.1111/jdv.19745",
@@ -7463,6 +7733,7 @@
     "38154809": {
       "pmid": "38154809",
       "titulo": "Managing acne vulgaris: an update.",
+      "autores": "Santer M et al.",
       "revista": "Drug Ther Bull",
       "anio": 2023,
       "doi": "10.1136/dtb.2023.000051",
@@ -7490,6 +7761,7 @@
     "38282869": {
       "pmid": "38282869",
       "titulo": "The multiple uses of azelaic acid in dermatology: mechanism of action, preparations, and potential therapeutic applications.",
+      "autores": "Sauer N et al.",
       "revista": "Postepy Dermatol Alergol",
       "anio": 2023,
       "doi": "10.5114/ada.2023.133955",
@@ -7518,6 +7790,7 @@
     "38299457": {
       "pmid": "38299457",
       "titulo": "Efficacy of ceramides and niacinamide-containing moisturizer versus hydrophilic cream in combination with topical anti-acne treatment in mild to moderate acne vulgaris: A split face, double-blinded, randomized controlled trial.",
+      "autores": "Tempark T et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2024,
       "doi": "10.1111/jocd.16212",
@@ -7546,6 +7819,7 @@
     "38300170": {
       "pmid": "38300170",
       "titulo": "Guidelines of care for the management of acne vulgaris.",
+      "autores": "Reynolds RV et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 2024,
       "doi": "10.1016/j.jaad.2023.12.017",
@@ -7576,6 +7850,7 @@
     "38312314": {
       "pmid": "38312314",
       "titulo": "Interaction between the microbiota and the skin barrier in aging skin: a comprehensive review.",
+      "autores": "Woo YR et al.",
       "revista": "Front Physiol",
       "anio": 2024,
       "doi": "10.3389/fphys.2024.1322205",
@@ -7604,6 +7879,7 @@
     "38338710": {
       "pmid": "38338710",
       "titulo": "Skin Protection by Carotenoid Pigments.",
+      "autores": "Flieger J et al.",
       "revista": "Int J Mol Sci",
       "anio": 2024,
       "doi": "10.3390/ijms25031431",
@@ -7631,6 +7907,7 @@
     "38446755": {
       "pmid": "38446755",
       "titulo": "Frequent oil baths and skin barrier during infancy in the PreventADALL study.",
+      "autores": "Rehbinder EM et al.",
       "revista": "Br J Dermatol",
       "anio": 2024,
       "doi": "10.1093/bjd/ljae091",
@@ -7660,6 +7937,7 @@
     "38453786": {
       "pmid": "38453786",
       "titulo": "Management of Acne in Pregnancy.",
+      "autores": "Rau A et al.",
       "revista": "Am J Clin Dermatol",
       "anio": 2024,
       "doi": "10.1007/s40257-024-00851-6",
@@ -7690,6 +7968,7 @@
     "38530985": {
       "pmid": "38530985",
       "titulo": "Chemical Peels for Melasma: A Systematic Review.",
+      "autores": "Sarkar R et al.",
       "revista": "Dermatol Surg",
       "anio": 2024,
       "doi": "10.1097/DSS.0000000000004167",
@@ -7717,6 +7996,7 @@
     "38549597": {
       "pmid": "38549597",
       "titulo": "THE USE OF TRANEXAMIC ACID IN DERMATOLOGY.",
+      "autores": "Gaćina K et al.",
       "revista": "Acta Clin Croat",
       "anio": 2023,
       "doi": "10.20471/acc.2023.62.02.16",
@@ -7744,6 +8024,7 @@
     "38667776": {
       "pmid": "38667776",
       "titulo": "Unlocking the Therapeutic Potential of Marine Collagen: A Scientific Exploration for Delaying Skin Aging.",
+      "autores": "Rahman A et al.",
       "revista": "Mar Drugs",
       "anio": 2024,
       "doi": "10.3390/md22040159",
@@ -7771,6 +8052,7 @@
     "38695936": {
       "pmid": "38695936",
       "titulo": "The role of vitamins and nutrients in rosacea.",
+      "autores": "Algarin YA et al.",
       "revista": "Arch Dermatol Res",
       "anio": 2024,
       "doi": "10.1007/s00403-024-02895-4",
@@ -7800,6 +8082,7 @@
     "38722460": {
       "pmid": "38722460",
       "titulo": "Niacinamide: a review on dermal delivery strategies and clinical evidence.",
+      "autores": "Ong RR et al.",
       "revista": "Drug Deliv Transl Res",
       "anio": 2024,
       "doi": "10.1007/s13346-024-01593-y",
@@ -7829,6 +8112,7 @@
     "38724796": {
       "pmid": "38724796",
       "titulo": "American Academy of Dermatology Guidelines for Managing Atopic Dermatitis.",
+      "autores": "Robinson L et al.",
       "revista": "Adv Exp Med Biol",
       "anio": 2024,
       "doi": "10.1007/978-3-031-54513-9_18",
@@ -7856,6 +8140,7 @@
     "38725769": {
       "pmid": "38725769",
       "titulo": "Efficacy of Topical Treatments in the Management of Mild-to-Moderate Acne Vulgaris: A Systematic Review.",
+      "autores": "Althwanay A et al.",
       "revista": "Cureus",
       "anio": 2024,
       "doi": "10.7759/cureus.57909",
@@ -7884,6 +8169,7 @@
     "38772426": {
       "pmid": "38772426",
       "titulo": "Sunscreens part 1: Mechanisms and efficacy.",
+      "autores": "Abdel Azim S et al.",
       "revista": "J Am Acad Dermatol",
       "anio": 2025,
       "doi": "10.1016/j.jaad.2024.02.065",
@@ -7912,6 +8198,7 @@
     "38800358": {
       "pmid": "38800358",
       "titulo": "Melasma: A Step-by-Step Approach Towards a Multimodal Combination Therapy.",
+      "autores": "Philipp-Dormston WG",
       "revista": "Clin Cosmet Investig Dermatol",
       "anio": 2024,
       "doi": "10.2147/CCID.S372456",
@@ -7940,6 +8227,7 @@
     "38807451": {
       "pmid": "38807451",
       "titulo": "Efficacy of Treatments in Reducing Inflammatory Lesion Count in Rosacea: A Systematic Review.",
+      "autores": "Geng RSQ et al.",
       "revista": "J Cutan Med Surg",
       "anio": 2024,
       "doi": "10.1177/12034754241253195",
@@ -7967,6 +8255,7 @@
     "38829483": {
       "pmid": "38829483",
       "titulo": "Effectiveness of topical hyaluronic acid of different molecular weights in xerosis cutis treatment in elderly: a double-blind, randomized controlled trial.",
+      "autores": "Muhammad P et al.",
       "revista": "Arch Dermatol Res",
       "anio": 2024,
       "doi": "10.1007/s00403-024-03003-2",
@@ -7994,6 +8283,7 @@
     "38853652": {
       "pmid": "38853652",
       "titulo": "Challenges and real-world solutions for adoption of holistic skincare routine (cleansing, treatment, moisturization, and photoprotection) in acne, rosacea, atopic dermatitis, and sensitive skin: An expert consensus.",
+      "autores": "Goh CL et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2024,
       "doi": "10.1111/jocd.16396",
@@ -8022,6 +8312,7 @@
     "38881445": {
       "pmid": "38881445",
       "titulo": "Top weapons in skin aging and actives to target the consequences of skin cell senescence.",
+      "autores": "Draelos Z et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2024,
       "doi": "10.1111/jdv.19648",
@@ -8050,6 +8341,7 @@
     "38896402": {
       "pmid": "38896402",
       "titulo": "An Update on New and Existing Treatments for the Management of Melasma.",
+      "autores": "Gan C et al.",
       "revista": "Am J Clin Dermatol",
       "anio": 2024,
       "doi": "10.1007/s40257-024-00863-2",
@@ -8077,6 +8369,7 @@
     "38896825": {
       "pmid": "38896825",
       "titulo": "Common Skin Conditions in Children and Adolescents: Acne.",
+      "autores": "Zha M et al.",
       "revista": "FP Essent",
       "anio": 2024,
       "doi": null,
@@ -8104,6 +8397,7 @@
     "38905551": {
       "pmid": "38905551",
       "titulo": "Rosacea: Common Questions and Answers.",
+      "autores": "Frazier W et al.",
       "revista": "Am Fam Physician",
       "anio": 2024,
       "doi": null,
@@ -8132,6 +8426,7 @@
     "38924160": {
       "pmid": "38924160",
       "titulo": "Photoprotection: Current developments and controversies.",
+      "autores": "Pellacani G et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2024,
       "doi": "10.1111/jdv.19677",
@@ -8160,6 +8455,7 @@
     "38943431": {
       "pmid": "38943431",
       "titulo": "Efficacy of topical treatments for mild-to-moderate acne: A systematic review and meta-analysis of randomized control trials.",
+      "autores": "Kakpovbia EE et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2025,
       "doi": "10.1111/jdv.20154",
@@ -8188,6 +8484,7 @@
     "39021147": {
       "pmid": "39021147",
       "titulo": "Emollient application from birth to prevent eczema in high-risk children: the BEEP RCT.",
+      "autores": "Bradshaw LE et al.",
       "revista": "Health Technol Assess",
       "anio": 2024,
       "doi": "10.3310/RHDN9613",
@@ -8218,6 +8515,7 @@
     "39105474": {
       "pmid": "39105474",
       "titulo": "Topical anti-inflammatory treatments for eczema: network meta-analysis.",
+      "autores": "Lax SJ et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2024,
       "doi": "10.1002/14651858.CD015064.pub2",
@@ -8246,6 +8544,7 @@
     "39108105": {
       "pmid": "39108105",
       "titulo": "Antioxidants for Skin Health.",
+      "autores": "Kumar V et al.",
       "revista": "Recent Adv Food Nutr Agric",
       "anio": 2025,
       "doi": "10.2174/012772574X311177240710100118",
@@ -8274,6 +8573,7 @@
     "39113291": {
       "pmid": "39113291",
       "titulo": "The role of ceramides in skin barrier function and the importance of their correct formulation for skincare applications.",
+      "autores": "Schild J et al.",
       "revista": "Int J Cosmet Sci",
       "anio": 2024,
       "doi": "10.1111/ics.12972",
@@ -8301,6 +8601,7 @@
     "39128883": {
       "pmid": "39128883",
       "titulo": "Cosmetic retinoid use in photoaged skin: A review of the compounds, their use and mechanisms of action.",
+      "autores": "Mambwe B et al.",
       "revista": "Int J Cosmet Sci",
       "anio": 2025,
       "doi": "10.1111/ics.13013",
@@ -8328,6 +8629,7 @@
     "39239956": {
       "pmid": "39239956",
       "titulo": "Low-dose isotretinoin for the management of rosacea: A systematic review and meta-analysis.",
+      "autores": "King A et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2025,
       "doi": "10.1111/jdv.20315",
@@ -8356,6 +8658,7 @@
     "39269130": {
       "pmid": "39269130",
       "titulo": "Acne and the cutaneous microbiome: A systematic review of mechanisms and implications for treatments.",
+      "autores": "Podwojniak A et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2025,
       "doi": "10.1111/jdv.20332",
@@ -8383,6 +8686,7 @@
     "39301780": {
       "pmid": "39301780",
       "titulo": "Efficacy and Tolerability of a Novel Cosmetic and Over-the-Counter Facial Acne Regimen Versus a Prescription Treatment.",
+      "autores": "Huang P et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2025,
       "doi": "10.1111/jocd.16568",
@@ -8411,6 +8715,7 @@
     "39339028": {
       "pmid": "39339028",
       "titulo": "Efficacy and Safety of Poly-l-Lactic Acid in Facial Aesthetics: A Systematic Review.",
+      "autores": "Signori R et al.",
       "revista": "Polymers (Basel)",
       "anio": 2024,
       "doi": "10.3390/polym16182564",
@@ -8438,6 +8743,7 @@
     "39339047": {
       "pmid": "39339047",
       "titulo": "Poly-d,l-lactic Acid (PDLLA) Application in Dermatology: A Literature Review.",
+      "autores": "Lee KWA et al.",
       "revista": "Polymers (Basel)",
       "anio": 2024,
       "doi": "10.3390/polym16182583",
@@ -8465,6 +8771,7 @@
     "39348007": {
       "pmid": "39348007",
       "titulo": "Comparing Tretinoin to Other Topical Therapies in the Treatment of Skin Photoaging: A Systematic Review.",
+      "autores": "Siddiqui Z et al.",
       "revista": "Am J Clin Dermatol",
       "anio": 2024,
       "doi": "10.1007/s40257-024-00893-w",
@@ -8495,6 +8802,7 @@
     "39350932": {
       "pmid": "39350932",
       "titulo": "Tranexamic Acid for the Treatment of Hyperpigmentation and Telangiectatic Disorders Other Than Melasma: An Update.",
+      "autores": "Chen T et al.",
       "revista": "Clin Cosmet Investig Dermatol",
       "anio": 2024,
       "doi": "10.2147/CCID.S479411",
@@ -8522,6 +8830,7 @@
     "39415312": {
       "pmid": "39415312",
       "titulo": "Latin American consensus on the treatment of melasma.",
+      "autores": "Ocampo-Candiani J et al.",
       "revista": "Int J Dermatol",
       "anio": 2025,
       "doi": "10.1111/ijd.17522",
@@ -8550,6 +8859,7 @@
     "39420562": {
       "pmid": "39420562",
       "titulo": "An update on the pharmacological management of acne vulgaris: the state of the art.",
+      "autores": "Valente Duarte de Sousa IC",
       "revista": "Expert Opin Pharmacother",
       "anio": 2024,
       "doi": "10.1080/14656566.2024.2418986",
@@ -8577,6 +8887,7 @@
     "39440650": {
       "pmid": "39440650",
       "titulo": "Topical, light-based, and complementary interventions for acne: an overview of systematic reviews.",
+      "autores": "Yuan Y et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2024,
       "doi": "10.1002/14651858.CD014918.pub2",
@@ -8604,6 +8915,7 @@
     "39464747": {
       "pmid": "39464747",
       "titulo": "Azelaic Acid: Mechanisms of Action and Clinical Applications.",
+      "autores": "Feng X et al.",
       "revista": "Clin Cosmet Investig Dermatol",
       "anio": 2024,
       "doi": "10.2147/CCID.S485237",
@@ -8632,6 +8944,7 @@
     "39542559": {
       "pmid": "39542559",
       "titulo": "Innovations in Hyperpigmentation.",
+      "autores": "Obeng-Nyarko CN et al.",
       "revista": "Dermatol Clin",
       "anio": 2025,
       "doi": "10.1016/j.det.2024.08.009",
@@ -8659,6 +8972,7 @@
     "39545957": {
       "pmid": "39545957",
       "titulo": "[Skin aging and dermatoporosis-the chronic skin fragility syndrome].",
+      "autores": "Karakioulaki M",
       "revista": "Dermatologie (Heidelb)",
       "anio": 2024,
       "doi": "10.1007/s00105-024-05427-3",
@@ -8687,6 +9001,7 @@
     "39551973": {
       "pmid": "39551973",
       "titulo": "One Acne™: A holistic management approach to improve overall skin quality and treatment outcomes in acne with or without sensitive skin.",
+      "autores": "Kircik L et al.",
       "revista": "Int J Dermatol",
       "anio": 2025,
       "doi": "10.1111/ijd.17546",
@@ -8715,6 +9030,7 @@
     "39606894": {
       "pmid": "39606894",
       "titulo": "Darier disease: Current insights and challenges in pathogenesis and management.",
+      "autores": "Ettinger M et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2025,
       "doi": "10.1111/jdv.20448",
@@ -8742,6 +9058,7 @@
     "39719485": {
       "pmid": "39719485",
       "titulo": "A Systematic Review on the Effectiveness and Safety of Combining Biostimulators with Botulinum Toxin, Dermal Fillers, and Energy-Based Devices.",
+      "autores": "Tam E et al.",
       "revista": "Aesthetic Plast Surg",
       "anio": 2025,
       "doi": "10.1007/s00266-024-04627-5",
@@ -8769,6 +9086,7 @@
     "39913224": {
       "pmid": "39913224",
       "titulo": "Sunscreens: Mechanisms and Safety in Depth.",
+      "autores": "Chałupczak NV et al.",
       "revista": "J Drugs Dermatol",
       "anio": 2025,
       "doi": "10.36849/JDD.8102",
@@ -8796,6 +9114,7 @@
     "39998423": {
       "pmid": "39998423",
       "titulo": "Endocrine Controls of Skin Aging.",
+      "autores": "Böhm M et al.",
       "revista": "Endocr Rev",
       "anio": 2025,
       "doi": "10.1210/endrev/bnae034",
@@ -8823,6 +9142,7 @@
     "40072791": {
       "pmid": "40072791",
       "titulo": "Photoaging: Current Concepts on Molecular Mechanisms, Prevention, and Treatment.",
+      "autores": "Kaltchenko MV et al.",
       "revista": "Am J Clin Dermatol",
       "anio": 2025,
       "doi": "10.1007/s40257-025-00933-z",
@@ -8850,6 +9170,7 @@
     "40105778": {
       "pmid": "40105778",
       "titulo": "Malar bags: clinical features and therapeutic options.",
+      "autores": "Fanelli B et al.",
       "revista": "Ital J Dermatol Venerol",
       "anio": 2025,
       "doi": "10.23736/S2784-8671.25.08098-3",
@@ -8877,6 +9198,7 @@
     "40142720": {
       "pmid": "40142720",
       "titulo": "Frontal Fibrosing Alopecia in Men: A Review of the Literature.",
+      "autores": "Melián-Olivera A et al.",
       "revista": "J Clin Med",
       "anio": 2025,
       "doi": "10.3390/jcm14061914",
@@ -8904,6 +9226,7 @@
     "40145274": {
       "pmid": "40145274",
       "titulo": "Treatment of Solar Lentigines: A Systematic Review of Clinical Trials.",
+      "autores": "Mardani G et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2025,
       "doi": "10.1111/jocd.70133",
@@ -8932,6 +9255,7 @@
     "40231699": {
       "pmid": "40231699",
       "titulo": "Restoring Skin Hydration and Barrier Function: Mechanistic Insights Into Basic Emollients for Xerosis Cutis.",
+      "autores": "Fluhr JW et al.",
       "revista": "Int J Dermatol",
       "anio": 2025,
       "doi": "10.1111/ijd.17790",
@@ -8960,6 +9284,7 @@
     "40246142": {
       "pmid": "40246142",
       "titulo": "Efficacy of Widely Used Topical Drugs for Rosacea: A Systematic Review and Meta-Analysis.",
+      "autores": "Gao X et al.",
       "revista": "Actas Dermosifiliogr",
       "anio": 2025,
       "doi": "10.1016/j.ad.2024.12.026",
@@ -8989,6 +9314,7 @@
     "40265493": {
       "pmid": "40265493",
       "titulo": "Basic Emollients for Xerosis Cutis in Atopic Dermatitis: A Review of Clinical Studies.",
+      "autores": "Wollenberg A et al.",
       "revista": "Int J Dermatol",
       "anio": 2025,
       "doi": "10.1111/ijd.17793",
@@ -9016,6 +9342,7 @@
     "40377827": {
       "pmid": "40377827",
       "titulo": "\"Acne vulgaris: key insights, treatment, and future prospects\".",
+      "autores": "Bhatt J et al.",
       "revista": "Mol Divers",
       "anio": 2026,
       "doi": "10.1007/s11030-025-11209-3",
@@ -9043,6 +9370,7 @@
     "40400338": {
       "pmid": "40400338",
       "titulo": "A practical algorithm for the treatment of mild-to-moderate atopic dermatitis (AD) in pediatric patients in Europe: expert recommendations.",
+      "autores": "Augustin M et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2025,
       "doi": "10.1080/09546634.2025.2503281",
@@ -9070,6 +9398,7 @@
     "40408261": {
       "pmid": "40408261",
       "titulo": "Topical supplementation with physiological lipids rebalances the stratum corneum ceramide profile and strengthens skin barrier function in adults predisposed to atopic dermatitis.",
+      "autores": "Andrew PV et al.",
       "revista": "Br J Dermatol",
       "anio": 2025,
       "doi": "10.1093/bjd/ljaf200",
@@ -9098,6 +9427,7 @@
     "40420552": {
       "pmid": "40420552",
       "titulo": "Effect of 5-aminolaevulinic acid photodynamic therapy followed by sequential 30% supramolecular salicylic acid treatment in moderate-to-severe acne vulgaris: a prospective, randomized, split-face controlled study.",
+      "autores": "Yan Y et al.",
       "revista": "Clin Exp Dermatol",
       "anio": 2025,
       "doi": "10.1093/ced/llaf230",
@@ -9125,6 +9455,7 @@
     "40643063": {
       "pmid": "40643063",
       "titulo": "Skin cleansers and leave-on product interventions for preventing incontinence-associated dermatitis in adults.",
+      "autores": "Graham T et al.",
       "revista": "Cochrane Database Syst Rev",
       "anio": 2025,
       "doi": "10.1002/14651858.CD011627.pub3",
@@ -9153,6 +9484,7 @@
     "40681402": {
       "pmid": "40681402",
       "titulo": "Healthy skin, Healthy brain.",
+      "autores": "Yoon KN et al.",
       "revista": "J Dermatol Sci",
       "anio": 2025,
       "doi": "10.1016/j.jdermsci.2025.06.001",
@@ -9180,6 +9512,7 @@
     "40707570": {
       "pmid": "40707570",
       "titulo": "Comparative efficacy of topical interventions for facial photoaging: a network meta-analysis.",
+      "autores": "Lin L et al.",
       "revista": "Sci Rep",
       "anio": 2025,
       "doi": "10.1038/s41598-025-12597-0",
@@ -9210,6 +9543,7 @@
     "40730431": {
       "pmid": "40730431",
       "titulo": "Update to acne vulgaris treatment for Canadian practice.",
+      "autores": "Keow S et al.",
       "revista": "Can Fam Physician",
       "anio": 2025,
       "doi": "10.46747/cfp.710708455",
@@ -9239,6 +9573,7 @@
     "40776734": {
       "pmid": "40776734",
       "titulo": "The role of vitamin C on the skin.",
+      "autores": "Makhakhe L",
       "revista": "S Afr Fam Pract (2004)",
       "anio": 2025,
       "doi": "10.4102/safp.v67i1.6098",
@@ -9267,6 +9602,7 @@
     "40836652": {
       "pmid": "40836652",
       "titulo": "Treatment management for rosacea: current pharmacological and non-pharmacological options.",
+      "autores": "Volk K et al.",
       "revista": "Expert Rev Clin Pharmacol",
       "anio": 2025,
       "doi": "10.1080/17512433.2025.2550727",
@@ -9294,6 +9630,7 @@
     "40843925": {
       "pmid": "40843925",
       "titulo": "Axillary Hyperpigmentation Treatment: A Systematic Review of the Literature.",
+      "autores": "Vahabi SM et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2025,
       "doi": "10.1111/jocd.70418",
@@ -9321,6 +9658,7 @@
     "40871623": {
       "pmid": "40871623",
       "titulo": "Skin Aging and Carotenoids: A Systematic Review of Their Multifaceted Protective Mechanisms.",
+      "autores": "Stanescu C et al.",
       "revista": "Nutrients",
       "anio": 2025,
       "doi": "10.3390/nu17162596",
@@ -9348,6 +9686,7 @@
     "40952030": {
       "pmid": "40952030",
       "titulo": "Efficacy of Encorelane in Enhancing Barrier Function and Reducing Aging Signs in Sensitive Skin.",
+      "autores": "Wang L et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2025,
       "doi": "10.1111/jocd.70454",
@@ -9375,6 +9714,7 @@
     "41001139": {
       "pmid": "41001139",
       "titulo": "Effectiveness and safety of different dosing regimens of isotretinoin for acne vulgaris: a systematic review.",
+      "autores": "Lin L et al.",
       "revista": "Postepy Dermatol Alergol",
       "anio": 2025,
       "doi": "10.5114/ada.2025.153322",
@@ -9402,6 +9742,7 @@
     "41011144": {
       "pmid": "41011144",
       "titulo": "A Comprehensive Review of Azelaic Acid Pharmacological Properties, Clinical Applications, and Innovative Topical Formulations.",
+      "autores": "Petrovici AG et al.",
       "revista": "Pharmaceuticals (Basel)",
       "anio": 2025,
       "doi": "10.3390/ph18091273",
@@ -9430,6 +9771,7 @@
     "41014074": {
       "pmid": "41014074",
       "titulo": "Preventive and curative approaches to diaper dermatitis in children: a systematic review.",
+      "autores": "Octarica SG et al.",
       "revista": "Acta Dermatovenerol Alp Pannonica Adriat",
       "anio": 2025,
       "doi": null,
@@ -9457,6 +9799,7 @@
     "41025570": {
       "pmid": "41025570",
       "titulo": "Drug-Induced Periocular and Ocular Surface Disorders: An EAACI Position Paper.",
+      "autores": "Leonardi A et al.",
       "revista": "Allergy",
       "anio": 2025,
       "doi": "10.1111/all.70074",
@@ -9485,6 +9828,7 @@
     "41032001": {
       "pmid": "41032001",
       "titulo": "SkinspanTM: A Healthy Longevity Framework for Skin Aging.",
+      "autores": "Wyles SP et al.",
       "revista": "Mayo Clin Proc",
       "anio": 2025,
       "doi": "10.1016/j.mayocp.2025.07.027",
@@ -9512,6 +9856,7 @@
     "41134517": {
       "pmid": "41134517",
       "titulo": "What is New in Contact Allergy To Cosmetics for Physicians, Cosmetologists, and Cosmetic Users?",
+      "autores": "Sukakul T et al.",
       "revista": "Curr Allergy Asthma Rep",
       "anio": 2025,
       "doi": "10.1007/s11882-025-01226-5",
@@ -9539,6 +9884,7 @@
     "41184662": {
       "pmid": "41184662",
       "titulo": "Efficacy, Durability, and Safety of Collagen Biostimulators Based on Poly-L-Lactic Acid (PLLA) and Calcium Hydroxyapatite (CaHA) in the Face: A Systematic Review.",
+      "autores": "Ferreira ACM et al.",
       "revista": "Aesthetic Plast Surg",
       "anio": 2026,
       "doi": "10.1007/s00266-025-05412-8",
@@ -9566,6 +9912,7 @@
     "41302994": {
       "pmid": "41302994",
       "titulo": "An Updated Review of Topical Tretinoin in Dermatology: From Acne and Photoaging to Skin Cancer.",
+      "autores": "Balado-Simó P et al.",
       "revista": "J Clin Med",
       "anio": 2025,
       "doi": "10.3390/jcm14227958",
@@ -9593,6 +9940,7 @@
     "41307217": {
       "pmid": "41307217",
       "titulo": "Emerging topical therapies for melasma: a comparative analysis of efficacy and safety.",
+      "autores": "Suliman RS et al.",
       "revista": "J Dermatolog Treat",
       "anio": 2025,
       "doi": "10.1080/09546634.2025.2591502",
@@ -9623,6 +9971,7 @@
     "41362125": {
       "pmid": "41362125",
       "titulo": "Global consensus on the management of melanin hyperpigmentation disorders.",
+      "autores": "Passeron T et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2026,
       "doi": "10.1111/jdv.70185",
@@ -9651,6 +10000,7 @@
     "41386441": {
       "pmid": "41386441",
       "titulo": "Stretch Marks: Systematic Review of its Therapeutic Approach.",
+      "autores": "Algarra Sahuquillo J et al.",
       "revista": "Actas Dermosifiliogr",
       "anio": 2026,
       "doi": "10.1016/j.ad.2025.104553",
@@ -9679,6 +10029,7 @@
     "41412811": {
       "pmid": "41412811",
       "titulo": "Topical application of vitamin C and its derivatives in dermatology and cosmetics.",
+      "autores": "Hořavová H et al.",
       "revista": "Ceska Slov Farm",
       "anio": 2025,
       "doi": "10.36290/csf.2025.044",
@@ -9706,6 +10057,7 @@
     "41463312": {
       "pmid": "41463312",
       "titulo": "Hyaluronic Acid in Topical Applications: The Various Forms and Biological Effects of a Hero Molecule in the Cosmetics Industry.",
+      "autores": "Zanchetta C et al.",
       "revista": "Biomolecules",
       "anio": 2025,
       "doi": "10.3390/biom15121656",
@@ -9733,6 +10085,7 @@
     "41508749": {
       "pmid": "41508749",
       "titulo": "Targeting Melasma: Innovations in Pigment Deposition and Photoaging in Cosmetic Dermatology.",
+      "autores": "Liao T et al.",
       "revista": "J Cosmet Dermatol",
       "anio": 2026,
       "doi": "10.1111/jocd.70665",
@@ -9760,6 +10113,7 @@
     "41516911": {
       "pmid": "41516911",
       "titulo": "Substance-Based Medical Device in Wound Care: Bridging Regulatory Clarity and Therapeutic Innovation.",
+      "autores": "Ianev D et al.",
       "revista": "Polymers (Basel)",
       "anio": 2025,
       "doi": "10.3390/polym18010129",
@@ -9787,6 +10141,7 @@
     "41703218": {
       "pmid": "41703218",
       "titulo": "Prebiotics, Probiotics, and Postbiotics for Acne Vulgaris: A Systematic Review.",
+      "autores": "Warp PV et al.",
       "revista": "Dermatol Ther (Heidelb)",
       "anio": 2026,
       "doi": "10.1007/s13555-026-01659-4",
@@ -9814,6 +10169,7 @@
     "41846007": {
       "pmid": "41846007",
       "titulo": "Topical and systemic skin aging interventions: Evidence, pitfalls and perspectives.",
+      "autores": "Gürtler AL et al.",
       "revista": "Biochem Pharmacol",
       "anio": 2026,
       "doi": "10.1016/j.bcp.2026.117898",
@@ -9843,6 +10199,7 @@
     "41847987": {
       "pmid": "41847987",
       "titulo": "A Review of Post-Inflammatory Pigmentation Changes: Pathophysiology, Diagnosis and Treatment.",
+      "autores": "Yadav G et al.",
       "revista": "J Cutan Med Surg",
       "anio": 2026,
       "doi": "10.1177/12034754261427395",
@@ -9870,6 +10227,7 @@
     "41847993": {
       "pmid": "41847993",
       "titulo": "Update of the EuroGuiDerm evidence-based guideline for the treatment of acne-Short version.",
+      "autores": "Nast A et al.",
       "revista": "J Eur Acad Dermatol Venereol",
       "anio": 2026,
       "doi": "10.1111/jdv.70331",
@@ -9897,6 +10255,7 @@
     "41900080": {
       "pmid": "41900080",
       "titulo": "Glutathione in Skin Aging and Tissue Regeneration: A Systematic Review of Molecular Mechanisms, Redox Modulation, and Biomedical Implications.",
+      "autores": "Stanescu C et al.",
       "revista": "Molecules",
       "anio": 2026,
       "doi": "10.3390/molecules31060981",
@@ -9924,6 +10283,7 @@
     "41915360": {
       "pmid": "41915360",
       "titulo": "Expert Consensus on the Rational Approach to Isotretinoin Usage for Effective Management of Acne: ERAISE ACNE Recommendations.",
+      "autores": "Kandhari S et al.",
       "revista": "Dermatol Ther (Heidelb)",
       "anio": 2026,
       "doi": "10.1007/s13555-026-01681-6",
@@ -9951,6 +10311,7 @@
     "42244270": {
       "pmid": "42244270",
       "titulo": "Photoaging: Update on Pathogenesis, Prevention, and Treatment.",
+      "autores": "Tsai J et al.",
       "revista": "Ann Dermatol",
       "anio": 2026,
       "doi": "10.5021/ad.26.006",
@@ -9978,6 +10339,7 @@
     "42515667": {
       "pmid": "42515667",
       "titulo": "The Latest Advances in Rosacea Treatment: A Systematic Review.",
+      "autores": "Andrusiewicz A et al.",
       "revista": "Pharmaceuticals (Basel)",
       "anio": 2026,
       "doi": "10.3390/ph19070982",

@@ -11,6 +11,7 @@ from evidencia.clasificar import NIVEL_POR_TIPO, TIPOS_PUBMED, Nivel, clasificar
 BASE = Articulo(
     pmid="1",
     titulo="Título",
+    autores="Pérez A et al.",
     revista="Revista",
     anio=2020,
     doi=None,

@@ -20,6 +20,8 @@ TIPO_RETRACTADO = "Retracted Publication"
 class Articulo:
     pmid: str
     titulo: str
+    autores: str
+    """Como en las citas: "Hughes MC et al." (vacío si PubMed no tiene autores)."""
     revista: str
     anio: int | None
     doi: str | None
@@ -57,6 +59,17 @@ def _doi(articulo: ET.Element) -> str | None:
     return None
 
 
+def _autores(cita: ET.Element) -> str:
+    autores = list(cita.iterfind("Article/AuthorList/Author"))
+    if not autores:
+        return ""
+    primero = autores[0]
+    nombre = _texto(primero.find("CollectiveName")) or " ".join(
+        p for p in (_texto(primero.find("LastName")), _texto(primero.find("Initials"))) if p
+    )
+    return f"{nombre} et al." if len(autores) > 1 else nombre
+
+
 def _resumen(cita: ET.Element) -> str:
     partes = []
     for seccion in cita.iterfind("Article/Abstract/AbstractText"):
@@ -81,6 +94,7 @@ def _leer_articulo(articulo: ET.Element) -> Articulo:
     return Articulo(
         pmid=pmid,
         titulo=titulo,
+        autores=_autores(cita),
         revista=_texto(cita.find("Article/Journal/ISOAbbreviation"))
         or _texto(cita.find("Article/Journal/Title")),
         anio=_anio(cita),
