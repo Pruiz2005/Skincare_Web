@@ -81,6 +81,11 @@ Decisión de Paloma (2026-12-21), al ver que juzgar estudios exige formación ci
 ### Revisión en la terminal
 Un comando interactivo en lugar de una página de administración, que exigiría roles y permisos nuevos.
 
+## 2026-12-21 · Ampliación del catálogo
+
+### Ingredientes desde la web oficial de la marca, sin foto
+Decisión de Paloma. Open Beauty Facts no tiene ficha completa de muchos productos baratos que se venden en España (The Ordinary, Garnier, Deliplus…). Si falta, la lista de ingredientes se copia literalmente de la web oficial de la marca en España y se guarda con su dirección y la fecha en `scripts/catalogo/fichas-web.json`; el generador detecta los ingredientes clave igual que con Open Beauty Facts. Esos productos van sin foto, porque las fotos de las marcas no tienen licencia libre: la app muestra un icono de la categoría. Alternativas descartadas: limitarse a Open Beauty Facts (no resolvía el hueco de productos baratos) y copiar listas de webs de terceros como INCIDecoder (no son la fuente original). Más adelante se pueden subir fotos propias a Open Beauty Facts. El código de barras pasa a ser opcional, porque las webs de las marcas no siempre lo muestran.
+
 ## Pendiente
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
 - Ampliar el catálogo: faltan limpiadores baratos (menos de 10 €) para piel grasa o mixta, un sérum de niacinamida y un exfoliante BHA de dejar puesto.
