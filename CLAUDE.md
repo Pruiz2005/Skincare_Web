@@ -18,11 +18,14 @@ De momento la app es para España: solo se incluyen productos que se puedan comp
 - Tests: Vitest para la lógica de reglas
 - Más adelante: Supabase (Postgres) y Python para el procesamiento de PubMed
 
+El proyecto usa Next.js 16, que trae cambios respecto a versiones anteriores. Antes de usar una API de Next, consulta la documentación incluida en `node_modules/next/dist/docs/` (ver `AGENTS.md`).
+
 ## Comandos
 
 - `npm run dev`: servidor de desarrollo
 - `npm run build`: compilación de producción
 - `npm run lint`: ESLint
+- `npm run typecheck`: comprobación de tipos
 - `npm test`: tests (Vitest)
 
 ## Normas de trabajo
