@@ -34,8 +34,10 @@ export interface Producto {
   imagen: ImagenProducto | null;
   /** Fuente donde se comprobó la lista de ingredientes (INCI). */
   fuenteIngredientes: {
+    /** Ficha de Open Beauty Facts o página oficial de la marca. */
     url: string;
-    codigoBarras: string;
+    /** Opcional: las webs de las marcas no siempre lo muestran. */
+    codigoBarras: string | null;
     comprobado: string;
   };
 }

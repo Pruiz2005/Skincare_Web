@@ -12,16 +12,29 @@ const ICONO_CATEGORIA: Record<CategoriaPaso, string> = {
   fotoprotector: "☀️",
 };
 
+/** Tamaño a partir del cual cabe el texto "Foto no disponible" bajo el icono. */
+const TAMANO_CON_TEXTO = 96;
+
 /** Foto del producto, o un icono genérico de su categoría si no hay foto con licencia. */
 export function FotoProducto({ producto, tamano }: { producto: Producto; tamano: number }) {
   if (!producto.imagen) {
+    const conTexto = tamano >= TAMANO_CON_TEXTO;
     return (
       <div
-        className="flex items-center justify-center rounded-lg bg-stone-100"
-        style={{ width: tamano, height: tamano, fontSize: tamano / 2.5 }}
-        aria-hidden
+        role="img"
+        aria-label="Foto no disponible"
+        title="Foto no disponible"
+        className="flex shrink-0 flex-col items-center justify-center gap-1 rounded-lg bg-stone-100 text-center"
+        style={{ width: tamano, height: tamano }}
       >
-        {ICONO_CATEGORIA[producto.categoria]}
+        <span aria-hidden style={{ fontSize: conTexto ? tamano / 3.5 : tamano / 2.5 }}>
+          {ICONO_CATEGORIA[producto.categoria]}
+        </span>
+        {conTexto && (
+          <span aria-hidden className="px-1 text-[11px] leading-tight text-stone-500">
+            Foto no disponible
+          </span>
+        )}
       </div>
     );
   }

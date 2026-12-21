@@ -87,8 +87,11 @@ export function productoDesdeFila(fila: unknown): ResultadoFila {
   if (typeof d.sin_fragancia !== "boolean") return mal("sin_fragancia no es sí/no");
   const dondeComprar = listaDe(CANALES_VENTA, d.donde_comprar);
   if (!dondeComprar || dondeComprar.length === 0) return mal("dónde comprar no válido");
-  if (!textoNoVacio(d.fuente_ingredientes_url) || !textoNoVacio(d.codigo_barras) || !esFecha(d.ingredientes_comprobados)) {
+  if (!textoNoVacio(d.fuente_ingredientes_url) || !esFecha(d.ingredientes_comprobados)) {
     return mal("falta la fuente de los ingredientes");
+  }
+  if (d.codigo_barras !== null && d.codigo_barras !== undefined && !textoNoVacio(d.codigo_barras)) {
+    return mal("código de barras no válido");
   }
 
   let imagen: Producto["imagen"] = null;
@@ -123,7 +126,7 @@ export function productoDesdeFila(fila: unknown): ResultadoFila {
       imagen,
       fuenteIngredientes: {
         url: d.fuente_ingredientes_url,
-        codigoBarras: d.codigo_barras,
+        codigoBarras: d.codigo_barras ?? null,
         comprobado: d.ingredientes_comprobados,
       },
     },

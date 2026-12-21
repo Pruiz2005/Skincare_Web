@@ -47,7 +47,8 @@ describe("productoDesdeFila", () => {
       [{ ...fila(BASE), sin_fragancia: "si" }, "sin_fragancia"],
       [{ ...fila(BASE), donde_comprar: ["mercadillo"] }, "dónde comprar"],
       [{ ...fila(BASE), marca: "" }, "marca"],
-      [{ ...fila(BASE), codigo_barras: null }, "fuente"],
+      [{ ...fila(BASE), fuente_ingredientes_url: "" }, "fuente"],
+      [{ ...fila(BASE), codigo_barras: "" }, "código de barras"],
       [{ ...fila(BASE), imagen_url: "https://x", imagen_licencia: null }, "imagen"],
       [{ ...fila(BASE), precios: [] }, "sin precio"],
       [{ ...fila(BASE), precios: [{ euros: -3, tipo: "estimado", fecha: "2026-12-21" }] }, "sin precio"],
@@ -67,6 +68,11 @@ describe("productoDesdeFila", () => {
     const f = { ...fila(BASE), imagen_url: null, imagen_fuente_url: null, imagen_autoria: null, imagen_licencia: null };
     const r = productoDesdeFila(f);
     expect(r.ok && r.producto.imagen).toBeNull();
+  });
+
+  it("acepta un producto sin código de barras", () => {
+    const r = productoDesdeFila({ ...fila(BASE), codigo_barras: null });
+    expect(r.ok && r.producto.fuenteIngredientes.codigoBarras).toBeNull();
   });
 });
 
