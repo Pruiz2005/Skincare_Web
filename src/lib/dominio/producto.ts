@@ -2,7 +2,8 @@ import type { Ingrediente } from "./ingredientes";
 import type { TipoPiel } from "./perfil";
 import type { CategoriaPaso } from "./rutina";
 
-export type CanalVenta = "farmacia" | "supermercado" | "perfumeria" | "online";
+export const CANALES_VENTA = ["farmacia", "supermercado", "perfumeria", "online"] as const;
+export type CanalVenta = (typeof CANALES_VENTA)[number];
 
 export interface ImagenProducto {
   url: string;
