@@ -30,6 +30,7 @@ def con_tipos(*tipos: str) -> Articulo:
     ("tipos", "tipo", "nivel"),
     [
         (("Practice Guideline",), "guia", "alta"),
+        (("Consensus Statement",), "guia", "alta"),  # p. ej. el consenso ROSCO sobre rosácea
         (("Meta-Analysis",), "metaanalisis", "alta"),
         (("Network Meta-Analysis", "Systematic Review"), "metaanalisis", "alta"),
         (("Systematic Review",), "revision-sistematica", "alta"),

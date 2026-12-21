@@ -27,6 +27,7 @@ TIPOS_PUBMED: tuple[tuple[TipoEstudio, frozenset[str]], ...] = (
             {
                 "Practice Guideline",
                 "Guideline",
+                "Consensus Statement",
                 "Consensus Development Conference",
                 "Consensus Development Conference, NIH",
             }
