@@ -1,6 +1,8 @@
 "use client";
 
+import { ESTUDIOS } from "@/data/evidencia";
 import { INFO_INGREDIENTES } from "@/lib/dominio/ingredientes";
+import { resumirEvidencia, textoEvidencia } from "@/lib/motor/resumen-evidencia";
 import {
   ETIQUETA_CANAL,
   ETIQUETA_EVIDENCIA,
@@ -115,11 +117,15 @@ export function PasoCard({ numero, item, elegido, onElegir, reglas, repetido = f
             <div>
               <p className="font-medium text-stone-900">Lo que lleva y para qué sirve</p>
               <ul className="mt-1 space-y-1">
-                {elegido.coincidencias.map((i) => (
-                  <li key={i} className="text-stone-700">
-                    <span className="font-medium">{INFO_INGREDIENTES[i].nombre}:</span> {INFO_INGREDIENTES[i].queHace}
-                  </li>
-                ))}
+                {elegido.coincidencias.map((i) => {
+                  const evidencia = textoEvidencia(resumirEvidencia(i, ESTUDIOS));
+                  return (
+                    <li key={i} className="text-stone-700">
+                      <span className="font-medium">{INFO_INGREDIENTES[i].nombre}:</span> {INFO_INGREDIENTES[i].queHace}
+                      {evidencia && <span className="block text-xs text-stone-500">{evidencia}</span>}
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           )}
