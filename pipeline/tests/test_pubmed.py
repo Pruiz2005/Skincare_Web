@@ -77,6 +77,7 @@ def test_buscar_devuelve_los_pmids() -> None:
     p = parametros(t.urls[0])
     assert p["term"] == "retinol AND photoaging"
     assert p["retmax"] == "2"
+    assert p["sort"] == "relevance"
 
 
 def test_respeta_el_limite_de_dos_peticiones_por_segundo() -> None:

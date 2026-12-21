@@ -17,6 +17,7 @@ import urllib.request
 from collections.abc import Callable, Iterator, Sequence
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Literal
 
 URL_BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 HERRAMIENTA = "skincare-app"
@@ -133,12 +134,18 @@ class ClientePubMed:
             self._cache.guardar(url, cuerpo)
         return cuerpo
 
-    def buscar(self, termino: str, *, maximo: int = 200, caducidad: float = UN_DIA) -> ResultadoBusqueda:
-        """PMIDs que cumplen la búsqueda (esearch), de más reciente a más antiguo."""
-        url = construir_url(
-            "esearch",
-            {"db": "pubmed", "term": termino, "retmax": str(maximo), "retmode": "json", "sort": "pub_date"},
-        )
+    def buscar(
+        self,
+        termino: str,
+        *,
+        maximo: int = 200,
+        orden: Literal["relevancia", "fecha"] = "relevancia",
+        caducidad: float = UN_DIA,
+    ) -> ResultadoBusqueda:
+        """PMIDs que cumplen la búsqueda (esearch): los más pertinentes ("Best Match") o los más recientes."""
+        parametros = {"db": "pubmed", "term": termino, "retmax": str(maximo), "retmode": "json"}
+        parametros["sort"] = "relevance" if orden == "relevancia" else "pub_date"
+        url = construir_url("esearch", parametros)
         return leer_esearch(self._pedir(url, caducidad))
 
     def descargar(self, pmids: Sequence[str], *, caducidad: float = 7 * UN_DIA) -> Iterator[bytes]:
