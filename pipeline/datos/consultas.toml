@@ -1,7 +1,10 @@
 # Búsquedas en PubMed que alimentan la base de evidencia.
 #
-# Cada búsqueda respalda una o varias reglas (src/lib/motor/reglas.ts) y uno o
-# varios ingredientes (src/lib/dominio/ingredientes.ts). El código añade a
+# Cada búsqueda respalda una o varias reglas (src/lib/motor/reglas.ts).
+# `ingredientes` son SOLO aquellos cuya eficacia estudia la búsqueda
+# (src/lib/dominio/ingredientes.ts): la app dice "lo respaldan N estudios"
+# por ingrediente. Búsquedas sobre seguridad, tolerancia o temas generales
+# llevan la lista vacía, aunque mencionen un ingrediente. El código añade a
 # todas los mismos filtros (ver evidencia/consultas.py):
 #   - solo estudios en humanos;
 #   - solo los tipos de estudio de `tipos` (por defecto: guia, metaanalisis,
@@ -42,7 +45,7 @@ termino = '(cleanser*[tiab] OR "facial cleansing"[tiab] OR "skin cleansing"[tiab
 id = "hidratantes-barrera"
 descripcion = "Hidratantes y emolientes para la barrera de la piel y la piel seca"
 reglas = ["R04", "R05", "R14"]
-ingredientes = ["glicerina", "urea", "escualano", "pantenol"]
+ingredientes = []  # general: no estudia un ingrediente concreto
 termino = '(moisturizer*[tiab] OR moisturiser*[tiab] OR emollient*[tiab]) AND ("skin barrier"[tiab] OR xerosis[tiab] OR "dry skin"[tiab] OR acne[tiab])'
 
 [[consulta]]
@@ -63,14 +66,14 @@ termino = '("hyaluronic acid"[tiab] OR hyaluronan[tiab]) AND (topical[tiab] OR s
 id = "piel-sensible"
 descripcion = "Piel sensible, fragancias y alergia de contacto a cosméticos"
 reglas = ["R07", "R13"]
-ingredientes = ["centella", "pantenol"]
+ingredientes = []  # trata de perfumes y alergias, no de un ingrediente útil
 termino = '"sensitive skin"[tiab] OR (fragrance*[tiab] AND cosmetic*[tiab] AND ("contact dermatitis"[tiab] OR allergy[tiab]))'
 
 [[consulta]]
 id = "acne-topico"
 descripcion = "Tratamiento tópico del acné (guías y ensayos)"
 reglas = ["R08", "R19", "R20"]
-ingredientes = ["acido-salicilico", "niacinamida", "zinc", "retinoide"]
+ingredientes = []  # general; los ingredientes tienen sus propias búsquedas
 termino = '"Acne Vulgaris"[mh] AND (topical[tiab] OR "Administration, Topical"[mh])'
 # Muy amplia (más de 1.000 resultados): solo lo de más peso.
 tipos = ["guia", "metaanalisis", "revision-sistematica"]
@@ -107,7 +110,7 @@ termino = '(retinol[tiab] OR retinaldehyde[tiab] OR retinoid*[tiab] OR tretinoin
 id = "retinoides-tolerancia"
 descripcion = "Irritación de los retinoides y cómo introducirlos poco a poco"
 reglas = ["R17", "R21"]
-ingredientes = ["retinoide"]
+ingredientes = []  # tolerancia, no eficacia
 termino = '(retinol[tiab] OR retinoid*[tiab] OR tretinoin[tiab]) AND topical[tiab] AND (irritation[tiab] OR tolerability[tiab] OR retinization[tiab])'
 
 [[consulta]]
@@ -135,7 +138,7 @@ termino = '("glycolic acid"[tiab] OR "lactic acid"[tiab] OR "alpha hydroxy"[tiab
 id = "retinoides-embarazo"
 descripcion = "Retinoides tópicos durante el embarazo"
 reglas = ["R18"]
-ingredientes = ["retinoide"]
+ingredientes = []  # seguridad: estos estudios desaconsejan, no respaldan
 termino = '(retinoid*[tiab] OR tretinoin[tiab] OR retinol[tiab]) AND pregnan*[tiab] AND (topical[tiab] OR dermatolog*[tiab])'
 
 [[consulta]]

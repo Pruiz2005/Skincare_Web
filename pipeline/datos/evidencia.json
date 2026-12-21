@@ -621,6 +621,7 @@
       "tipo_estudio": "ensayo-aleatorizado",
       "nivel": "alta",
       "consultas": [
+        "despigmentantes-manchas",
         "fotoproteccion-manchas"
       ],
       "encontrado": "2026-12-21",
