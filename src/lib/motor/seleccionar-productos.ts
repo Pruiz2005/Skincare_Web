@@ -60,7 +60,14 @@ export function candidatosParaPaso(paso: Paso, productos: readonly Producto[], c
           (producto.tiposPiel.includes(ctx.tipoPiel) ? 2 : 0),
       };
     })
-    .sort((a, b) => b.puntuacion - a.puntuacion || a.producto.precio.euros - b.producto.precio.euros);
+    // El id desempata para que el resultado no dependa del orden del catálogo
+    // (Supabase no garantiza el orden de las filas).
+    .sort(
+      (a, b) =>
+        b.puntuacion - a.puntuacion ||
+        a.producto.precio.euros - b.producto.precio.euros ||
+        a.producto.id.localeCompare(b.producto.id),
+    );
 }
 
 function sinPuntuacion({ producto, coincidencias }: Candidato): OpcionProducto {
@@ -122,7 +129,7 @@ export function seleccionarProductos(
     const disponible = presupuesto === null ? Infinity : presupuesto - gastado - reserva;
     const elegido =
       candidatos.find((c) => c.producto.precio.euros <= disponible) ??
-      [...candidatos].sort((a, b) => a.producto.precio.euros - b.producto.precio.euros)[0] ??
+      [...candidatos].sort((a, b) => a.producto.precio.euros - b.producto.precio.euros || a.producto.id.localeCompare(b.producto.id))[0] ??
       null;
     elegidos.push(elegido);
     gastado += elegido?.producto.precio.euros ?? 0;
