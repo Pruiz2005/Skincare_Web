@@ -27,7 +27,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "2138180": {
       "pmid": "2138180",
@@ -58,7 +59,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "2186791": {
       "pmid": "2186791",
@@ -88,7 +90,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "2529576": {
       "pmid": "2529576",
@@ -116,7 +119,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "3884673": {
       "pmid": "3884673",
@@ -144,7 +148,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "6234335": {
       "pmid": "6234335",
@@ -173,7 +178,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "7657446": {
       "pmid": "7657446",
@@ -205,7 +211,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "7762914": {
+      "pmid": "7762914",
+      "titulo": "Systemic lupus erythematosus: emerging concepts. Part 2: Dermatologic and joint disease, the antiphospholipid antibody syndrome, pregnancy and hormonal therapy, morbidity and mortality, and pathogenesis.",
+      "autores": "Boumpas DT et al.",
+      "revista": "Ann Intern Med",
+      "anio": 1995,
+      "doi": "10.7326/0003-4819-123-1-199507010-00007",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "retinoides-embarazo"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "8751022": {
       "pmid": "8751022",
@@ -234,7 +270,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "9035704": {
       "pmid": "9035704",
@@ -262,7 +299,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "9204089": {
       "pmid": "9204089",
@@ -293,7 +331,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "9522243": {
       "pmid": "9522243",
@@ -323,7 +362,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "9585866": {
       "pmid": "9585866",
@@ -351,7 +391,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "9891904": {
       "pmid": "9891904",
@@ -379,7 +420,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "10026402": {
       "pmid": "10026402",
@@ -409,7 +451,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "10598761": {
       "pmid": "10598761",
@@ -439,7 +482,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "10728136": {
       "pmid": "10728136",
@@ -467,7 +511,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "11059364": {
       "pmid": "11059364",
@@ -495,7 +540,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "11705089": {
       "pmid": "11705089",
@@ -523,7 +569,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "11705091": {
+      "pmid": "11705091",
+      "titulo": "Estrogen and skin. An overview.",
+      "autores": "Shah MG et al.",
+      "revista": "Am J Clin Dermatol",
+      "anio": 2001,
+      "doi": "10.2165/00128071-200102030-00003",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "acido-hialuronico"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "12100180": {
       "pmid": "12100180",
@@ -550,10 +626,11 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
-      }
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "12218915": {
       "pmid": "12218915",
@@ -582,7 +659,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "12553851": {
       "pmid": "12553851",
@@ -610,7 +688,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "12627995": {
       "pmid": "12627995",
@@ -639,7 +718,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "12821280": {
       "pmid": "12821280",
@@ -667,7 +747,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "12823436": {
       "pmid": "12823436",
@@ -696,7 +777,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "14572299": {
       "pmid": "14572299",
@@ -727,7 +809,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "14572300": {
+      "pmid": "14572300",
+      "titulo": "Fragrance contact allergy: a clinical review.",
+      "autores": "Johansen JD",
+      "revista": "Am J Clin Dermatol",
+      "anio": 2003,
+      "doi": "10.2165/00128071-200304110-00006",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "piel-sensible"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "14704335": {
       "pmid": "14704335",
@@ -757,7 +869,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "14728695": {
       "pmid": "14728695",
@@ -785,7 +898,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "14974010": {
       "pmid": "14974010",
@@ -814,7 +928,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "15109272": {
       "pmid": "15109272",
@@ -843,7 +958,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "15507111": {
       "pmid": "15507111",
@@ -871,7 +987,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "15724091": {
       "pmid": "15724091",
@@ -899,7 +1016,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "15810804": {
       "pmid": "15810804",
@@ -927,7 +1045,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "16034895": {
       "pmid": "16034895",
@@ -956,7 +1075,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "16243460": {
       "pmid": "16243460",
@@ -986,7 +1106,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "16766489": {
       "pmid": "16766489",
@@ -1016,7 +1137,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "16778460": {
       "pmid": "16778460",
@@ -1044,7 +1166,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "16864974": {
       "pmid": "16864974",
@@ -1072,7 +1195,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "17014485": {
       "pmid": "17014485",
@@ -1100,7 +1224,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "17298101": {
       "pmid": "17298101",
@@ -1128,7 +1253,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "17326003": {
       "pmid": "17326003",
@@ -1156,7 +1282,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "17515510": {
       "pmid": "17515510",
@@ -1183,10 +1310,11 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
-      }
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "17872588": {
       "pmid": "17872588",
@@ -1216,7 +1344,38 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "17964094": {
+      "pmid": "17964094",
+      "titulo": "Nanostructures from alkyl vitamin C derivatives (ASCn): properties and potential platform for drug delivery.",
+      "autores": "Palma S et al.",
+      "revista": "Int J Pharm",
+      "anio": 2007,
+      "doi": "10.1016/j.ijpharm.2007.09.014",
+      "tipos": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "vitamina-c"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "18046911": {
       "pmid": "18046911",
@@ -1245,7 +1404,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "18377339": {
       "pmid": "18377339",
@@ -1274,7 +1434,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "18490597": {
       "pmid": "18490597",
@@ -1303,7 +1464,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "18561584": {
       "pmid": "18561584",
@@ -1333,7 +1495,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "18709289": {
       "pmid": "18709289",
@@ -1361,7 +1524,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "18786494": {
       "pmid": "18786494",
@@ -1389,7 +1553,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "19082228": {
       "pmid": "19082228",
@@ -1418,7 +1583,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "19137128": {
       "pmid": "19137128",
@@ -1446,7 +1612,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "19287262": {
       "pmid": "19287262",
@@ -1474,7 +1641,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "19445782": {
       "pmid": "19445782",
@@ -1502,7 +1670,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "19450306": {
       "pmid": "19450306",
@@ -1532,7 +1701,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "19746672": {
       "pmid": "19746672",
@@ -1561,7 +1731,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "19772370": {
       "pmid": "19772370",
@@ -1589,7 +1760,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "20027938": {
       "pmid": "20027938",
@@ -1619,7 +1791,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "20213916": {
       "pmid": "20213916",
@@ -1647,7 +1820,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "20465648": {
       "pmid": "20465648",
@@ -1676,7 +1850,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "20614435": {
       "pmid": "20614435",
@@ -1705,7 +1880,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "20883261": {
       "pmid": "20883261",
@@ -1733,7 +1909,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "21261751": {
       "pmid": "21261751",
@@ -1761,7 +1938,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "21412882": {
       "pmid": "21412882",
@@ -1790,7 +1968,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "21477388": {
       "pmid": "21477388",
@@ -1820,7 +1999,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "21533301": {
       "pmid": "21533301",
@@ -1849,7 +2029,36 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "21673209": {
+      "pmid": "21673209",
+      "titulo": "Safety of skin care products during pregnancy.",
+      "autores": "Bozzo P et al.",
+      "revista": "Can Fam Physician",
+      "anio": 2011,
+      "doi": null,
+      "tipos": [
+        "Journal Article"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "retinoides-embarazo"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos. Tipo asignado a mano: PubMed solo lo marca como Journal Article; es una revisión clínica breve (Motherisk, Can Fam Physician)."
+      },
+      "tipo_manual": "revision"
     },
     "21880356": {
       "pmid": "21880356",
@@ -1877,7 +2086,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "21896129": {
       "pmid": "21896129",
@@ -1905,7 +2115,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "22052267": {
       "pmid": "22052267",
@@ -1935,7 +2146,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "22220462": {
       "pmid": "22220462",
@@ -1964,7 +2176,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "22672280": {
       "pmid": "22672280",
@@ -1992,7 +2205,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "22812593": {
       "pmid": "22812593",
@@ -2022,7 +2236,38 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "23121256": {
+      "pmid": "23121256",
+      "titulo": "Salicylic acid peels versus Jessner's solution for acne vulgaris: a comparative study.",
+      "autores": "Bae BG et al.",
+      "revista": "Dermatol Surg",
+      "anio": 2013,
+      "doi": "10.1111/dsu.12018",
+      "tipos": [
+        "Comparative Study",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "salicilico-poros"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "23574571": {
       "pmid": "23574571",
@@ -2051,7 +2296,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "23637225": {
       "pmid": "23637225",
@@ -2080,7 +2326,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "23732711": {
       "pmid": "23732711",
@@ -2106,10 +2353,11 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
-      }
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "24101860": {
       "pmid": "24101860",
@@ -2138,7 +2386,38 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "24313385": {
+      "pmid": "24313385",
+      "titulo": "Near-visible light and UV photoprotection in the treatment of melasma: a double-blind randomized trial.",
+      "autores": "Castanedo-Cazares JP et al.",
+      "revista": "Photodermatol Photoimmunol Photomed",
+      "anio": 2014,
+      "doi": "10.1111/phpp.12086",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "fotoproteccion-manchas"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "24314376": {
       "pmid": "24314376",
@@ -2166,7 +2445,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "24456350": {
       "pmid": "24456350",
@@ -2195,7 +2475,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "24635060": {
       "pmid": "24635060",
@@ -2224,7 +2505,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "24656778": {
       "pmid": "24656778",
@@ -2253,7 +2535,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "24719067": {
+      "pmid": "24719067",
+      "titulo": "Evaluating tretinoin formulations in the treatment of acne.",
+      "autores": "Kircik LH",
+      "revista": "J Drugs Dermatol",
+      "anio": 2014,
+      "doi": null,
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "retinoides-tolerancia"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "24720588": {
       "pmid": "24720588",
@@ -2282,7 +2594,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "24721699": {
       "pmid": "24721699",
@@ -2311,7 +2624,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "25046338": {
       "pmid": "25046338",
@@ -2341,7 +2655,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "25255817": {
       "pmid": "25255817",
@@ -2369,7 +2684,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "25399625": {
       "pmid": "25399625",
@@ -2398,7 +2714,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "25557211": {
       "pmid": "25557211",
@@ -2427,7 +2744,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "25890456": {
       "pmid": "25890456",
@@ -2456,7 +2774,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "25900923": {
       "pmid": "25900923",
@@ -2486,7 +2805,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "25919144": {
       "pmid": "25919144",
@@ -2517,7 +2837,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "26078626": {
       "pmid": "26078626",
@@ -2545,7 +2866,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "26208767": {
       "pmid": "26208767",
@@ -2573,7 +2895,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "26347269": {
       "pmid": "26347269",
@@ -2598,10 +2921,11 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
-      }
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "26522401": {
       "pmid": "26522401",
@@ -2629,7 +2953,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "26551771": {
       "pmid": "26551771",
@@ -2657,7 +2982,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "26743054": {
       "pmid": "26743054",
@@ -2685,7 +3011,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "26774894": {
       "pmid": "26774894",
@@ -2713,7 +3040,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "26805416": {
       "pmid": "26805416",
@@ -2741,7 +3069,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "26852728": {
       "pmid": "26852728",
@@ -2769,7 +3098,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "26939643": {
+      "pmid": "26939643",
+      "titulo": "Definition of Sensitive Skin: An Expert Position Paper from the Special Interest Group on Sensitive Skin of the International Forum for the Study of Itch.",
+      "autores": "Misery L et al.",
+      "revista": "Acta Derm Venereol",
+      "anio": 2017,
+      "doi": "10.2340/00015555-2397",
+      "tipos": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "guia",
+      "nivel": "alta",
+      "consultas": [
+        "piel-sensible"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "26957383": {
       "pmid": "26957383",
@@ -2797,7 +3156,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "27051311": {
       "pmid": "27051311",
@@ -2825,7 +3185,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "27169342": {
       "pmid": "27169342",
@@ -2853,7 +3214,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "27224897": {
       "pmid": "27224897",
@@ -2881,7 +3243,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "27762647": {
       "pmid": "27762647",
@@ -2910,7 +3273,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "27841440": {
       "pmid": "27841440",
@@ -2939,7 +3303,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "27843919": {
       "pmid": "27843919",
@@ -2968,7 +3333,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28092212": {
       "pmid": "28092212",
@@ -2996,7 +3362,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28166390": {
       "pmid": "28166390",
@@ -3026,7 +3393,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28210389": {
       "pmid": "28210389",
@@ -3054,7 +3422,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28220628": {
       "pmid": "28220628",
@@ -3082,7 +3451,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28318351": {
       "pmid": "28318351",
@@ -3110,7 +3480,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28441605": {
       "pmid": "28441605",
@@ -3138,7 +3509,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28503966": {
       "pmid": "28503966",
@@ -3166,7 +3538,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28510141": {
       "pmid": "28510141",
@@ -3194,7 +3567,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28542914": {
       "pmid": "28542914",
@@ -3222,7 +3596,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28560300": {
       "pmid": "28560300",
@@ -3250,7 +3625,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "28610718": {
+      "pmid": "28610718",
+      "titulo": "Echinacea purpurea-derived alkylamides exhibit potent anti-inflammatory effects and alleviate clinical symptoms of atopic eczema.",
+      "autores": "Oláh A et al.",
+      "revista": "J Dermatol Sci",
+      "anio": 2017,
+      "doi": "10.1016/j.jdermsci.2017.05.015",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "ceramidas"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "28705050": {
       "pmid": "28705050",
@@ -3278,7 +3683,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28726212": {
       "pmid": "28726212",
@@ -3306,7 +3712,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28789577": {
       "pmid": "28789577",
@@ -3334,7 +3741,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "28805671": {
       "pmid": "28805671",
@@ -3362,7 +3770,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "28915283": {
+      "pmid": "28915283",
+      "titulo": "Clinical Evaluation of a Multi-Modal Facial Serum That Addresses Hyaluronic Acid Levels in Skin.",
+      "autores": "Raab S et al.",
+      "revista": "J Drugs Dermatol",
+      "anio": 2017,
+      "doi": null,
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "acido-hialuronico"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "28917452": {
       "pmid": "28917452",
@@ -3390,7 +3828,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "29104718": {
       "pmid": "29104718",
@@ -3415,10 +3854,41 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
+    },
+    "29127053": {
+      "pmid": "29127053",
+      "titulo": "Practical management of acne for clinicians: An international consensus from the Global Alliance to Improve Outcomes in Acne.",
+      "autores": "Thiboutot DM et al.",
+      "revista": "J Am Acad Dermatol",
+      "anio": 2018,
+      "doi": "10.1016/j.jaad.2017.09.078",
+      "tipos": [
+        "Journal Article",
+        "Review",
+        "Consensus Statement"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "guia",
+      "nivel": "alta",
+      "consultas": [
+        "acne-topico"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "29193602": {
       "pmid": "29193602",
@@ -3446,7 +3916,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "29229630": {
+      "pmid": "29229630",
+      "titulo": "The Role of Moisturizers in Addressing Various Kinds of Dermatitis: A Review.",
+      "autores": "Purnamawati S et al.",
+      "revista": "Clin Med Res",
+      "anio": 2017,
+      "doi": "10.3121/cmr.2017.1363",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "hidratantes-barrera"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "29231284": {
       "pmid": "29231284",
@@ -3471,10 +3971,11 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
-      }
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "29387602": {
       "pmid": "29387602",
@@ -3502,7 +4003,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "29452653": {
       "pmid": "29452653",
@@ -3530,7 +4032,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "29460655": {
       "pmid": "29460655",
@@ -3558,7 +4061,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "29499797": {
       "pmid": "29499797",
@@ -3586,7 +4090,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "29642579": {
       "pmid": "29642579",
@@ -3611,10 +4116,11 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
-      }
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "29676534": {
       "pmid": "29676534",
@@ -3642,7 +4148,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "29677015": {
       "pmid": "29677015",
@@ -3670,7 +4177,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "29705755": {
       "pmid": "29705755",
@@ -3699,7 +4207,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "29761211": {
       "pmid": "29761211",
@@ -3728,7 +4237,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "29863755": {
       "pmid": "29863755",
@@ -3756,7 +4266,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "29941810": {
+      "pmid": "29941810",
+      "titulo": "The Protective Role of Astaxanthin for UV-Induced Skin Deterioration in Healthy People-A Randomized, Double-Blind, Placebo-Controlled Trial.",
+      "autores": "Ito N et al.",
+      "revista": "Nutrients",
+      "anio": 2018,
+      "doi": "10.3390/nu10070817",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "fotoproteccion-envejecimiento"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "29947134": {
       "pmid": "29947134",
@@ -3788,7 +4328,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30130782": {
       "pmid": "30130782",
@@ -3816,7 +4357,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30173582": {
       "pmid": "30173582",
@@ -3844,7 +4386,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30176066": {
       "pmid": "30176066",
@@ -3862,7 +4405,7 @@
         "eng"
       ],
       "retractado": false,
-      "tipo_estudio": "revision-sistematica",
+      "tipo_estudio": "guia",
       "nivel": "alta",
       "consultas": [
         "niacinamida-acne"
@@ -3873,7 +4416,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30213422": {
       "pmid": "30213422",
@@ -3901,7 +4445,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30287361": {
       "pmid": "30287361",
@@ -3929,7 +4474,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30288712": {
       "pmid": "30288712",
@@ -3958,7 +4504,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30336483": {
       "pmid": "30336483",
@@ -3987,7 +4534,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30370565": {
       "pmid": "30370565",
@@ -4016,7 +4564,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30378232": {
       "pmid": "30378232",
@@ -4044,7 +4593,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30444533": {
       "pmid": "30444533",
@@ -4072,7 +4622,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30466682": {
       "pmid": "30466682",
@@ -4100,7 +4651,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30484286": {
       "pmid": "30484286",
@@ -4129,7 +4681,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30488745": {
       "pmid": "30488745",
@@ -4157,7 +4710,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30550830": {
       "pmid": "30550830",
@@ -4186,7 +4740,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30585305": {
       "pmid": "30585305",
@@ -4214,7 +4769,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30656753": {
       "pmid": "30656753",
@@ -4244,7 +4800,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30674002": {
       "pmid": "30674002",
@@ -4274,7 +4831,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30674003": {
       "pmid": "30674003",
@@ -4302,7 +4860,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30681816": {
       "pmid": "30681816",
@@ -4330,7 +4889,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30731327": {
       "pmid": "30731327",
@@ -4358,7 +4918,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30850040": {
       "pmid": "30850040",
@@ -4386,7 +4947,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30945430": {
       "pmid": "30945430",
@@ -4415,7 +4977,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30985993": {
       "pmid": "30985993",
@@ -4443,7 +5006,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "30998081": {
       "pmid": "30998081",
@@ -4471,7 +5035,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31004751": {
       "pmid": "31004751",
@@ -4500,7 +5065,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31276265": {
       "pmid": "31276265",
@@ -4529,7 +5095,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31313746": {
       "pmid": "31313746",
@@ -4557,7 +5124,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31320184": {
       "pmid": "31320184",
@@ -4585,7 +5153,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31323753": {
       "pmid": "31323753",
@@ -4613,7 +5182,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31334056": {
       "pmid": "31334056",
@@ -4642,7 +5212,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31380380": {
       "pmid": "31380380",
@@ -4670,7 +5241,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31381544": {
       "pmid": "31381544",
@@ -4698,7 +5270,38 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "31392722": {
+      "pmid": "31392722",
+      "titulo": "Recommendations for rosacea diagnosis, classification and management: update from the global ROSacea COnsensus 2019 panel.",
+      "autores": "Schaller M et al.",
+      "revista": "Br J Dermatol",
+      "anio": 2020,
+      "doi": "10.1111/bjd.18420",
+      "tipos": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Consensus Statement"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "guia",
+      "nivel": "alta",
+      "consultas": [
+        "azelaico-rojeces"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "31396944": {
       "pmid": "31396944",
@@ -4726,7 +5329,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31410612": {
       "pmid": "31410612",
@@ -4754,7 +5358,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31433385": {
       "pmid": "31433385",
@@ -4782,7 +5387,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31443157": {
       "pmid": "31443157",
@@ -4810,7 +5416,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31538217": {
       "pmid": "31538217",
@@ -4828,8 +5435,8 @@
         "ger"
       ],
       "retractado": false,
-      "tipo_estudio": "revision",
-      "nivel": "moderada",
+      "tipo_estudio": "guia",
+      "nivel": "alta",
       "consultas": [
         "limpieza"
       ],
@@ -4839,7 +5446,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31802394": {
       "pmid": "31802394",
@@ -4868,7 +5476,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31860208": {
       "pmid": "31860208",
@@ -4897,7 +5506,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31945604": {
       "pmid": "31945604",
@@ -4925,7 +5535,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31958161": {
       "pmid": "31958161",
@@ -4955,7 +5566,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31975502": {
       "pmid": "31975502",
@@ -4983,7 +5595,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31985914": {
       "pmid": "31985914",
@@ -5013,7 +5626,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31997734": {
       "pmid": "31997734",
@@ -5041,7 +5655,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "31997737": {
       "pmid": "31997737",
@@ -5069,7 +5684,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "32036009": {
       "pmid": "32036009",
@@ -5097,7 +5713,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "32107726": {
       "pmid": "32107726",
@@ -5125,7 +5742,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "32113941": {
       "pmid": "32113941",
@@ -5154,7 +5772,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "32175593": {
       "pmid": "32175593",
@@ -5184,7 +5803,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "32217811": {
       "pmid": "32217811",
@@ -5214,7 +5834,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "32335182": {
       "pmid": "32335182",
@@ -5242,7 +5863,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "32356369": {
       "pmid": "32356369",
@@ -5273,10 +5895,11 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
-      }
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "32372509": {
       "pmid": "32372509",
@@ -5304,7 +5927,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "32710585": {
+      "pmid": "32710585",
+      "titulo": "An herbal cream reduces erythema of sensitive skin.",
+      "autores": "Zhang Y et al.",
+      "revista": "J Cosmet Dermatol",
+      "anio": 2021,
+      "doi": "10.1111/jocd.13610",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "aha-textura"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "32730109": {
       "pmid": "32730109",
@@ -5333,7 +5986,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "32744074": {
       "pmid": "32744074",
@@ -5361,7 +6015,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "32812270": {
       "pmid": "32812270",
@@ -5390,7 +6045,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "32816566": {
       "pmid": "32816566",
@@ -5419,7 +6075,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "32860489": {
       "pmid": "32860489",
@@ -5449,7 +6106,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "33360043": {
       "pmid": "33360043",
@@ -5477,7 +6135,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "33583116": {
       "pmid": "33583116",
@@ -5505,7 +6164,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "33683070": {
       "pmid": "33683070",
@@ -5534,7 +6194,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "33764577": {
       "pmid": "33764577",
@@ -5563,7 +6224,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "33825196": {
       "pmid": "33825196",
@@ -5593,7 +6255,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "33849384": {
       "pmid": "33849384",
@@ -5621,7 +6284,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "33857549": {
       "pmid": "33857549",
@@ -5651,7 +6315,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "33896049": {
       "pmid": "33896049",
@@ -5679,7 +6344,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "33928725": {
       "pmid": "33928725",
@@ -5707,7 +6373,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "33998768": {
       "pmid": "33998768",
@@ -5736,7 +6403,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34077579": {
       "pmid": "34077579",
@@ -5764,7 +6432,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34181622": {
       "pmid": "34181622",
@@ -5792,7 +6461,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34379039": {
       "pmid": "34379039",
@@ -5820,7 +6490,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34387824": {
       "pmid": "34387824",
@@ -5848,7 +6519,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34439563": {
       "pmid": "34439563",
@@ -5876,7 +6548,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34525885": {
       "pmid": "34525885",
@@ -5905,7 +6578,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34559950": {
       "pmid": "34559950",
@@ -5933,7 +6607,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34596890": {
       "pmid": "34596890",
@@ -5961,7 +6636,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34607697": {
       "pmid": "34607697",
@@ -5989,7 +6665,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34647512": {
       "pmid": "34647512",
@@ -6017,7 +6694,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34660626": {
       "pmid": "34660626",
@@ -6046,7 +6724,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34691199": {
       "pmid": "34691199",
@@ -6074,7 +6753,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34696155": {
       "pmid": "34696155",
@@ -6103,7 +6783,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34698021": {
       "pmid": "34698021",
@@ -6131,7 +6812,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34729012": {
       "pmid": "34729012",
@@ -6159,7 +6841,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34812859": {
       "pmid": "34812859",
@@ -6187,7 +6870,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34828780": {
       "pmid": "34828780",
@@ -6215,7 +6899,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34910367": {
       "pmid": "34910367",
@@ -6243,7 +6928,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34933842": {
       "pmid": "34933842",
@@ -6271,7 +6957,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "34959294": {
       "pmid": "34959294",
@@ -6299,7 +6986,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35076997": {
       "pmid": "35076997",
@@ -6327,7 +7015,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35104917": {
       "pmid": "35104917",
@@ -6355,7 +7044,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35158001": {
       "pmid": "35158001",
@@ -6383,7 +7073,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35217280": {
       "pmid": "35217280",
@@ -6411,7 +7102,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35229368": {
       "pmid": "35229368",
@@ -6440,7 +7132,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35335373": {
       "pmid": "35335373",
@@ -6468,7 +7161,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35620028": {
       "pmid": "35620028",
@@ -6496,7 +7190,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35642229": {
       "pmid": "35642229",
@@ -6527,7 +7222,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35674757": {
       "pmid": "35674757",
@@ -6555,7 +7251,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35682048": {
       "pmid": "35682048",
@@ -6584,7 +7281,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35720053": {
       "pmid": "35720053",
@@ -6604,6 +7302,8 @@
       "tipo_estudio": "revision",
       "nivel": "moderada",
       "consultas": [
+        "azelaico-manchas-acne",
+        "isotretinoina-cuidados",
         "retinoides-tolerancia"
       ],
       "encontrado": "2026-12-21",
@@ -6612,7 +7312,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35789996": {
       "pmid": "35789996",
@@ -6642,7 +7343,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35841269": {
       "pmid": "35841269",
@@ -6670,7 +7372,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35854432": {
       "pmid": "35854432",
@@ -6698,7 +7401,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35888607": {
       "pmid": "35888607",
@@ -6726,7 +7430,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35888655": {
       "pmid": "35888655",
@@ -6754,7 +7459,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35929658": {
       "pmid": "35929658",
@@ -6782,7 +7488,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "35934431": {
       "pmid": "35934431",
@@ -6811,7 +7518,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "36176207": {
       "pmid": "36176207",
@@ -6840,7 +7548,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "36200921": {
       "pmid": "36200921",
@@ -6868,7 +7577,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "36206809": {
       "pmid": "36206809",
@@ -6898,7 +7608,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "36220974": {
       "pmid": "36220974",
@@ -6927,7 +7638,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "36409588": {
       "pmid": "36409588",
@@ -6945,8 +7657,8 @@
         "eng"
       ],
       "retractado": false,
-      "tipo_estudio": "revision",
-      "nivel": "moderada",
+      "tipo_estudio": "guia",
+      "nivel": "alta",
       "consultas": [
         "limpieza",
         "piel-sensible"
@@ -6957,7 +7669,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "36447117": {
       "pmid": "36447117",
@@ -6985,7 +7698,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "36606378": {
       "pmid": "36606378",
@@ -7013,7 +7727,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "36717288": {
       "pmid": "36717288",
@@ -7041,7 +7756,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "36751330": {
       "pmid": "36751330",
@@ -7069,7 +7785,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "36835450": {
       "pmid": "36835450",
@@ -7097,7 +7814,39 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "36924935": {
+      "pmid": "36924935",
+      "titulo": "Treatment recommendations for acne-associated hyperpigmentation: Results of the Delphi consensus process and a literature review.",
+      "autores": "Taylor S et al.",
+      "revista": "J Am Acad Dermatol",
+      "anio": 2023,
+      "doi": "10.1016/j.jaad.2023.02.053",
+      "tipos": [
+        "Journal Article",
+        "Review",
+        "Research Support, Non-U.S. Gov't",
+        "Consensus Statement"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "guia",
+      "nivel": "alta",
+      "consultas": [
+        "acne-topico"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "36999457": {
       "pmid": "36999457",
@@ -7125,7 +7874,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37099847": {
       "pmid": "37099847",
@@ -7153,7 +7903,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37128827": {
       "pmid": "37128827",
@@ -7181,7 +7932,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37169404": {
       "pmid": "37169404",
@@ -7210,7 +7962,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37276158": {
       "pmid": "37276158",
@@ -7241,7 +7994,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37315800": {
       "pmid": "37315800",
@@ -7269,7 +8023,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37326860": {
       "pmid": "37326860",
@@ -7298,7 +8053,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37383337": {
       "pmid": "37383337",
@@ -7326,7 +8082,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37457606": {
       "pmid": "37457606",
@@ -7354,7 +8111,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37487721": {
       "pmid": "37487721",
@@ -7383,7 +8141,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37550898": {
       "pmid": "37550898",
@@ -7410,10 +8169,11 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
-      }
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "37577796": {
       "pmid": "37577796",
@@ -7442,7 +8202,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37584240": {
       "pmid": "37584240",
@@ -7471,7 +8232,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37717558": {
       "pmid": "37717558",
@@ -7500,7 +8262,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37894698": {
       "pmid": "37894698",
@@ -7528,7 +8291,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37903073": {
       "pmid": "37903073",
@@ -7556,7 +8320,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37977681": {
       "pmid": "37977681",
@@ -7584,7 +8349,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "37998335": {
       "pmid": "37998335",
@@ -7612,7 +8378,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38002296": {
       "pmid": "38002296",
@@ -7642,7 +8409,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38076662": {
       "pmid": "38076662",
@@ -7670,7 +8438,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38099013": {
       "pmid": "38099013",
@@ -7700,7 +8469,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38140732": {
       "pmid": "38140732",
@@ -7728,7 +8498,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38154809": {
       "pmid": "38154809",
@@ -7756,7 +8527,67 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "38206142": {
+      "pmid": "38206142",
+      "titulo": "Promoting a Healthy Skin Barrier Using Skin Care in People With Mature Skin Xerosis.",
+      "autores": "Gold M et al.",
+      "revista": "J Drugs Dermatol",
+      "anio": 2024,
+      "doi": "10.36849/JDD.7560",
+      "tipos": [
+        "Review",
+        "Journal Article"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "limpieza"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "38206152": {
+      "pmid": "38206152",
+      "titulo": "International Consensus on Anti-Aging Dermocosmetics and Skin Care for Clinical Practice Using the RAND/UCLA Appropriateness Method.",
+      "autores": "Draelos ZD et al.",
+      "revista": "J Drugs Dermatol",
+      "anio": 2024,
+      "doi": "10.36849/JDD.7798",
+      "tipos": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "guia",
+      "nivel": "alta",
+      "consultas": [
+        "niacinamida-acne",
+        "piel-sensible"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "38282869": {
       "pmid": "38282869",
@@ -7785,7 +8616,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38299457": {
       "pmid": "38299457",
@@ -7814,7 +8646,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38300170": {
       "pmid": "38300170",
@@ -7842,10 +8675,11 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
-      }
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
     },
     "38312314": {
       "pmid": "38312314",
@@ -7874,7 +8708,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38338710": {
       "pmid": "38338710",
@@ -7902,7 +8737,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38446755": {
       "pmid": "38446755",
@@ -7932,7 +8768,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38453786": {
       "pmid": "38453786",
@@ -7963,7 +8800,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38530985": {
       "pmid": "38530985",
@@ -7991,7 +8829,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38549597": {
       "pmid": "38549597",
@@ -8019,7 +8858,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38667776": {
       "pmid": "38667776",
@@ -8047,7 +8887,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38695936": {
       "pmid": "38695936",
@@ -8077,7 +8918,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38722460": {
       "pmid": "38722460",
@@ -8107,7 +8949,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38724796": {
       "pmid": "38724796",
@@ -8135,7 +8978,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38725769": {
       "pmid": "38725769",
@@ -8164,7 +9008,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38772426": {
       "pmid": "38772426",
@@ -8193,7 +9038,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38800358": {
       "pmid": "38800358",
@@ -8222,7 +9068,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38807451": {
       "pmid": "38807451",
@@ -8250,7 +9097,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38829483": {
       "pmid": "38829483",
@@ -8278,7 +9126,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38853652": {
       "pmid": "38853652",
@@ -8296,8 +9145,8 @@
         "eng"
       ],
       "retractado": false,
-      "tipo_estudio": "revision",
-      "nivel": "moderada",
+      "tipo_estudio": "guia",
+      "nivel": "alta",
       "consultas": [
         "piel-sensible"
       ],
@@ -8307,7 +9156,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38881445": {
       "pmid": "38881445",
@@ -8336,7 +9186,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38896402": {
       "pmid": "38896402",
@@ -8364,7 +9215,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38896825": {
       "pmid": "38896825",
@@ -8392,7 +9244,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38905551": {
       "pmid": "38905551",
@@ -8421,7 +9274,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "38918942": {
+      "pmid": "38918942",
+      "titulo": "The effectiveness and safety of 3% tranexamic acid cream vs. 4% hydroquinone cream for mixed-type melasma in skin of color: a double-blind, split-face, randomized controlled trial.",
+      "autores": "Yasnova N et al.",
+      "revista": "Acta Dermatovenerol Alp Pannonica Adriat",
+      "anio": 2024,
+      "doi": null,
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "despigmentantes-manchas"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "38924160": {
       "pmid": "38924160",
@@ -8450,7 +9333,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "38943431": {
       "pmid": "38943431",
@@ -8479,7 +9363,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39021147": {
       "pmid": "39021147",
@@ -8510,7 +9395,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39105474": {
       "pmid": "39105474",
@@ -8539,7 +9425,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39108105": {
       "pmid": "39108105",
@@ -8568,7 +9455,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39113291": {
       "pmid": "39113291",
@@ -8596,7 +9484,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39128883": {
       "pmid": "39128883",
@@ -8624,7 +9513,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39239956": {
       "pmid": "39239956",
@@ -8653,7 +9543,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39269130": {
       "pmid": "39269130",
@@ -8681,7 +9572,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39301780": {
       "pmid": "39301780",
@@ -8710,7 +9602,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39339028": {
       "pmid": "39339028",
@@ -8738,7 +9631,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39339047": {
       "pmid": "39339047",
@@ -8766,7 +9660,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39348007": {
       "pmid": "39348007",
@@ -8797,7 +9692,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39350932": {
       "pmid": "39350932",
@@ -8825,7 +9721,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39415312": {
       "pmid": "39415312",
@@ -8843,8 +9740,8 @@
         "eng"
       ],
       "retractado": false,
-      "tipo_estudio": "revision",
-      "nivel": "moderada",
+      "tipo_estudio": "guia",
+      "nivel": "alta",
       "consultas": [
         "fotoproteccion-manchas"
       ],
@@ -8854,7 +9751,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39420562": {
       "pmid": "39420562",
@@ -8882,7 +9780,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39440650": {
       "pmid": "39440650",
@@ -8910,7 +9809,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39464747": {
       "pmid": "39464747",
@@ -8939,7 +9839,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39542559": {
       "pmid": "39542559",
@@ -8967,7 +9868,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39545957": {
       "pmid": "39545957",
@@ -8996,7 +9898,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39551973": {
       "pmid": "39551973",
@@ -9017,7 +9920,9 @@
       "nivel": "moderada",
       "consultas": [
         "acido-hialuronico",
-        "limpieza"
+        "hidratantes-barrera",
+        "limpieza",
+        "retinoides-tolerancia"
       ],
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
@@ -9025,7 +9930,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39606894": {
       "pmid": "39606894",
@@ -9053,7 +9959,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39719485": {
       "pmid": "39719485",
@@ -9081,7 +9988,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39913224": {
       "pmid": "39913224",
@@ -9109,7 +10017,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "39998423": {
       "pmid": "39998423",
@@ -9137,7 +10046,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40072791": {
       "pmid": "40072791",
@@ -9165,7 +10075,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40105778": {
       "pmid": "40105778",
@@ -9193,7 +10104,39 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "40122140": {
+      "pmid": "40122140",
+      "titulo": "Efficacy and safety of fixed-dose clindamycin phosphate 1.2%/adapalene 0.15%/benzoyl peroxide 3.1% gel in Hispanic participants with moderate-to-severe acne: a pooled analysis.",
+      "autores": "Callender VD et al.",
+      "revista": "J Dermatolog Treat",
+      "anio": 2025,
+      "doi": "10.1080/09546634.2025.2480232",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Clinical Trial, Phase II"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "retinoides-tolerancia"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "40142720": {
       "pmid": "40142720",
@@ -9221,7 +10164,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40145274": {
       "pmid": "40145274",
@@ -9250,7 +10194,37 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "40213532": {
+      "pmid": "40213532",
+      "titulo": "The efficacy and safety of minocycline, metronidazole, ivermectin, and azelaic acid in moderate-to-severe papulopustular rosacea: A systematic review and network meta-analysis.",
+      "autores": "Shaheen EA et al.",
+      "revista": "JAAD Int",
+      "anio": 2025,
+      "doi": "10.1016/j.jdin.2023.12.010",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "azelaico-rojeces"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "40231699": {
       "pmid": "40231699",
@@ -9279,7 +10253,44 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "40233838": {
+      "pmid": "40233838",
+      "titulo": "Skincare ingredients recommended by cosmetic dermatologists: A Delphi consensus study.",
+      "autores": "Alvarez GV et al.",
+      "revista": "J Am Acad Dermatol",
+      "anio": 2025,
+      "doi": "10.1016/j.jaad.2025.04.021",
+      "tipos": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "guia",
+      "nivel": "alta",
+      "consultas": [
+        "acne-topico",
+        "aha-textura",
+        "azelaico-manchas-acne",
+        "fotoproteccion-envejecimiento",
+        "niacinamida-acne",
+        "retinoides-envejecimiento",
+        "salicilico-poros",
+        "vitamina-c"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "40246142": {
       "pmid": "40246142",
@@ -9309,7 +10320,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40265493": {
       "pmid": "40265493",
@@ -9329,7 +10341,8 @@
       "tipo_estudio": "revision",
       "nivel": "moderada",
       "consultas": [
-        "acido-hialuronico"
+        "acido-hialuronico",
+        "hidratantes-barrera"
       ],
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
@@ -9337,7 +10350,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40377827": {
       "pmid": "40377827",
@@ -9365,7 +10379,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40400338": {
       "pmid": "40400338",
@@ -9393,7 +10408,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40408261": {
       "pmid": "40408261",
@@ -9422,7 +10438,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40420552": {
       "pmid": "40420552",
@@ -9450,7 +10467,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40643063": {
       "pmid": "40643063",
@@ -9479,7 +10497,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40681402": {
       "pmid": "40681402",
@@ -9507,7 +10526,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40707570": {
       "pmid": "40707570",
@@ -9538,7 +10558,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40730431": {
       "pmid": "40730431",
@@ -9568,7 +10589,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40776734": {
       "pmid": "40776734",
@@ -9597,7 +10619,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40836652": {
       "pmid": "40836652",
@@ -9625,7 +10648,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40843925": {
       "pmid": "40843925",
@@ -9645,6 +10669,7 @@
       "tipo_estudio": "revision-sistematica",
       "nivel": "alta",
       "consultas": [
+        "aha-textura",
         "despigmentantes-manchas"
       ],
       "encontrado": "2026-12-21",
@@ -9653,7 +10678,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40871623": {
       "pmid": "40871623",
@@ -9681,7 +10707,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "40952030": {
       "pmid": "40952030",
@@ -9709,7 +10736,39 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "40996222": {
+      "pmid": "40996222",
+      "titulo": "Delphi consensus on melasma management by international experts and pigmentary disorders society.",
+      "autores": "Sarkar R et al.",
+      "revista": "J Eur Acad Dermatol Venereol",
+      "anio": 2026,
+      "doi": "10.1111/jdv.70066",
+      "tipos": [
+        "Consensus Statement",
+        "Journal Article"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "guia",
+      "nivel": "alta",
+      "consultas": [
+        "azelaico-manchas-acne",
+        "despigmentantes-manchas",
+        "fotoproteccion-manchas"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "41001139": {
       "pmid": "41001139",
@@ -9737,7 +10796,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41011144": {
       "pmid": "41011144",
@@ -9766,7 +10826,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41014074": {
       "pmid": "41014074",
@@ -9794,7 +10855,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41025570": {
       "pmid": "41025570",
@@ -9812,8 +10874,8 @@
         "eng"
       ],
       "retractado": false,
-      "tipo_estudio": "revision",
-      "nivel": "moderada",
+      "tipo_estudio": "guia",
+      "nivel": "alta",
       "consultas": [
         "isotretinoina-cuidados"
       ],
@@ -9823,7 +10885,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41032001": {
       "pmid": "41032001",
@@ -9851,7 +10914,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41134517": {
       "pmid": "41134517",
@@ -9879,7 +10943,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41184662": {
       "pmid": "41184662",
@@ -9907,7 +10972,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41302994": {
       "pmid": "41302994",
@@ -9935,7 +11001,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41307217": {
       "pmid": "41307217",
@@ -9966,7 +11033,38 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
+    },
+    "41315336": {
+      "pmid": "41315336",
+      "titulo": "Safety and efficacy of niosomal and conventional tranexamic acid/niacinamide vs. hydroquinone creams in melasma: A randomized, double-blind, case-controlled clinical trial.",
+      "autores": "Ghasemiyeh P et al.",
+      "revista": "Sci Rep",
+      "anio": 2025,
+      "doi": "10.1038/s41598-025-26693-8",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "despigmentantes-manchas"
+      ],
+      "encontrado": "2026-12-21",
+      "comprobado": "2026-12-21",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
     },
     "41362125": {
       "pmid": "41362125",
@@ -9995,7 +11093,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41386441": {
       "pmid": "41386441",
@@ -10024,7 +11123,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41412811": {
       "pmid": "41412811",
@@ -10052,7 +11152,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41463312": {
       "pmid": "41463312",
@@ -10080,7 +11181,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41508749": {
       "pmid": "41508749",
@@ -10108,7 +11210,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41516911": {
       "pmid": "41516911",
@@ -10136,7 +11239,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41703218": {
       "pmid": "41703218",
@@ -10164,7 +11268,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41846007": {
       "pmid": "41846007",
@@ -10194,7 +11299,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41847987": {
       "pmid": "41847987",
@@ -10222,7 +11328,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41847993": {
       "pmid": "41847993",
@@ -10250,7 +11357,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41900080": {
       "pmid": "41900080",
@@ -10278,7 +11386,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "41915360": {
       "pmid": "41915360",
@@ -10306,7 +11415,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "42244270": {
       "pmid": "42244270",
@@ -10334,7 +11444,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     },
     "42515667": {
       "pmid": "42515667",
@@ -10362,7 +11473,8 @@
         "estado": "pendiente",
         "fecha": null,
         "nota": ""
-      }
+      },
+      "tipo_manual": null
     }
   }
 }
