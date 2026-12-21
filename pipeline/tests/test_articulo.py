@@ -81,6 +81,14 @@ def test_casos_que_no_estan_en_la_muestra() -> None:
     assert a.tipos == ("Journal Article",)
 
 
+def test_sin_titulo_en_ingles_usa_el_original() -> None:
+    sin_ingles = ARTICULO_SIMPLE.replace(
+        "</ArticleTitle>", "</ArticleTitle><VernacularTitle>Prise en charge de l'acné.</VernacularTitle>"
+    ).replace("Efecto del <i>retinol</i>\n     tópico", "[Not Available].")
+    [a] = leer_articulos(xml(sin_ingles))
+    assert a.titulo == "Prise en charge de l'acné."
+
+
 @pytest.mark.parametrize(
     "contenido",
     [

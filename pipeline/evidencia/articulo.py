@@ -87,6 +87,9 @@ def _leer_articulo(articulo: ET.Element) -> Articulo:
     if not pmid.isdigit():
         raise ErrorPubMed(f"PMID no válido: {pmid!r}")
     titulo = _texto(cita.find("Article/ArticleTitle"))
+    if titulo.strip("[].").lower() in {"", "not available"}:
+        # Sin título en inglés: PubMed pone "[Not Available]" y el original va en VernacularTitle.
+        titulo = _texto(cita.find("Article/VernacularTitle"))
     if not titulo:
         raise ErrorPubMed(f"El artículo {pmid} no tiene título")
     tipos = tuple(_texto(t) for t in cita.iterfind("Article/PublicationTypeList/PublicationType"))
