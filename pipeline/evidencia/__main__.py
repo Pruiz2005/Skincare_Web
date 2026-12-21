@@ -8,9 +8,11 @@ import sys
 from collections.abc import Sequence
 
 from evidencia import almacen
+from evidencia.articulo import leer_articulos
 from evidencia.buscar import buscar
 from evidencia.consultas import RAIZ_PIPELINE, leer_consultas
 from evidencia.pubmed import Cache, ClientePubMed, ErrorPubMed
+from evidencia.revisar import Filtro, cola, revisar
 
 CARPETA_CACHE = RAIZ_PIPELINE / ".cache" / "pubmed"
 
@@ -51,6 +53,35 @@ def comando_buscar(args: argparse.Namespace) -> int:
     return 0
 
 
+def comando_revisar(args: argparse.Namespace) -> int:
+    consultas = leer_consultas()
+    entradas = almacen.cargar()
+    estados: frozenset[almacen.Estado] = frozenset(
+        {"pendiente", "aplazado"} if args.aplazados else {"pendiente"}
+    )
+    if args.todos:
+        estados = frozenset({"pendiente", "aplazado", "aceptado", "descartado"})
+    filtro = Filtro(estados=estados, consulta=args.consulta, regla=args.regla, solo_alta=args.solo_alta)
+    pendientes = cola(entradas.values(), consultas, filtro)
+    if not pendientes:
+        print("No hay nada que revisar con ese filtro.")
+        return 0
+    print(
+        f"{len(pendientes)} artículos por revisar. Descargando los resúmenes (se guardan en la caché local)…"
+    )
+    resumenes = {
+        a.pmid: a.resumen
+        for xml in cliente().descargar([e.pmid for e in pendientes])
+        for a in leer_articulos(xml)
+    }
+    resultado = revisar(pendientes, entradas, consultas, resumenes, hoy=hoy(), guardar=almacen.guardar)
+    aceptados = sum(1 for e in entradas.values() if e.en_la_app)
+    print(f"\nRevisados en esta sesión: {resultado.revisados}. Aceptados en total: {aceptados}.")
+    if resultado.revisados:
+        print("Los cambios ya están guardados en datos/evidencia.json.")
+    return 0
+
+
 def crear_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="python -m evidencia",
@@ -60,16 +91,33 @@ def crear_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("buscar", help="Ejecuta las búsquedas de datos/consultas.toml y añade candidatos")
     p.add_argument("--consulta", action="append", metavar="ID", help="Solo esta búsqueda (se puede repetir)")
     p.set_defaults(funcion=comando_buscar)
+
+    p = sub.add_parser(
+        "revisar", help="Revisa los candidatos uno a uno: aceptar, descartar o dejar para luego"
+    )
+    p.add_argument("--regla", metavar="RXX", help="Solo los que respaldan esta regla (p. ej. R09)")
+    p.add_argument("--consulta", metavar="ID", help="Solo los de esta búsqueda")
+    p.add_argument("--solo-alta", action="store_true", help="Solo nivel alto (guías, metaanálisis, ensayos…)")
+    p.add_argument("--aplazados", action="store_true", help="Incluye también los dejados para luego")
+    p.add_argument("--todos", action="store_true", help="Incluye también los ya aceptados o descartados")
+    p.set_defaults(funcion=comando_revisar)
     return parser
 
 
 def main(argv: Sequence[str] | None = None) -> int:
+    # La consola de Windows no siempre usa UTF-8: sin esto, las tildes pueden romper la salida.
+    for flujo in (sys.stdout, sys.stderr):
+        if hasattr(flujo, "reconfigure"):
+            flujo.reconfigure(encoding="utf-8")
     args = crear_parser().parse_args(argv)
     try:
         codigo: int = args.funcion(args)
     except (ErrorPubMed, almacen.ErrorAlmacen) as e:
         print(f"Error: {e}", file=sys.stderr)
         return 1
+    except KeyboardInterrupt:
+        print("\nInterrumpido. Lo revisado hasta ahora ya estaba guardado.")
+        return 130
     return codigo
 
 
