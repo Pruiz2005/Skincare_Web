@@ -19,7 +19,26 @@ interface Props {
   reglas: ReadonlyMap<string, Regla>;
 }
 
-export function PasoCard({ numero, item, elegido, onElegir, reglas }: Props) {
+/** Versión reducida para un paso que ya se ha mostrado completo por la mañana. */
+function PasoRepetido({ numero, item, elegido }: Pick<Props, "numero" | "item" | "elegido">) {
+  return (
+    <li className="flex items-center gap-3 rounded-2xl border border-stone-200 bg-white p-4">
+      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-rose-100 text-sm font-semibold text-rose-700">
+        {numero}
+      </span>
+      {elegido && <FotoProducto producto={elegido.producto} tamano={48} />}
+      <div className="min-w-0">
+        <h3 className="font-semibold text-stone-900">{item.paso.titulo}</h3>
+        <p className="text-sm text-stone-600">
+          El mismo que por la mañana{elegido && <>: {elegido.producto.marca} {elegido.producto.nombre}</>}
+        </p>
+      </div>
+    </li>
+  );
+}
+
+export function PasoCard({ numero, item, elegido, onElegir, reglas, repetido = false }: Props & { repetido?: boolean }) {
+  if (repetido) return <PasoRepetido numero={numero} item={item} elegido={elegido} />;
   const { paso } = item;
   const opciones = [item.recomendado, ...item.alternativas].filter((o): o is OpcionProducto => o !== null);
   const reglasDelPaso = paso.reglas.map((id) => reglas.get(id)).filter((r): r is Regla => r !== undefined);
