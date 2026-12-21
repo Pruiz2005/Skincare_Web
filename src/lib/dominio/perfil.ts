@@ -49,6 +49,30 @@ export interface Perfil {
   presupuestoMaximo: number | null;
 }
 
+/**
+ * Campos del perfil que son datos de salud (RGPD, art. 9). Decisión del
+ * proyecto: se quedan solo en el navegador y nunca se envían al servidor.
+ */
+export const CAMPOS_SALUD = ["embarazoOLactancia", "isotretinoinaOral"] as const satisfies readonly (keyof Perfil)[];
+export type CampoSalud = (typeof CAMPOS_SALUD)[number];
+
+/** Perfil apto para guardarse en el servidor: sin datos de salud. */
+export type PerfilSinSalud = Omit<Perfil, CampoSalud>;
+
+export function quitarDatosDeSalud(perfil: Perfil): PerfilSinSalud {
+  // Se construye campo a campo (no con "...resto") para que un campo de salud
+  // añadido en el futuro no se cuele sin pasar por aquí.
+  return {
+    edad: perfil.edad,
+    tipoPiel: perfil.tipoPiel,
+    problemas: perfil.problemas,
+    objetivos: perfil.objetivos,
+    usaMaquillaje: perfil.usaMaquillaje,
+    experienciaActivos: perfil.experienciaActivos,
+    presupuestoMaximo: perfil.presupuestoMaximo,
+  };
+}
+
 /** Orden de los rangos de edad, para comparar ("a partir de 25"). */
 export function edadMinima(rango: RangoEdad): number {
   const minimos: Record<RangoEdad, number> = {
