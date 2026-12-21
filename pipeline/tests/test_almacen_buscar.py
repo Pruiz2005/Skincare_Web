@@ -1,0 +1,137 @@
+import json
+from dataclasses import replace
+from pathlib import Path
+
+import pytest
+
+from evidencia import almacen
+from evidencia.almacen import ErrorAlmacen, Revision
+from evidencia.buscar import buscar
+from evidencia.consultas import Consulta
+from evidencia.pubmed import ClientePubMed
+
+MUESTRA = (Path(__file__).parent / "datos" / "efetch_muestra.xml").read_bytes()
+
+
+class PubMedFalso:
+    """Transporte falso: esearch devuelve PMIDs fijos por término; efetch, la muestra real."""
+
+    def __init__(self, por_termino: dict[str, list[str]], xml: bytes = MUESTRA) -> None:
+        self.por_termino = por_termino
+        self.xml = xml
+
+    def __call__(self, url: str) -> bytes:
+        if "esearch" in url:
+            pmids = next((p for t, p in self.por_termino.items() if t in url), [])
+            return json.dumps({"esearchresult": {"count": str(len(pmids) * 10), "idlist": pmids}}).encode()
+        return self.xml
+
+
+def consulta(id_: str, termino: str) -> Consulta:
+    return Consulta(id=id_, descripcion=id_, reglas=("R01",), ingredientes=(), termino=termino)
+
+
+def sin_esperas(transporte: PubMedFalso) -> ClientePubMed:
+    return ClientePubMed(transporte, dormir=lambda _: None)
+
+
+TODOS = ["27874885", "39624444", "40707570", "41847993", "42901881"]
+
+
+def test_anade_solo_los_candidatos_que_se_proponen() -> None:
+    entradas: dict[str, almacen.Entrada] = {}
+    pubmed = PubMedFalso({"azelaico": TODOS[:3], "guias": TODOS[2:]})
+    informe = buscar(
+        sin_esperas(pubmed), [consulta("a", "azelaico"), consulta("b", "guias")], entradas, "2026-12-21"
+    )
+    assert sorted(entradas) == ["27874885", "40707570", "41847993", "42901881"]
+    assert informe.no_propuestos == {"39624444": "Artículo retractado"}
+    assert entradas["40707570"].consultas == ("a", "b")  # salió en las dos búsquedas
+    assert entradas["40707570"].nivel == "alta"
+    assert entradas["42901881"].nivel == "moderada"
+    assert all(e.revision.estado == "pendiente" for e in entradas.values())
+    assert informe.encontrados == {"a": 30, "b": 30}
+
+
+def test_volver_a_buscar_conserva_las_revisiones() -> None:
+    entradas: dict[str, almacen.Entrada] = {}
+    pubmed = PubMedFalso({"x": TODOS})
+    buscar(sin_esperas(pubmed), [consulta("a", "x")], entradas, "2026-12-01")
+    revisada = Revision("aceptado", "2026-12-02", "Ensayo de referencia")
+    entradas["27874885"] = replace(entradas["27874885"], revision=revisada)
+
+    informe = buscar(sin_esperas(pubmed), [consulta("b", "x")], entradas, "2026-12-21")
+    e = entradas["27874885"]
+    assert e.revision == revisada
+    assert e.encontrado == "2026-12-01"
+    assert e.comprobado == "2026-12-21"
+    assert e.consultas == ("a", "b")
+    assert informe.actualizados == 4
+    assert not informe.nuevos
+
+
+def test_avisa_si_un_articulo_de_la_base_pasa_a_estar_retractado() -> None:
+    entradas: dict[str, almacen.Entrada] = {}
+    xml_sin_retractar = MUESTRA.replace(b"Retracted Publication", b"Review").replace(
+        b"RetractionIn", b"CommentIn"
+    )
+    buscar(
+        sin_esperas(PubMedFalso({"x": TODOS}, xml_sin_retractar)),
+        [consulta("a", "x")],
+        entradas,
+        "2026-12-01",
+    )
+    antes = entradas["39624444"]
+    assert not antes.retractado
+
+    informe = buscar(sin_esperas(PubMedFalso({"x": TODOS})), [consulta("a", "x")], entradas, "2026-12-21")
+    despues = entradas["39624444"]
+    assert informe.retractados_ya_revisados == ["39624444"]
+    assert despues.retractado
+    assert not despues.en_la_app
+
+
+def test_guardar_y_cargar_es_estable(tmp_path: Path) -> None:
+    archivo = tmp_path / "evidencia.json"
+    entradas: dict[str, almacen.Entrada] = {}
+    buscar(sin_esperas(PubMedFalso({"x": TODOS})), [consulta("a", "x")], entradas, "2026-12-21")
+    entradas["41847993"] = replace(
+        entradas["41847993"], revision=Revision("aceptado", "2026-12-21", "Guía EDF")
+    )
+    almacen.guardar(entradas, archivo)
+    texto = archivo.read_text(encoding="utf-8")
+    assert almacen.cargar(archivo) == entradas
+    almacen.guardar(almacen.cargar(archivo), archivo)
+    assert archivo.read_text(encoding="utf-8") == texto  # mismo orden, mismo texto
+    assert list(json.loads(texto)["articulos"]) == sorted(entradas, key=int)
+    assert "resumen" not in texto  # los resúmenes no se guardan
+
+
+def test_si_no_hay_archivo_la_base_esta_vacia(tmp_path: Path) -> None:
+    assert almacen.cargar(tmp_path / "no-existe.json") == {}
+
+
+@pytest.mark.parametrize(
+    ("ruta", "valor", "mensaje"),
+    [
+        (["version"], 2, "versión"),
+        (["articulos", "41847993", "nivel"], "altísima", "nivel"),
+        (["articulos", "41847993", "revision", "estado"], "quizá", "estado"),
+        (["articulos", "41847993", "anio"], "2026", "anio"),
+        (["articulos", "41847993", "comprobado"], "ayer", "fecha"),
+        (["articulos", "41847993", "pmid"], "1", "no coincide"),
+    ],
+)
+def test_rechaza_archivos_mal_formados(tmp_path: Path, ruta: list[str], valor: object, mensaje: str) -> None:
+    archivo = tmp_path / "evidencia.json"
+    entradas: dict[str, almacen.Entrada] = {}
+    buscar(sin_esperas(PubMedFalso({"x": TODOS})), [consulta("a", "x")], entradas, "2026-12-21")
+    almacen.guardar(entradas, archivo)
+    datos = json.loads(archivo.read_text(encoding="utf-8"))
+    nodo = datos
+    for clave in ruta[:-1]:
+        nodo = nodo[clave]
+    nodo[ruta[-1]] = valor
+    archivo.write_text(json.dumps(datos), encoding="utf-8")
+    with pytest.raises(ErrorAlmacen, match=mensaje):
+        almacen.cargar(archivo)
