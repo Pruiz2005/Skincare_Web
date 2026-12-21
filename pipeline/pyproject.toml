@@ -32,3 +32,5 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "N", "PTH"]
+# Los nombres están en español: las excepciones se llaman Error…, no …Error.
+ignore = ["N818"]
