@@ -42,3 +42,7 @@ y ejecuta otra vez `supabase/semilla/productos.sql` en el SQL Editor. La app rel
 Fotos e ingredientes de productos: [Open Beauty Facts](https://world.openbeautyfacts.org) (imágenes CC BY-SA 3.0, datos ODbL).
 
 Esta aplicación ofrece información general y no sustituye la consulta con un dermatólogo.
+
+## Evidencia científica (Fase 3)
+
+Los estudios que respaldan las reglas salen de PubMed mediante los scripts de Python de `pipeline/`, que buscan, clasifican y proponen artículos para revisión humana. Solo los aceptados llegan a la app (`src/data/evidencia.ts`). Instrucciones en [pipeline/README.md](pipeline/README.md).

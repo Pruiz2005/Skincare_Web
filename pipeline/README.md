@@ -20,3 +20,33 @@ python -m venv .venv
 ```
 
 Los tests no usan la red: trabajan con respuestas de PubMed guardadas en `tests/datos/`.
+
+## Uso
+
+Todos los comandos se ejecutan desde `pipeline/` con `.venv/Scripts/python -m evidencia <comando>`:
+
+| Comando | Qué hace |
+|---|---|
+| `buscar` | Ejecuta las búsquedas de `datos/consultas.toml` y añade a `datos/evidencia.json` los candidatos nuevos, pendientes de revisión. Nunca borra nada ni toca lo ya revisado. `--consulta ID` para una sola. |
+| `revisar` | Muestra los candidatos uno a uno (primero guías, luego metaanálisis, revisiones sistemáticas, ensayos y revisiones) con su resumen. Teclas: `a` aceptar, `d` descartar, `l` luego, `n` nota, `s` saltar, `q` salir. Se guarda tras cada decisión. Filtros: `--regla R09`, `--consulta ID`, `--solo-alta`, `--aplazados`, `--todos`. |
+| `anadir PMID… --consulta ID` | Añade artículos concretos que las búsquedas no encuentran. `--tipo revision` (u otro) si PubMed no marca bien el tipo; explícalo en la nota al revisar. |
+| `exportar` | Genera `src/data/evidencia.ts` con los aceptados no retractados. `--comprobar` solo verifica que está al día. |
+| `comprobar` | Vuelve a mirar en PubMed (sin caché) si algún estudio aceptado se ha retractado. Termina con error si lo hay. |
+
+### Flujo habitual
+
+1. `buscar` (por ejemplo, cada pocos meses).
+2. `revisar --solo-alta` y, cuando haya tiempo, `revisar`.
+3. `comprobar` y `exportar`.
+4. Desde la raíz: `npm test`. Si falla un test de `referencias.test.ts`, una regla cita un estudio que ya no está aceptado o se ha retractado: hay que revisar esa regla.
+5. Commit de `pipeline/datos/evidencia.json` y `src/data/evidencia.ts`.
+
+### Qué significa aceptar un estudio
+
+Que es un estudio válido y pertinente para las reglas de las búsquedas en que apareció. Cuenta para los ingredientes que esas búsquedas estudian (campo `ingredientes` de `consultas.toml`) y la app lo muestra como "Lo respaldan N estudios que hemos revisado". Aceptar un estudio **no cambia ninguna regla**: eso se hace en el código, a mano.
+
+### Qué se guarda y qué no
+
+- En git (`datos/evidencia.json`): metadatos de PubMed (título, primer autor, revista, año, DOI, tipos), la clasificación y tu revisión con su nota.
+- Fuera de git (`.cache/`): las respuestas de PubMed, incluidos los resúmenes, que pueden tener copyright.
+- A PubMed solo se envía `tool=skincare-app`: ningún correo ni dato personal. Como mucho 2 peticiones por segundo.
