@@ -6,6 +6,39 @@ import type { Estudio } from "@/lib/dominio/evidencia";
 
 export const ESTUDIOS: readonly Estudio[] = [
   {
+    "pmid": "7657446",
+    "cita": "Shalita AR et al. Topical nicotinamide compared with clindamycin gel in the treatment of inflammatory acne vulgaris. Int J Dermatol. 1995.",
+    "doi": "10.1111/j.1365-4362.1995.tb04449.x",
+    "anio": 1995,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R06",
+      "R08"
+    ],
+    "ingredientes": [
+      "niacinamida",
+      "zinc"
+    ],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "9204089",
+    "cita": "Clucas A et al. Adapalene 0.1% gel is better tolerated than tretinoin 0.025% gel in acne patients. J Am Acad Dermatol. 1997.",
+    "doi": "10.1016/s0190-9622(97)70054-9",
+    "anio": 1997,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "12100180",
     "cita": "Hakozaki T et al. The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer. Br J Dermatol. 2002.",
     "doi": "10.1046/j.1365-2133.2002.04834.x",
@@ -24,6 +57,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "12823436",
+    "cita": "Humbert PG et al. Topical ascorbic acid on photoaged skin. Clinical, topographical and ultrastructural evaluation: double-blind study vs. placebo. Exp Dermatol. 2003.",
+    "doi": "10.1034/j.1600-0625.2003.00008.x",
+    "anio": 2003,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [
+      "vitamina-c"
+    ],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "14572300",
     "cita": "Johansen JD. Fragrance contact allergy: a clinical review. Am J Clin Dermatol. 2003.",
     "doi": "10.2165/00128071-200304110-00006",
@@ -35,6 +84,27 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "16766489",
+    "cita": "Draelos ZD et al. The effect of 2% niacinamide on facial sebum production. J Cosmet Laser Ther. 2006.",
+    "doi": "10.1080/14764170600717704",
+    "anio": 2006,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R04",
+      "R05",
+      "R06",
+      "R08",
+      "R14"
+    ],
+    "ingredientes": [
+      "niacinamida",
+      "zinc"
+    ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-21"
   },
@@ -94,6 +164,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "21533301",
+    "cita": "Miller DW et al. An over-the-counter moisturizer is as clinically effective as, and more cost-effective than, prescription barrier creams in the treatment of children with mild-to-moderate atopic dermatitis: a randomized, controlled trial. J Drugs Dermatol. 2011.",
+    "doi": null,
+    "anio": 2011,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05"
+    ],
+    "ingredientes": [
+      "ceramidas"
+    ],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "21673209",
     "cita": "Bozzo P et al. Safety of skin care products during pregnancy. Can Fam Physician. 2011.",
     "doi": null,
@@ -104,6 +190,38 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R18"
     ],
     "ingredientes": [],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "22052267",
+    "cita": "Pavicic T et al. Efficacy of cream-based novel formulations of hyaluronic acid of different molecular weights in anti-wrinkle treatment. J Drugs Dermatol. 2011.",
+    "doi": null,
+    "anio": 2011,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R14"
+    ],
+    "ingredientes": [
+      "acido-hialuronico"
+    ],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "22812593",
+    "cita": "Simpson E et al. Improvement of skin barrier function in atopic dermatitis patients with a new moisturizer containing a ceramide precursor. J Dermatolog Treat. 2013.",
+    "doi": "10.3109/09546634.2012.713461",
+    "anio": 2013,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05"
+    ],
+    "ingredientes": [
+      "ceramidas"
+    ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-21"
   },
@@ -235,6 +353,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "28915283",
+    "cita": "Raab S et al. Clinical Evaluation of a Multi-Modal Facial Serum That Addresses Hyaluronic Acid Levels in Skin. J Drugs Dermatol. 2017.",
+    "doi": null,
+    "anio": 2017,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R14"
+    ],
+    "ingredientes": [
+      "acido-hialuronico"
+    ],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "29104718",
     "cita": "Al-Niaimi F et al. Topical Vitamin C and the Skin: Mechanisms of Action and Clinical Applications. J Clin Aesthet Dermatol. 2017.",
     "doi": null,
@@ -331,6 +465,40 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "29947134",
+    "cita": "Dhaliwal S et al. Prospective, randomized, double-blind assessment of topical bakuchiol and retinol for facial photoageing. Br J Dermatol. 2019.",
+    "doi": "10.1111/bjd.16918",
+    "anio": 2019,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R10",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "30173582",
+    "cita": "Zheng Y et al. Efficacy and safety of 2% supramolecular salicylic acid compared with 5% benzoyl peroxide/0.1% adapalene in the acne treatment: a randomized, split-face, open-label, single-center study. Cutan Ocul Toxicol. 2019.",
+    "doi": "10.1080/15569527.2018.1518329",
+    "anio": 2019,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R15"
+    ],
+    "ingredientes": [
+      "acido-salicilico"
+    ],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "30370565",
     "cita": "Alinaghi F et al. Prevalence of contact allergy in the general population: A systematic review and meta-analysis. Contact Dermatitis. 2019.",
     "doi": "10.1111/cod.13119",
@@ -384,6 +552,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "31276265",
+    "cita": "Yang Q et al. The benefit of a ceramide-linoleic acid-containing moisturizer as an adjunctive therapy for a set of xerotic dermatoses. Dermatol Ther. 2019.",
+    "doi": "10.1111/dth.13017",
+    "anio": 2019,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05"
+    ],
+    "ingredientes": [
+      "ceramidas"
+    ],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "31392722",
     "cita": "Schaller M et al. Recommendations for rosacea diagnosis, classification and management: update from the global ROSacea COnsensus 2019 panel. Br J Dermatol. 2020.",
     "doi": "10.1111/bjd.18420",
@@ -432,6 +616,22 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R06"
     ],
     "ingredientes": [],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "31975502",
+    "cita": "Rattanawiwatpong P et al. Anti-aging and brightening effects of a topical treatment containing vitamin C, vitamin E, and raspberry leaf cell culture extract: A split-face, randomized controlled trial. J Cosmet Dermatol. 2020.",
+    "doi": "10.1111/jocd.13305",
+    "anio": 2020,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [
+      "vitamina-c"
+    ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-21"
   },
@@ -548,6 +748,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "34910367",
+    "cita": "Yokota M et al. Evaluation of the anti-wrinkle effect of a lipophilic pro-vitamin C derivative, tetra-isopalmitoyl ascorbic acid. J Cosmet Dermatol. 2022.",
+    "doi": "10.1111/jocd.14604",
+    "anio": 2022,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [
+      "vitamina-c"
+    ],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "35682048",
     "cita": "Kapała J et al. Adverse Events in Isotretinoin Therapy: A Single-Arm Meta-Analysis. Int J Environ Res Public Health. 2022.",
     "doi": "10.3390/ijerph19116463",
@@ -643,6 +859,29 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "vitamina-c"
+    ],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "37276158",
+    "cita": "Draelos ZD et al. Ceramide-Containing Adjunctive Skin Care for Skin Barrier Restoration During Acne Vulgaris Treatment. J Drugs Dermatol. 2023.",
+    "doi": "10.36849/JDD.7142",
+    "anio": 2023,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R14",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [
+      "ceramidas"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-21"

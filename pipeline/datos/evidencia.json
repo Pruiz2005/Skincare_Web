@@ -56,9 +56,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: eritromicina con zinc: antibiótico con receta."
       },
       "tipo_manual": null
     },
@@ -175,9 +175,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: eritromicina con zinc: antibiótico con receta."
       },
       "tipo_manual": null
     },
@@ -208,9 +208,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: niacinamida al 4 % tan eficaz como clindamicina en acné inflamatorio, sin resistencias."
       },
       "tipo_manual": null
     },
@@ -267,9 +267,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: eritromicina con zinc: antibiótico con receta."
       },
       "tipo_manual": null
     },
@@ -328,9 +328,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: el adapaleno se tolera mejor que la tretinoína."
       },
       "tipo_manual": null
     },
@@ -359,9 +359,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: isotretinoína tópica frente a tretinoína: medicamentos con receta."
       },
       "tipo_manual": null
     },
@@ -448,9 +448,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: antioxidantes tras la exposición UV: estudio de mecanismo."
       },
       "tipo_manual": null
     },
@@ -479,9 +479,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: escozor y rosácea: estudio de mecanismo."
       },
       "tipo_manual": null
     },
@@ -775,9 +775,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: vitamina C tópica mejora la piel fotoenvejecida y se tolera bien (R11)."
       },
       "tipo_manual": null
     },
@@ -1104,9 +1104,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aplazado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: el retinol en crema apenas pasa a la sangre: matiza R18. Se mantiene la regla por precaución; pendiente de decidir si la explicación lo menciona."
       },
       "tipo_manual": null
     },
@@ -1135,9 +1135,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: niacinamida al 2 % reduce la producción de grasa facial (R06)."
       },
       "tipo_manual": null
     },
@@ -1164,9 +1164,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: propiedades queratolíticas: estudio de mecanismo sin utilidad práctica."
       },
       "tipo_manual": null
     },
@@ -1581,9 +1581,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: loción de té frente a sulfato de zinc: ingrediente que la app no usa."
       },
       "tipo_manual": null
     },
@@ -1789,9 +1789,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: dermatitis atópica moderada o grave en niños: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -1848,9 +1848,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: isotretinoína oral para el fotoenvejecimiento: medicamento con receta."
       },
       "tipo_manual": null
     },
@@ -2027,9 +2027,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: hidratante sencilla sin receta tan eficaz como cremas barrera con receta y mucho más barata."
       },
       "tipo_manual": null
     },
@@ -2113,9 +2113,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: espuma de ácido hialurónico con receta para dermatitis atópica."
       },
       "tipo_manual": null
     },
@@ -2144,9 +2144,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: ácido hialurónico tópico de distintos pesos mejora hidratación y elasticidad (R14)."
       },
       "tipo_manual": null
     },
@@ -2234,9 +2234,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: hidratante con precursor de ceramidas mejora barrera e hidratación (R05)."
       },
       "tipo_manual": null
     },
@@ -2264,9 +2264,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: peelings de salicílico al 30 %: técnica de consulta."
       },
       "tipo_manual": null
     },
@@ -2294,9 +2294,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: índice de envejecimiento: estudio de método, sin utilidad práctica."
       },
       "tipo_manual": null
     },
@@ -2384,9 +2384,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: parche de corticoide tras procedimientos: contexto de consulta."
       },
       "tipo_manual": null
     },
@@ -2980,9 +2980,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: peelings de TCA y salicílico: técnica de consulta."
       },
       "tipo_manual": null
     },
@@ -3212,9 +3212,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: limpiadores sin aclarado en incontinencia: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -3271,9 +3271,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: peeling de salicílico frente a LED: técnicas de consulta."
       },
       "tipo_manual": null
     },
@@ -3652,9 +3652,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: extracto de equinácea: ingrediente que la app no usa."
       },
       "tipo_manual": null
     },
@@ -3797,9 +3797,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: sérum que actúa sobre el ácido hialurónico mejora la hidratación (R14)."
       },
       "tipo_manual": null
     },
@@ -4235,9 +4235,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: rellenos inyectables: técnica de consulta."
       },
       "tipo_manual": null
     },
@@ -4293,9 +4293,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: astaxantina por vía oral: no es cosmética tópica."
       },
       "tipo_manual": null
     },
@@ -4326,9 +4326,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: el retinol mejora el fotoenvejecimiento pero se tolera peor que el bakuchiol (R10, R21)."
       },
       "tipo_manual": null
     },
@@ -4384,9 +4384,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: ácido salicílico al 2 % con eficacia similar a peróxido de benzoilo + adapaleno en acné leve (R15)."
       },
       "tipo_manual": null
     },
@@ -4798,9 +4798,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: tretinoína en preadolescentes: medicamento con receta."
       },
       "tipo_manual": null
     },
@@ -4975,9 +4975,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: hidratante para después del láser: contexto de consulta."
       },
       "tipo_manual": null
     },
@@ -5093,9 +5093,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: hidratante con ceramidas y ácido linoleico mejora la barrera en piel muy seca (R05)."
       },
       "tipo_manual": null
     },
@@ -5593,9 +5593,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: sérum de vitamina C y E con efecto antiedad y de luminosidad (R11)."
       },
       "tipo_manual": null
     },
@@ -5624,9 +5624,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: tazaroteno: medicamento con receta."
       },
       "tipo_manual": null
     },
@@ -5954,9 +5954,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: crema de hierbas concreta para piel sensible: ingredientes que la app no usa."
       },
       "tipo_manual": null
     },
@@ -6192,9 +6192,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: clindamicina/tretinoína frente a adapaleno/peróxido: medicamentos con receta."
       },
       "tipo_manual": null
     },
@@ -6926,9 +6926,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: crema con derivado lipófilo de vitamina C reduce arrugas perioculares (R11)."
       },
       "tipo_manual": null
     },
@@ -6955,9 +6955,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ácido hialurónico por vía oral (suplemento): no es cosmética tópica."
       },
       "tipo_manual": null
     },
@@ -7100,9 +7100,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: vitamina C frente a imiquimod en carcinoma basocelular: cáncer de piel, fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -7249,9 +7249,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: tretinoína en loción para el pecho: medicamento con receta."
       },
       "tipo_manual": null
     },
@@ -7754,9 +7754,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: dermatitis por incontinencia: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -7992,9 +7992,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: cuidado con ceramidas durante el tratamiento del acné repara antes la barrera."
       },
       "tipo_manual": null
     },
@@ -8200,9 +8200,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: microrrelleno inyectable de ácido hialurónico: técnica de consulta."
       },
       "tipo_manual": null
     },

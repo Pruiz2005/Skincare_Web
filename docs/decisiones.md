@@ -86,7 +86,9 @@ Un comando interactivo en lugar de una página de administración, que exigiría
 - Ampliar el catálogo: faltan limpiadores baratos (menos de 10 €) para piel grasa o mixta, un sérum de niacinamida y un exfoliante BHA de dejar puesto.
 - Revisar con regularidad las fórmulas, que las marcas cambian.
 - Fase 2: mostrar las rutinas guardadas y cargar el perfil de la cuenta al entrar desde otro dispositivo (volviendo a preguntar embarazo e isotretinoína, que no están en el servidor).
-- Fase 3: revisar los 372 candidatos pendientes de PubMed, 140 de nivel alto (`python -m evidencia revisar --solo-alta` primero). Las 15 referencias de la Fase 1 están aceptadas al migrarlas, sin revisión de Paloma.
+- Fase 3: revisados todos los candidatos de nivel alto (2026-12-21). Quedan unas 230 revisiones narrativas (nivel moderado) por revisar. Las 15 referencias de la Fase 1 se aceptaron al migrarlas, sin revisión de Paloma.
+- Fase 3: PMID 16243460 aplazado: el retinol en crema apenas pasa a la sangre. Decidir si la explicación de R18 (sin retinoides en el embarazo) menciona este matiz; la regla se mantiene por precaución.
+- Fase 3: que un profesional sanitario revise los estudios aceptados antes de publicar la app.
 - Fase 3: los ingredientes de un estudio salen de las búsquedas en que aparece, no del propio estudio. Si se queda corto, añadir en la revisión la opción de corregir los ingredientes de cada estudio.
 - Fase 3: búsquedas propias para glicerina, urea, escualano, pantenol y centella, que ahora no cuentan con estudios.
 - Fase 3: las reglas no cambian de nivel solas. Cuando haya más estudios aceptados, revisar a mano si alguna regla de consenso puede subir a moderada o alta.
