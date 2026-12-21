@@ -10,7 +10,7 @@ from typing import get_args
 
 from evidencia import almacen
 from evidencia.articulo import leer_articulos
-from evidencia.buscar import anadir, buscar
+from evidencia.buscar import anadir, buscar, comprobar
 from evidencia.clasificar import TipoEstudio
 from evidencia.consultas import RAIZ_PIPELINE, leer_consultas
 from evidencia.exportar import ARCHIVO_TS, generar_ts
@@ -71,6 +71,25 @@ def comando_anadir(args: argparse.Namespace) -> int:
     for pmid, texto in resultado.items():
         print(f"  {pmid}: {texto}")
     return 0 if all(not t.startswith(("no ", "no añadido")) for t in resultado.values()) else 1
+
+
+def comando_comprobar(args: argparse.Namespace) -> int:
+    entradas = almacen.cargar()
+    print("Comprobando en PubMed los estudios aceptados (sin caché)…")
+    informe = comprobar(cliente(), entradas, hoy())
+    almacen.guardar(entradas)
+    print(f"Comprobados: {informe.comprobados}.")
+    for pmid in informe.desaparecidos:
+        print(f"¡ATENCIÓN! PubMed ya no devuelve el artículo {pmid}: revísalo a mano.")
+    for pmid in informe.retractados:
+        e = entradas[pmid]
+        print(f"¡ATENCIÓN! RETRACTADO: {pmid} · {e.autores} {e.anio} · {e.titulo}")
+    if informe.retractados or informe.desaparecidos:
+        print("\nEjecuta python -m evidencia exportar: los retractados saldrán de la app y los tests")
+        print("señalarán las reglas que los citan, que habrá que revisar.")
+        return 1
+    print("Ningún estudio aceptado está retractado.")
+    return 0
 
 
 def comando_revisar(args: argparse.Namespace) -> int:
@@ -154,6 +173,9 @@ def crear_parser() -> argparse.ArgumentParser:
     p.add_argument("--aplazados", action="store_true", help="Incluye también los dejados para luego")
     p.add_argument("--todos", action="store_true", help="Incluye también los ya aceptados o descartados")
     p.set_defaults(funcion=comando_revisar)
+
+    p = sub.add_parser("comprobar", help="Comprueba en PubMed si algún estudio aceptado se ha retractado")
+    p.set_defaults(funcion=comando_comprobar)
 
     p = sub.add_parser("exportar", help="Genera src/data/evidencia.ts con los estudios aceptados")
     p.add_argument("--comprobar", action="store_true", help="No escribe: falla si el archivo no está al día")

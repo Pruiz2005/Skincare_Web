@@ -6,9 +6,9 @@ import pytest
 
 from evidencia import almacen
 from evidencia.almacen import ErrorAlmacen, Revision
-from evidencia.buscar import anadir, buscar
+from evidencia.buscar import anadir, buscar, comprobar
 from evidencia.consultas import Consulta
-from evidencia.pubmed import ClientePubMed
+from evidencia.pubmed import Cache, ClientePubMed
 
 MUESTRA = (Path(__file__).parent / "datos" / "efetch_muestra.xml").read_bytes()
 
@@ -163,3 +163,26 @@ def test_el_tipo_manual_no_salva_a_un_retractado() -> None:
     pubmed = PubMedFalso({"x": TODOS})
     r = anadir(sin_esperas(pubmed), ["39624444"], ["a"], entradas, "2026-12-21", tipo_manual="guia")
     assert r["39624444"].startswith("no añadido")
+
+
+def test_comprobar_detecta_retractados_entre_los_aceptados_sin_usar_la_cache(tmp_path: Path) -> None:
+    entradas: dict[str, almacen.Entrada] = {}
+    xml_sin_retractar = MUESTRA.replace(b"Retracted Publication", b"Review").replace(
+        b"RetractionIn", b"CommentIn"
+    )
+    antes = PubMedFalso({"x": TODOS}, xml_sin_retractar)
+    cache = Cache(tmp_path)
+    buscar(ClientePubMed(antes, cache, dormir=lambda _: None), [consulta("a", "x")], entradas, "2026-12-01")
+    for pmid in ("39624444", "41847993"):
+        entradas[pmid] = replace(entradas[pmid], revision=Revision("aceptado", "2026-12-01"))
+
+    # Deja en la caché la misma petición que hará comprobar, con la versión sin retractar.
+    list(ClientePubMed(antes, cache, dormir=lambda _: None).descargar(["39624444", "41847993"]))
+    ahora = ClientePubMed(PubMedFalso({}, MUESTRA), cache, dormir=lambda _: None)
+    informe = comprobar(ahora, entradas, "2026-12-21")
+    assert informe.comprobados == 2
+    assert informe.retractados == ["39624444"]
+    assert entradas["39624444"].retractado
+    assert entradas["39624444"].revision.estado == "aceptado"  # la decisión no se toca…
+    assert not entradas["39624444"].en_la_app  # …pero ya no llega a la app
+    assert entradas["41847993"].comprobado == "2026-12-21"

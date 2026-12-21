@@ -99,3 +99,29 @@ def anadir(
         entradas[pmid] = entrada
         resultado[pmid] = "añadido, pendiente de revisión"
     return resultado
+
+
+@dataclass
+class Comprobacion:
+    comprobados: int = 0
+    retractados: list[str] = field(default_factory=list)
+    """Aceptados que ahora constan como retractados."""
+    desaparecidos: list[str] = field(default_factory=list)
+    """Aceptados que PubMed ya no devuelve (muy raro: PMID borrado o fusionado)."""
+
+
+def comprobar(cliente: ClientePubMed, entradas: dict[str, Entrada], hoy: str) -> Comprobacion:
+    """Vuelve a leer de PubMed, sin caché, los estudios aceptados y actualiza sus datos."""
+    aceptados = sorted((p for p, e in entradas.items() if e.revision.estado == "aceptado"), key=int)
+    informe = Comprobacion()
+    leidos = {a.pmid: a for xml in cliente.descargar(aceptados, caducidad=0) for a in leer_articulos(xml)}
+    for pmid in aceptados:
+        articulo = leidos.get(pmid)
+        if articulo is None:
+            informe.desaparecidos.append(pmid)
+            continue
+        entradas[pmid] = actualizar(entradas[pmid], articulo, (), hoy)
+        informe.comprobados += 1
+        if articulo.retractado:
+            informe.retractados.append(pmid)
+    return informe
