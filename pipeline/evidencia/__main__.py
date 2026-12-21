@@ -11,6 +11,7 @@ from evidencia import almacen
 from evidencia.articulo import leer_articulos
 from evidencia.buscar import buscar
 from evidencia.consultas import RAIZ_PIPELINE, leer_consultas
+from evidencia.exportar import ARCHIVO_TS, generar_ts
 from evidencia.pubmed import Cache, ClientePubMed, ErrorPubMed
 from evidencia.revisar import Filtro, cola, revisar
 
@@ -82,6 +83,23 @@ def comando_revisar(args: argparse.Namespace) -> int:
     return 0
 
 
+def comando_exportar(args: argparse.Namespace) -> int:
+    entradas = almacen.cargar()
+    texto = generar_ts(entradas.values(), leer_consultas())
+    aceptados = sum(1 for e in entradas.values() if e.en_la_app)
+    ruta = ARCHIVO_TS.relative_to(RAIZ_PIPELINE.parent).as_posix()
+    if args.comprobar:
+        actual = ARCHIVO_TS.read_text(encoding="utf-8") if ARCHIVO_TS.exists() else ""
+        if actual != texto:
+            print(f"{ruta} no está al día: ejecuta python -m evidencia exportar", file=sys.stderr)
+            return 1
+        print(f"{ruta} está al día ({aceptados} estudios).")
+        return 0
+    ARCHIVO_TS.write_text(texto, encoding="utf-8", newline="\n")
+    print(f"Escrito {ruta} con {aceptados} estudios aceptados.")
+    return 0
+
+
 def crear_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="python -m evidencia",
@@ -101,6 +119,10 @@ def crear_parser() -> argparse.ArgumentParser:
     p.add_argument("--aplazados", action="store_true", help="Incluye también los dejados para luego")
     p.add_argument("--todos", action="store_true", help="Incluye también los ya aceptados o descartados")
     p.set_defaults(funcion=comando_revisar)
+
+    p = sub.add_parser("exportar", help="Genera src/data/evidencia.ts con los estudios aceptados")
+    p.add_argument("--comprobar", action="store_true", help="No escribe: falla si el archivo no está al día")
+    p.set_defaults(funcion=comando_exportar)
     return parser
 
 

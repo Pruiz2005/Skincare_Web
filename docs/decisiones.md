@@ -72,6 +72,9 @@ Se usan las E-utilities del NCBI con `urllib` (alternativa descartada: Biopython
 ### Nivel de evidencia según el tipo de estudio, sin IA
 Cada estudio guarda su tipo, tal como lo marca PubMed (guía, metaanálisis, revisión sistemática, ensayo aleatorizado, revisión narrativa), y se traduce a la escala que ya usan las reglas: guía, metaanálisis, revisión sistemática o ensayo aleatorizado → `alta`; revisión narrativa → `moderada`. Los demás tipos (estudios de laboratorio, casos, cartas) no se proponen. `consenso` sigue siendo solo para reglas sin estudios específicos. Corrección sobre el plan inicial, que proponía una escala nueva (alta/moderada/baja) distinta de la de las reglas. Alternativa aplazada: clasificar o resumir con un modelo de IA (tiene coste y puede equivocarse); por eso la revisión humana es obligatoria (un ensayo pequeño o de mala calidad puede salir como `alta`).
 
+### La app lee la evidencia de un archivo generado, no de Supabase
+`python -m evidencia exportar` genera `src/data/evidencia.ts` con los estudios aceptados (sin resúmenes ni notas internas). Cambio sobre el plan aprobado, que también preveía una tabla en Supabase: nadie la leería (la evidencia solo cambia al revisar, y eso ya queda en git) y obligaría a pegar otro SQL a mano. Se añadirá cuando las reglas pasen a la base de datos. Los tests comprueban que el archivo está al día con `evidencia.json` y que sus reglas, ingredientes y tipos existen en la app.
+
 ### Revisión en la terminal
 Un comando interactivo en lugar de una página de administración, que exigiría roles y permisos nuevos.
 
