@@ -10,8 +10,9 @@ export type NivelEvidencia =
 
 export interface Referencia {
   cita: string;
-  /** PMID comprobado en PubMed. `null` = referencia pendiente de verificar. */
-  pmid: string | null;
+  /** PMID comprobado en PubMed. */
+  pmid: string;
+  doi: string | null;
 }
 
 export type PasoNuevo = Omit<Paso, "reglas">;
