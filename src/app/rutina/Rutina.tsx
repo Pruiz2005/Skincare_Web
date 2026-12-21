@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState, useSyncExternalStore } from "react";
+import { GuardarRutina } from "@/components/rutina/GuardarRutina";
 import { PasoCard } from "@/components/rutina/PasoCard";
 import { ETIQUETA_MOMENTO, formatearEuros } from "@/lib/dominio/etiquetas";
 import type { Perfil } from "@/lib/dominio/perfil";
@@ -134,6 +135,17 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
           Es lo que cuesta comprar una vez todos los productos; la mayoría duran entre 1 y 3 meses. Precios orientativos.
         </p>
       </section>
+
+      <GuardarRutina
+        rutina={{
+          perfil,
+          pasos: rutina.pasos.map((item) => ({
+            paso: item.paso.id,
+            productoId: elegidoPara(item, elecciones)?.producto.id ?? null,
+          })),
+          totalEuros: total,
+        }}
+      />
 
       {/* Avisos */}
       {avisos.length > 0 && (
