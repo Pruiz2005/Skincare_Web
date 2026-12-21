@@ -415,7 +415,7 @@ export const REGLAS: readonly Regla[] = [
           momentos: ["manana", "noche"],
           titulo: "Sérum hidratante",
           instrucciones: "Sobre la piel aún un poco húmeda, antes de la crema. Ayuda a que la piel se note más jugosa.",
-          ingredientesRequeridos: ["acido-hialuronico", "glicerina"],
+          ingredientesRequeridos: ["acido-hialuronico"],
           ingredientesPreferidos: ["acido-hialuronico"],
           frecuencia: { tipo: "diaria" },
           esencial: false,
