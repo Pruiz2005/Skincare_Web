@@ -2653,9 +2653,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: estudio metodológico sobre el diseño de ensayos, sin resultados útiles para la rutina."
       },
       "tipo_manual": null
     },
@@ -3391,9 +3391,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: revisión Cochrane de emolientes e hidratantes en el eccema: mejoran la barrera (R04, R05)."
       },
       "tipo_manual": null
     },
@@ -4562,9 +4562,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: metaanálisis: al menos un 20 % de la población tiene alergia de contacto, también a cosméticos (R07)."
       },
       "tipo_manual": null
     },
@@ -4679,9 +4679,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: eficacia de la isotretinoína oral: no trata del cuidado de la piel durante el tratamiento."
       },
       "tipo_manual": null
     },
@@ -5564,9 +5564,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: pustulosis palmoplantar: otra enfermedad."
       },
       "tipo_manual": null
     },
@@ -5801,9 +5801,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: revisión Cochrane del peróxido de benzoilo tópico en acné: respalda el aviso de R08."
       },
       "tipo_manual": null
     },
@@ -6043,9 +6043,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: té verde para el acné: ingrediente que la app no usa."
       },
       "tipo_manual": null
     },
@@ -6104,9 +6104,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: zinc para el acné, sobre todo por vía oral: no respalda el zinc tópico."
       },
       "tipo_manual": null
     },
@@ -6253,9 +6253,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: metaanálisis en red de tratamientos tópicos del acné leve o moderado (adapaleno, peróxido de benzoilo)."
       },
       "tipo_manual": null
     },
@@ -6313,9 +6313,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: microagujas para el melasma: técnica de consulta."
       },
       "tipo_manual": null
     },
@@ -7279,9 +7279,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: efectos adversos de la isotretinoína, sobre todo mucocutáneos (sequedad): respalda R19."
       },
       "tipo_manual": null
     },
@@ -7341,9 +7341,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: metaanálisis en red: combinaciones tópicas eficaces en acné leve o moderado."
       },
       "tipo_manual": null
     },
@@ -8051,9 +8051,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: láser con ácido tranexámico: técnica de consulta."
       },
       "tipo_manual": null
     },
@@ -8139,9 +8139,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: metaanálisis en red de 221 ensayos de tratamientos del acné; apoya los retinoides tópicos."
       },
       "tipo_manual": null
     },
@@ -8230,9 +8230,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: microagujas con ácido tranexámico: técnica de consulta, no de rutina en casa."
       },
       "tipo_manual": null
     },
@@ -9423,9 +9423,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: antiinflamatorios con receta para el eccema: medicamentos para una enfermedad."
       },
       "tipo_manual": null
     },
@@ -10970,9 +10970,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: bioestimuladores inyectables: no es cosmética de uso en casa."
       },
       "tipo_manual": null
     },
@@ -11121,9 +11121,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: tratamientos de las estrías: fuera del alcance de la app."
       },
       "tipo_manual": null
     },
@@ -11266,9 +11266,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: probióticos para el acné: la app no los usa."
       },
       "tipo_manual": null
     },
@@ -11384,9 +11384,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: mecanismos del glutatión en el envejecimiento, sin ensayos clínicos útiles."
       },
       "tipo_manual": null
     },

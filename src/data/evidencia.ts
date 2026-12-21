@@ -205,6 +205,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "28166390",
+    "cita": "van Zuuren EJ et al. Emollients and moisturisers for eczema. Cochrane Database Syst Rev. 2017.",
+    "doi": "10.1002/14651858.CD012119.pub2",
+    "anio": 2017,
+    "tipo": "metaanalisis",
+    "nivel": "alta",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "29104718",
     "cita": "Al-Niaimi F et al. Topical Vitamin C and the Skin: Mechanisms of Action and Clinical Applications. J Clin Aesthet Dermatol. 2017.",
     "doi": null,
@@ -285,6 +301,21 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "30370565",
+    "cita": "Alinaghi F et al. Prevalence of contact allergy in the general population: A systematic review and meta-analysis. Contact Dermatitis. 2019.",
+    "doi": "10.1111/cod.13119",
+    "anio": 2019,
+    "tipo": "metaanalisis",
+    "nivel": "alta",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "30585305",
     "cita": "van Zuuren EJ et al. Interventions for rosacea based on the phenotype approach: an updated systematic review including GRADE assessments. Br J Dermatol. 2019.",
     "doi": "10.1111/bjd.17590",
@@ -319,6 +350,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "32175593",
+    "cita": "Yang Z et al. Topical benzoyl peroxide for acne. Cochrane Database Syst Rev. 2020.",
+    "doi": "10.1002/14651858.CD011154.pub2",
+    "anio": 2020,
+    "tipo": "metaanalisis",
+    "nivel": "alta",
+    "reglas": [
+      "R08",
+      "R19",
+      "R20"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "32356369",
     "cita": "Liu H et al. Topical azelaic acid, salicylic acid, nicotinamide, sulphur, zinc and fruit acid (alpha-hydroxy acid) for acne. Cochrane Database Syst Rev. 2020.",
     "doi": "10.1002/14651858.CD011368.pub2",
@@ -345,6 +392,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "33825196",
+    "cita": "Stuart B et al. Topical preparations for the treatment of mild-to-moderate acne vulgaris: systematic review and network meta-analysis. Br J Dermatol. 2021.",
+    "doi": "10.1111/bjd.20080",
+    "anio": 2021,
+    "tipo": "metaanalisis",
+    "nivel": "alta",
+    "reglas": [
+      "R08",
+      "R19",
+      "R20"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "34660626",
     "cita": "Liu Y et al. Comparison of the Efficacy of Melasma Treatments: A Network Meta-Analysis of Randomized Controlled Trials. Front Med (Lausanne). 2021.",
     "doi": "10.3389/fmed.2021.713554",
@@ -359,6 +422,39 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico",
       "despigmentante",
       "niacinamida"
+    ],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "35682048",
+    "cita": "Kapała J et al. Adverse Events in Isotretinoin Therapy: A Single-Arm Meta-Analysis. Int J Environ Res Public Health. 2022.",
+    "doi": "10.3390/ijerph19116463",
+    "anio": 2022,
+    "tipo": "metaanalisis",
+    "nivel": "alta",
+    "reglas": [
+      "R19"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "35789996",
+    "cita": "Mavranezouli I et al. A systematic review and network meta-analysis of topical pharmacological, oral pharmacological, physical and combined treatments for acne vulgaris. Br J Dermatol. 2022.",
+    "doi": "10.1111/bjd.21739",
+    "anio": 2022,
+    "tipo": "metaanalisis",
+    "nivel": "alta",
+    "reglas": [
+      "R08",
+      "R16",
+      "R19",
+      "R20"
+    ],
+    "ingredientes": [
+      "aha"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-21"
@@ -404,6 +500,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "doi": "10.1016/j.jaad.2023.02.053",
     "anio": 2023,
     "tipo": "guia",
+    "nivel": "alta",
+    "reglas": [
+      "R08",
+      "R19",
+      "R20"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "37487721",
+    "cita": "Huang CY et al. Comparative Efficacy of Pharmacological Treatments for Acne Vulgaris: A Network Meta-Analysis of 221 Randomized Controlled Trials. Ann Fam Med. 2023.",
+    "doi": "10.1370/afm.2995",
+    "anio": 2023,
+    "tipo": "metaanalisis",
     "nivel": "alta",
     "reglas": [
       "R08",
