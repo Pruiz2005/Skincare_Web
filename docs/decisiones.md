@@ -49,10 +49,17 @@ La página `/rutina` lee el catálogo en el servidor con `"use cache"` (una hora
 El inicio de sesión es un enlace por correo (sin contraseña), con el flujo PKCE de `supabase-js` y la sesión guardada en el navegador. Alternativa descartada por ahora: sesión en cookies con `@supabase/ssr` y `proxy.ts`, que solo hace falta si el servidor tiene que leer datos del usuario; de momento solo el navegador guarda la rutina. Sin cuenta, la app funciona igual que en la Fase 1. El correo gratuito de Supabase permite pocos envíos por hora; basta para pruebas.
 
 ### Perfiles y rutinas: cada usuario solo ve lo suyo
-`perfiles` guarda las últimas respuestas del cuestionario (una fila por usuario) y `rutinas_guardadas` cada rutina con los productos elegidos y el total. Las políticas RLS solo dejan leer y escribir las filas propias, y quien no ha iniciado sesión no tiene ningún permiso. El perfil incluye datos de salud (embarazo, isotretinoína), por eso no hay ninguna lectura pública.
+`perfiles` guarda las últimas respuestas del cuestionario (una fila por usuario) y `rutinas_guardadas` cada rutina con los productos elegidos y el total. Las políticas RLS solo dejan leer y escribir las filas propias, y quien no ha iniciado sesión no tiene ningún permiso.
+
+### Los datos de salud se quedan en el navegador
+Decisión de Paloma (2026-12-21). Embarazo/lactancia y tratamiento con isotretinoína son datos de salud (RGPD, art. 9): guardarlos exigiría un consentimiento explícito y medidas adicionales. Por eso nunca se envían al servidor.
+- **En el código:** `quitarDatosDeSalud` (en `src/lib/dominio/perfil.ts`) se aplica antes de guardar el perfil y la rutina. Los tests usan un perfil con esos campos a `true` y fallan si alguno llega a enviarse.
+- **En la base de datos:** la migración 3 borra los que hubiera y añade restricciones `check` que rechazan cualquier fila que los incluya. Un test comprueba que la migración bloquea exactamente los campos de `CAMPOS_SALUD`.
+- **Consecuencia:** la rutina guardada conserva los productos elegidos, que ya tienen en cuenta esas respuestas. Si el usuario entra desde otro dispositivo y se le genera una rutina nueva a partir del perfil de su cuenta, habrá que volver a hacerle esas dos preguntas, porque el servidor no las conoce.
+- **Corrección:** la primera versión de la Fase 2 sí guardaba esos datos en el perfil. Se corrigió antes de usarla con datos reales.
 
 ## Pendiente
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
 - Ampliar el catálogo: faltan limpiadores baratos (menos de 10 €) para piel grasa o mixta, un sérum de niacinamida y un exfoliante BHA de dejar puesto.
 - Revisar con regularidad las fórmulas, que las marcas cambian.
-- Fase 2: mostrar las rutinas guardadas y cargar el perfil de la cuenta al entrar desde otro dispositivo.
+- Fase 2: mostrar las rutinas guardadas y cargar el perfil de la cuenta al entrar desde otro dispositivo (volviendo a preguntar embarazo e isotretinoína, que no están en el servidor).

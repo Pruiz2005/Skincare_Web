@@ -20,7 +20,8 @@ La app usa el plan **gratuito** de Supabase para el catálogo y las cuentas. Si 
 2. En el panel de Supabase, **SQL Editor → New query**, pega y ejecuta en este orden:
    1. `supabase/migrations/20261221120000_productos_y_precios.sql`
    2. `supabase/migrations/20261221130000_perfiles_y_rutinas.sql`
-   3. `supabase/semilla/productos.sql` (carga los productos)
+   3. `supabase/migrations/20261221140000_sin_datos_de_salud.sql` (impide guardar embarazo e isotretinoína en el servidor)
+   4. `supabase/semilla/productos.sql` (carga los productos)
 3. En **Authentication → URL Configuration**: *Site URL* `http://localhost:3000` y, en *Redirect URLs*, `http://localhost:3000/rutina`.
 
 Si cambias el catálogo, vuelve a generarlo con
