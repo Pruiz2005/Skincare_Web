@@ -12,11 +12,29 @@ npm run typecheck
 npm run lint
 ```
 
+## Supabase (Fase 2)
+
+La app usa el plan **gratuito** de Supabase para el catálogo y las cuentas. Si Supabase no está configurado o no responde, la app sigue funcionando con el catálogo del archivo y sin cuentas.
+
+1. Copia `.env.example` como `.env.local` y pon la URL del proyecto y la clave **publicable** (nunca la secret ni la service_role).
+2. En el panel de Supabase, **SQL Editor → New query**, pega y ejecuta en este orden:
+   1. `supabase/migrations/20261221120000_productos_y_precios.sql`
+   2. `supabase/migrations/20261221130000_perfiles_y_rutinas.sql`
+   3. `supabase/semilla/productos.sql` (carga los productos)
+3. En **Authentication → URL Configuration**: *Site URL* `http://localhost:3000` y, en *Redirect URLs*, `http://localhost:3000/rutina`.
+
+Si cambias el catálogo, vuelve a generarlo con
+`node scripts/catalogo/generar-catalogo.mjs src/data/productos.ts supabase/semilla/productos.sql`
+y ejecuta otra vez `supabase/semilla/productos.sql` en el SQL Editor. La app relee el catálogo como mucho cada hora.
+
 ## Estructura
 
 - `src/lib/dominio/`: tipos del dominio (perfil, ingredientes, producto, rutina, regla) y textos de la interfaz.
 - `src/lib/motor/`: reglas, referencias, aplicación de reglas y selección de productos con presupuesto.
-- `src/data/productos.ts`: catálogo generado con `scripts/catalogo/generar-catalogo.mjs`.
+- `src/data/productos.ts`: catálogo generado con `scripts/catalogo/generar-catalogo.mjs` (respaldo si Supabase no responde).
+- `src/lib/datos/`: lectura y validación del catálogo de Supabase (con caché en el servidor) y guardado de rutinas.
+- `src/lib/supabase/`: configuración y cliente de Supabase para el navegador.
+- `supabase/`: migraciones SQL (tablas y seguridad por filas) y SQL de carga del catálogo.
 - `src/app/`: portada, cuestionario (`/cuestionario`) y resultado (`/rutina`).
 - `docs/decisiones.md`: decisiones importantes y tareas pendientes.
 

@@ -31,7 +31,28 @@ En España son medicamentos: el adapaleno necesita receta y el peróxido de benz
 ### Perfil solo en el navegador (Fase 1)
 El perfil se guarda en `localStorage`, validado al leerlo. No hay cuentas ni servidor hasta la Fase 2.
 
+## 2026-12-21 · Fase 2 (Supabase)
+
+### Solo el plan gratuito y solo claves públicas
+La app no tiene financiación. Se usa el plan gratuito de Supabase y la app solo conoce la URL y la clave publicable. Lo que cada uno puede leer o escribir lo decide la seguridad por filas (RLS) de la base de datos. `validarConfig` rechaza una clave secreta por si se pone por error.
+
+### El SQL se ejecuta en el panel, sin CLI ni clave secreta
+Las migraciones (`supabase/migrations/`) y la carga del catálogo (`supabase/semilla/productos.sql`) se pegan en el SQL Editor del panel. Alternativa descartada: un script de Node con la clave service_role, que habría que guardar en el ordenador y que salta la RLS. El SQL de carga lo genera el mismo script que `src/data/productos.ts`, y un test comprueba que los dos tienen los mismos productos y precios.
+
+### Productos y precios en tablas separadas
+Un producto puede tener varios precios con su fecha y si es estimado o comprobado; la app usa el más reciente. Así queda el historial cuando se comprueben los precios en tiendas.
+
+### Catálogo leído en el servidor, con caché y respaldo
+La página `/rutina` lee el catálogo en el servidor con `"use cache"` (una hora) y lo pasa a la parte del navegador. Cada fila se valida antes de convertirla en `Producto`: una fila mal formada se descarta con un aviso en la consola. Si Supabase falla o está vacío (los proyectos gratuitos se pausan tras una semana sin uso), se usa `src/data/productos.ts` y se reintenta a los pocos minutos.
+
+### Cuentas con enlace mágico, en el navegador
+El inicio de sesión es un enlace por correo (sin contraseña), con el flujo PKCE de `supabase-js` y la sesión guardada en el navegador. Alternativa descartada por ahora: sesión en cookies con `@supabase/ssr` y `proxy.ts`, que solo hace falta si el servidor tiene que leer datos del usuario; de momento solo el navegador guarda la rutina. Sin cuenta, la app funciona igual que en la Fase 1. El correo gratuito de Supabase permite pocos envíos por hora; basta para pruebas.
+
+### Perfiles y rutinas: cada usuario solo ve lo suyo
+`perfiles` guarda las últimas respuestas del cuestionario (una fila por usuario) y `rutinas_guardadas` cada rutina con los productos elegidos y el total. Las políticas RLS solo dejan leer y escribir las filas propias, y quien no ha iniciado sesión no tiene ningún permiso. El perfil incluye datos de salud (embarazo, isotretinoína), por eso no hay ninguna lectura pública.
+
 ## Pendiente
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
 - Ampliar el catálogo: faltan limpiadores baratos (menos de 10 €) para piel grasa o mixta, un sérum de niacinamida y un exfoliante BHA de dejar puesto.
 - Revisar con regularidad las fórmulas, que las marcas cambian.
+- Fase 2: mostrar las rutinas guardadas y cargar el perfil de la cuenta al entrar desde otro dispositivo.
