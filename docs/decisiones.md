@@ -58,6 +58,23 @@ Decisión de Paloma (2026-12-21). Embarazo/lactancia y tratamiento con isotretin
 - **Consecuencia:** la rutina guardada conserva los productos elegidos, que ya tienen en cuenta esas respuestas. Si el usuario entra desde otro dispositivo y se le genera una rutina nueva a partir del perfil de su cuenta, habrá que volver a hacerle esas dos preguntas, porque el servidor no las conoce.
 - **Corrección:** la primera versión de la Fase 2 sí guardaba esos datos en el perfil. Se corrigió antes de usarla con datos reales.
 
+## 2026-12-21 · Fase 3 (evidencia desde PubMed)
+
+### Los scripts proponen, una persona decide
+Los scripts buscan y clasifican estudios, pero solo llegan a la app los que Paloma acepta en la revisión. Ningún proceso automático cambia lo que recomienda una regla: eso sigue siendo un cambio de código revisado. En una app de salud, un error de clasificación no debe convertirse en una recomendación.
+
+### API de PubMed con la biblioteca estándar, sin correo
+Se usan las E-utilities del NCBI con `urllib` (alternativa descartada: Biopython, una dependencia más para una API sencilla). Sin correo ni clave de API (decisión de Paloma): como mucho 2 peticiones por segundo (el límite sin clave es 3) y solo `tool=skincare-app` como identificación. Respuestas en caché en disco, fuera de git.
+
+### La evidencia vive en un JSON del repositorio
+`pipeline/datos/evidencia.json` guarda candidatos, revisiones y notas. De él se generan `src/data/evidencia.ts` y un SQL para pegar en Supabase. Alternativa descartada: escribir directamente en Supabase, que exigiría la clave secreta en el equipo (ver Fase 2). Así cada cambio de evidencia queda en git y se puede revisar.
+
+### Nivel de evidencia según el tipo de estudio, sin IA
+Cada estudio guarda su tipo, tal como lo marca PubMed (guía, metaanálisis, revisión sistemática, ensayo aleatorizado, revisión narrativa), y se traduce a la escala que ya usan las reglas: guía, metaanálisis, revisión sistemática o ensayo aleatorizado → `alta`; revisión narrativa → `moderada`. Los demás tipos (estudios de laboratorio, casos, cartas) no se proponen. `consenso` sigue siendo solo para reglas sin estudios específicos. Corrección sobre el plan inicial, que proponía una escala nueva (alta/moderada/baja) distinta de la de las reglas. Alternativa aplazada: clasificar o resumir con un modelo de IA (tiene coste y puede equivocarse); por eso la revisión humana es obligatoria (un ensayo pequeño o de mala calidad puede salir como `alta`).
+
+### Revisión en la terminal
+Un comando interactivo en lugar de una página de administración, que exigiría roles y permisos nuevos.
+
 ## Pendiente
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
 - Ampliar el catálogo: faltan limpiadores baratos (menos de 10 €) para piel grasa o mixta, un sérum de niacinamida y un exfoliante BHA de dejar puesto.
