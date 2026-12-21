@@ -4,13 +4,13 @@ Aplicación web que recomienda rutinas de skincare (mañana y noche) según la e
 
 ## Fases
 
-- **Fase 1 (actual):** proyecto Next.js, cuestionario de perfil y generación de rutina con ~20 reglas escritas a mano, cada una con su justificación y referencias. Cada paso de la rutina muestra productos reales con foto (marca y nombre), elegidos de un catálogo curado a mano según sus ingredientes clave. El usuario elige un presupuesto y el motor elige productos que quepan en él. Sin base de datos: el perfil vive en el cliente.
+- **Fase 1 (terminada):** proyecto Next.js, cuestionario de perfil y generación de rutina con ~20 reglas escritas a mano, cada una con su justificación y referencias. Cada paso de la rutina muestra productos reales con foto (marca y nombre), elegidos de un catálogo curado a mano según sus ingredientes clave. El usuario elige un presupuesto y el motor elige productos que quepan en él. Sin base de datos: el perfil vive en el cliente.
 
 ## Mercado
 
 De momento la app es para España: solo se incluyen productos que se puedan comprar en España (farmacia, perfumerías, supermercados, tiendas online españolas). Los precios están en euros, son orientativos y llevan la fecha en que se comprobaron.
-- **Fase 2:** Supabase para persistir perfiles, reglas e ingredientes.
-- **Fase 3:** scripts en Python que procesan artículos de PubMed para alimentar y actualizar la base de evidencia.
+- **Fase 2 (terminada, con pendientes en docs/decisiones.md):** Supabase (plan gratuito) para el catálogo de productos y precios, y cuentas con enlace mágico para guardar el perfil y la rutina. Las reglas siguen en el código. Los datos de salud no salen del navegador. El SQL se ejecuta a mano en el SQL Editor del panel (ver README).
+- **Fase 3 (siguiente):** scripts en Python que procesan artículos de PubMed para alimentar y actualizar la base de evidencia.
 
 ## Stack
 
