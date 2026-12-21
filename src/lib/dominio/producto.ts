@@ -1,0 +1,40 @@
+import type { Ingrediente } from "./ingredientes";
+import type { TipoPiel } from "./perfil";
+import type { CategoriaPaso } from "./rutina";
+
+export type CanalVenta = "farmacia" | "supermercado" | "perfumeria" | "online";
+
+export interface ImagenProducto {
+  url: string;
+  /** Página de la que sale la imagen, para citarla. */
+  fuenteUrl: string;
+  autoria: string;
+  licencia: string;
+}
+
+export interface Producto {
+  id: string;
+  marca: string;
+  /** Nombre con el que se vende en España. */
+  nombre: string;
+  categoria: CategoriaPaso;
+  /** Frase corta y sencilla de para qué sirve. */
+  descripcion: string;
+  tiposPiel: readonly TipoPiel[];
+  ingredientesClave: readonly Ingrediente[];
+  sinFragancia: boolean;
+  precio: {
+    euros: number;
+    /** "estimado" mientras no se haya comprobado en una tienda española. */
+    tipo: "estimado" | "comprobado";
+    fecha: string;
+  };
+  dondeComprar: readonly CanalVenta[];
+  imagen: ImagenProducto | null;
+  /** Fuente donde se comprobó la lista de ingredientes (INCI). */
+  fuenteIngredientes: {
+    url: string;
+    codigoBarras: string;
+    comprobado: string;
+  };
+}
