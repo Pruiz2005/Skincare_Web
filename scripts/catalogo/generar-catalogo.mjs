@@ -1,7 +1,8 @@
 // Genera src/data/productos.ts a partir de las fichas descargadas de Open Beauty Facts.
 // Los ingredientes clave y "sin fragancia" se DETECTAN en el INCI, no se escriben a mano.
 // Datos: fichas-obf.json (descargadas de Open Beauty Facts, licencia ODbL).
-// Uso: node scripts/catalogo/generar-catalogo.mjs src/data/productos.ts
+// Uso: node scripts/catalogo/generar-catalogo.mjs src/data/productos.ts [supabase/semilla/productos.sql]
+// Con el segundo argumento también genera el SQL que carga el catálogo en Supabase.
 import { readFileSync, writeFileSync } from "node:fs";
 
 const fichas = JSON.parse(readFileSync(new URL("fichas-obf.json", import.meta.url), "utf8"));
@@ -143,5 +144,47 @@ import type { Producto } from "@/lib/dominio/producto";
 export const PRODUCTOS: readonly Producto[] = ${JSON.stringify(productos, null, 2)};
 `;
 writeFileSync(process.argv[2], salida);
+
+// SQL para Supabase: inserta o actualiza los productos y añade su precio de hoy.
+const texto = (v) => (v === null ? "null" : `'${String(v).replaceAll("'", "''")}'`);
+const lista = (xs) => (xs.length === 0 ? "'{}'::text[]" : `array[${xs.map(texto).join(", ")}]`);
+const COLUMNAS = [
+  "id", "marca", "nombre", "categoria", "descripcion", "tipos_piel", "ingredientes_clave", "sin_fragancia",
+  "donde_comprar", "imagen_url", "imagen_fuente_url", "imagen_autoria", "imagen_licencia",
+  "fuente_ingredientes_url", "codigo_barras", "ingredientes_comprobados",
+];
+const filaSql = (p) =>
+  `  (${[
+    texto(p.id), texto(p.marca), texto(p.nombre), texto(p.categoria), texto(p.descripcion),
+    lista(p.tiposPiel), lista(p.ingredientesClave), String(p.sinFragancia), lista(p.dondeComprar),
+    texto(p.imagen?.url ?? null), texto(p.imagen?.fuenteUrl ?? null), texto(p.imagen?.autoria ?? null),
+    texto(p.imagen?.licencia ?? null), texto(p.fuenteIngredientes.url), texto(p.fuenteIngredientes.codigoBarras),
+    texto(p.fuenteIngredientes.comprobado),
+  ].join(", ")})`;
+const sql = `-- ARCHIVO GENERADO por scripts/catalogo/generar-catalogo.mjs (${HOY}). No editar a mano.
+-- Carga los ${productos.length} productos del catálogo y su precio estimado.
+--
+-- Cómo usarlo: panel de Supabase → SQL Editor → New query → pegar este archivo
+-- entero → Run. Antes hay que haber aplicado la migración de productos y precios.
+-- Se puede ejecutar varias veces: actualiza los productos que ya existen y no
+-- duplica precios.
+
+begin;
+
+insert into public.productos (${COLUMNAS.join(", ")})
+values
+${productos.map(filaSql).join(",\n")}
+on conflict (id) do update set
+${COLUMNAS.filter((c) => c !== "id").map((c) => `  ${c} = excluded.${c}`).join(",\n")},
+  actualizado = now();
+
+insert into public.precios (producto_id, euros, tipo, fecha)
+values
+${productos.map((p) => `  (${texto(p.id)}, ${p.precio.euros}, ${texto(p.precio.tipo)}, ${texto(p.precio.fecha)})`).join(",\n")}
+on conflict (producto_id, fecha, tipo) do nothing;
+
+commit;
+`;
+if (process.argv[3]) writeFileSync(process.argv[3], sql);
 console.log(informe.join("\n"));
 console.log(`\n${productos.length} productos`);
