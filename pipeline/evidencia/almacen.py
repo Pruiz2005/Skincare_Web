@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Literal, get_args
 
 from evidencia.articulo import Articulo
-from evidencia.clasificar import Nivel, TipoEstudio, clasificar
+from evidencia.clasificar import NIVEL_POR_TIPO, Nivel, TipoEstudio, clasificar
 from evidencia.consultas import RAIZ_PIPELINE
 
 ARCHIVO_EVIDENCIA = RAIZ_PIPELINE / "datos" / "evidencia.json"
@@ -53,6 +53,8 @@ class Entrada:
     comprobado: str
     """Última fecha en que se leyeron sus datos de PubMed (incluido si está retractado)."""
     revision: Revision = field(default_factory=Revision)
+    tipo_manual: TipoEstudio | None = None
+    """Tipo asignado a mano cuando PubMed no marca bien el artículo (se explica en la nota)."""
 
     @property
     def en_la_app(self) -> bool:
@@ -60,8 +62,13 @@ class Entrada:
         return self.revision.estado == "aceptado" and self.nivel is not None and not self.retractado
 
 
-def entrada_desde_articulo(articulo: Articulo, consultas: tuple[str, ...], hoy: str) -> Entrada:
+def entrada_desde_articulo(
+    articulo: Articulo, consultas: tuple[str, ...], hoy: str, tipo_manual: TipoEstudio | None = None
+) -> Entrada:
     c = clasificar(articulo)
+    tipo, nivel = c.tipo, c.nivel
+    if tipo_manual is not None and not articulo.retractado:
+        tipo, nivel = tipo_manual, NIVEL_POR_TIPO[tipo_manual]
     return Entrada(
         pmid=articulo.pmid,
         titulo=articulo.titulo,
@@ -72,17 +79,18 @@ def entrada_desde_articulo(articulo: Articulo, consultas: tuple[str, ...], hoy: 
         tipos=articulo.tipos,
         idiomas=articulo.idiomas,
         retractado=articulo.retractado,
-        tipo_estudio=c.tipo,
-        nivel=c.nivel,
+        tipo_estudio=tipo,
+        nivel=nivel,
         consultas=tuple(sorted(set(consultas))),
         encontrado=hoy,
         comprobado=hoy,
+        tipo_manual=tipo_manual,
     )
 
 
 def actualizar(anterior: Entrada, articulo: Articulo, consultas: tuple[str, ...], hoy: str) -> Entrada:
     """Datos frescos de PubMed, conservando la revisión y la fecha en que se encontró."""
-    nueva = entrada_desde_articulo(articulo, anterior.consultas + consultas, hoy)
+    nueva = entrada_desde_articulo(articulo, anterior.consultas + consultas, hoy, anterior.tipo_manual)
     return replace(nueva, encontrado=anterior.encontrado, revision=anterior.revision)
 
 
@@ -147,6 +155,7 @@ def _entrada(pmid: str, datos: object) -> Entrada:
     revision = _campo(datos, "revision", dict, pmid)
     tipo = datos.get("tipo_estudio")
     nivel = datos.get("nivel")
+    tipo_manual = datos.get("tipo_manual")
     return Entrada(
         pmid=pmid,
         titulo=_campo(datos, "titulo", str, pmid),
@@ -167,6 +176,9 @@ def _entrada(pmid: str, datos: object) -> Entrada:
             fecha=None if revision.get("fecha") is None else _fecha(revision, "fecha", pmid),
             nota=_campo(revision, "nota", str, pmid),
         ),
+        tipo_manual=None
+        if tipo_manual is None
+        else _literal(tipo_manual, get_args(TipoEstudio), "tipo_manual", pmid),
     )
 
 

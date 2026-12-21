@@ -6,10 +6,12 @@ import argparse
 import datetime
 import sys
 from collections.abc import Sequence
+from typing import get_args
 
 from evidencia import almacen
 from evidencia.articulo import leer_articulos
-from evidencia.buscar import buscar
+from evidencia.buscar import anadir, buscar
+from evidencia.clasificar import TipoEstudio
 from evidencia.consultas import RAIZ_PIPELINE, leer_consultas
 from evidencia.exportar import ARCHIVO_TS, generar_ts
 from evidencia.pubmed import Cache, ClientePubMed, ErrorPubMed
@@ -52,6 +54,23 @@ def comando_buscar(args: argparse.Namespace) -> int:
     for pmid in informe.retractados_ya_revisados:
         print(f"¡ATENCIÓN! El artículo {pmid}, que ya estaba en la base, consta ahora como RETRACTADO.")
     return 0
+
+
+def comando_anadir(args: argparse.Namespace) -> int:
+    ids = {c.id for c in leer_consultas()}
+    desconocidas = set(args.consulta) - ids
+    if desconocidas:
+        print(f"No existen estas búsquedas: {', '.join(sorted(desconocidas))}", file=sys.stderr)
+        return 2
+    if not all(p.isdigit() for p in args.pmid):
+        print("Los PMID son números.", file=sys.stderr)
+        return 2
+    entradas = almacen.cargar()
+    resultado = anadir(cliente(), args.pmid, args.consulta, entradas, hoy(), args.tipo)
+    almacen.guardar(entradas)
+    for pmid, texto in resultado.items():
+        print(f"  {pmid}: {texto}")
+    return 0 if all(not t.startswith(("no ", "no añadido")) for t in resultado.values()) else 1
 
 
 def comando_revisar(args: argparse.Namespace) -> int:
@@ -109,6 +128,22 @@ def crear_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("buscar", help="Ejecuta las búsquedas de datos/consultas.toml y añade candidatos")
     p.add_argument("--consulta", action="append", metavar="ID", help="Solo esta búsqueda (se puede repetir)")
     p.set_defaults(funcion=comando_buscar)
+
+    p = sub.add_parser("anadir", help="Añade artículos concretos por PMID (quedan pendientes de revisión)")
+    p.add_argument("pmid", nargs="+", help="PMID del artículo")
+    p.add_argument(
+        "--consulta",
+        action="append",
+        required=True,
+        metavar="ID",
+        help="Búsqueda a la que se asocia (reglas)",
+    )
+    p.add_argument(
+        "--tipo",
+        choices=get_args(TipoEstudio),
+        help="Tipo de estudio si PubMed no lo marca bien (explícalo en la nota al revisar)",
+    )
+    p.set_defaults(funcion=comando_anadir)
 
     p = sub.add_parser(
         "revisar", help="Revisa los candidatos uno a uno: aceptar, descartar o dejar para luego"

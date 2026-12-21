@@ -6,7 +6,7 @@ import pytest
 
 from evidencia import almacen
 from evidencia.almacen import ErrorAlmacen, Revision
-from evidencia.buscar import buscar
+from evidencia.buscar import anadir, buscar
 from evidencia.consultas import Consulta
 from evidencia.pubmed import ClientePubMed
 
@@ -135,3 +135,31 @@ def test_rechaza_archivos_mal_formados(tmp_path: Path, ruta: list[str], valor: o
     archivo.write_text(json.dumps(datos), encoding="utf-8")
     with pytest.raises(ErrorAlmacen, match=mensaje):
         almacen.cargar(archivo)
+
+
+def test_anadir_por_pmid_y_tipo_manual_que_sobrevive_a_buscar() -> None:
+    entradas: dict[str, almacen.Entrada] = {}
+    # Muestra sin tipos útiles para el 42901881: simulamos un "Journal Article" a secas.
+    xml = MUESTRA.replace(b">Scoping Review<", b">Journal Article<")
+    pubmed = PubMedFalso({"x": TODOS}, xml)
+    r = anadir(sin_esperas(pubmed), ["42901881", "1"], ["a"], entradas, "2026-12-21")
+    assert r["42901881"].startswith("no añadido")
+    assert r["1"] == "no existe en PubMed"
+    assert not entradas
+
+    r = anadir(sin_esperas(pubmed), ["42901881"], ["a"], entradas, "2026-12-21", tipo_manual="revision")
+    assert r["42901881"] == "añadido, pendiente de revisión"
+    e = entradas["42901881"]
+    assert (e.tipo_estudio, e.nivel, e.tipo_manual) == ("revision", "moderada", "revision")
+    assert e.revision.estado == "pendiente"
+
+    buscar(sin_esperas(pubmed), [consulta("b", "x")], entradas, "2026-12-22")
+    assert entradas["42901881"].tipo_estudio == "revision"  # la búsqueda no borra el tipo manual
+    assert entradas["42901881"].consultas == ("a", "b")
+
+
+def test_el_tipo_manual_no_salva_a_un_retractado() -> None:
+    entradas: dict[str, almacen.Entrada] = {}
+    pubmed = PubMedFalso({"x": TODOS})
+    r = anadir(sin_esperas(pubmed), ["39624444"], ["a"], entradas, "2026-12-21", tipo_manual="guia")
+    assert r["39624444"].startswith("no añadido")

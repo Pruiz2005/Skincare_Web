@@ -4,11 +4,11 @@ from __future__ import annotations
 
 from collections import defaultdict
 from collections.abc import Sequence
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 
 from evidencia.almacen import Entrada, actualizar, entrada_desde_articulo
 from evidencia.articulo import leer_articulos
-from evidencia.clasificar import clasificar
+from evidencia.clasificar import TipoEstudio, clasificar
 from evidencia.consultas import Consulta
 from evidencia.pubmed import ClientePubMed
 
@@ -63,3 +63,39 @@ def buscar(
             for id_ in ids:
                 informe.nuevos[id_].append(articulo.pmid)
     return informe
+
+
+def anadir(
+    cliente: ClientePubMed,
+    pmids: Sequence[str],
+    consultas: Sequence[str],
+    entradas: dict[str, Entrada],
+    hoy: str,
+    tipo_manual: TipoEstudio | None = None,
+) -> dict[str, str]:
+    """Añade artículos concretos por PMID (p. ej. referencias que las búsquedas no encuentran).
+
+    Quedan pendientes de revisión. Devuelve PMID → resultado.
+    """
+    resultado: dict[str, str] = {}
+    leidos = {a.pmid: a for xml in cliente.descargar(list(pmids)) for a in leer_articulos(xml)}
+    for pmid in pmids:
+        articulo = leidos.get(pmid)
+        if articulo is None:
+            resultado[pmid] = "no existe en PubMed"
+            continue
+        anterior = entradas.get(pmid)
+        if anterior is not None:
+            if tipo_manual is not None:
+                anterior = replace(anterior, tipo_manual=tipo_manual)
+            entradas[pmid] = actualizar(anterior, articulo, tuple(consultas), hoy)
+            resultado[pmid] = "ya estaba: búsquedas y datos actualizados"
+            continue
+        entrada = entrada_desde_articulo(articulo, tuple(consultas), hoy, tipo_manual)
+        if entrada.nivel is None:
+            motivo = clasificar(articulo).motivo
+            resultado[pmid] = f"no añadido: {motivo}. Si es un error de PubMed, indica el tipo con --tipo"
+            continue
+        entradas[pmid] = entrada
+        resultado[pmid] = "añadido, pendiente de revisión"
+    return resultado
