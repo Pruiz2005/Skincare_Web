@@ -1,0 +1,147 @@
+// Genera src/data/productos.ts a partir de las fichas descargadas de Open Beauty Facts.
+// Los ingredientes clave y "sin fragancia" se DETECTAN en el INCI, no se escriben a mano.
+// Datos: fichas-obf.json (descargadas de Open Beauty Facts, licencia ODbL).
+// Uso: node scripts/catalogo/generar-catalogo.mjs src/data/productos.ts
+import { readFileSync, writeFileSync } from "node:fs";
+
+const fichas = JSON.parse(readFileSync(new URL("fichas-obf.json", import.meta.url), "utf8"));
+const HOY = "2026-12-21";
+
+const PATRONES = {
+  ceramidas: /ceramide/i,
+  "acido-hialuronico": /hyaluron/i,
+  urea: /(^|[\s,(])urea([\s,.)]|$)/i,
+  escualano: /squalane/i,
+  pantenol: /panthenol/i,
+  centella: /centella|madecassoside|asiaticoside/i,
+  niacinamida: /niacinamide/i,
+  zinc: /zinc (pca|sulfate|gluconate)/i,
+  "acido-salicilico": /salicylic acid|capryloyl salicylique|acide salicylique/i,
+  "acido-azelaico": /azelaic/i,
+  retinoide: /retinol|retinoate|retinyl|retinal/i,
+  "vitamina-c": /ascorb/i,
+  despigmentante: /mercaptonicotinoyl|phenylethyl resorcinol|tranexamic/i,
+  glicerina: /glycerin|glycérine/i,
+};
+const FILTROS = /triazine|methoxydibenzoylmethane|octocrylene|titanium dioxide|triazone|benzotriazolyl|methoxycinnamate|hexyl benzoate|bis-benzotriazolyl/i;
+const FRAGANCIA = /parfum|fragrance/i;
+// Ingredientes que solo cuentan como "clave" si el producto se vende por ellos.
+const SOLO_SI_SE_DECLARA = new Set(["glicerina"]);
+
+// Ingredientes presentes en el INCI solo como antioxidante/conservante o en cantidad mínima:
+// no son el motivo de compra y no deben mostrarse como "clave".
+const IGNORAR = {
+  "bioderma-atoderm-ultra": ["vitamina-c"], // ascorbyl palmitate (antioxidante de la fórmula)
+  "isdin-fotoultra-active-unify": ["vitamina-c"], // ascorbic acid / palmitate al final de la lista
+  "the-ordinary-glicolico-7": ["urea"], // minoritario dentro del complejo hidratante
+};
+
+const T = ["seca", "normal", "mixta", "grasa", "sensible"];
+// [codigo, id, marca, nombre, categoria, descripcion, tiposPiel, precio, canales, extras(ingredientes declarados a mano y verificados)]
+const P = [
+  // Desmaquillantes
+  ["3600541358485", "garnier-micelar-todo-en-1", "Garnier", "Skin Active Agua Micelar Todo en 1", "desmaquillante", "Desmaquilla cara, ojos y labios sin aclarar. Muy económica.", T, 5, ["supermercado", "perfumeria"]],
+  ["3401345935571", "bioderma-sensibio-h2o", "Bioderma", "Sensibio H2O Agua Micelar", "desmaquillante", "Agua micelar clásica para piel sensible, sin perfume.", T, 11, ["farmacia", "online"]],
+  ["8480000469540", "deliplus-agua-micelar", "Deliplus (Mercadona)", "Agua Micelar", "desmaquillante", "Desmaquillante básico y muy barato de Mercadona.", ["seca", "normal", "mixta", "grasa"], 2, ["supermercado"]],
+  ["3337872411595", "lrp-micelar-ultra", "La Roche-Posay", "Agua Micelar Ultra Pieles Sensibles", "desmaquillante", "Desmaquillante suave para pieles sensibles o reactivas.", T, 15, ["farmacia", "online"]],
+  ["3600541744523", "garnier-micelar-aceite", "Garnier", "Skin Active Agua Micelar en Aceite", "desmaquillante", "Bifásica: retira maquillaje resistente al agua y de ojos.", ["seca", "normal", "mixta"], 6, ["supermercado", "perfumeria"]],
+  // Limpiadores
+  ["3337875597180", "cerave-limpiador-hidratante", "CeraVe", "Limpiador Hidratante", "limpiador", "Limpia sin resecar; textura crema que no hace espuma.", ["seca", "normal", "sensible"], 12.5, ["farmacia", "online"]],
+  ["3337875795456", "cerave-sa-limpiador", "CeraVe", "SA Limpiador Anti-rugosidades", "limpiador", "Gel con ácido salicílico para poros, puntos negros y granitos.", ["grasa", "mixta", "normal"], 13.5, ["farmacia", "online"]],
+  ["3401578653709", "bioderma-sebium-gel", "Bioderma", "Sébium Gel Moussant", "limpiador", "Gel espumoso que limpia el exceso de grasa.", ["grasa", "mixta"], 12, ["farmacia", "online"]],
+  ["3401381507565", "bioderma-sensibio-gel", "Bioderma", "Sensibio Gel Moussant", "limpiador", "Gel limpiador muy suave para piel sensible.", ["sensible", "normal", "seca"], 11.5, ["farmacia", "online"]],
+  ["3282770207712", "avene-cleanance-gel", "Avène", "Cleanance Gel Limpiador", "limpiador", "Gel limpiador para piel grasa con tendencia a granos.", ["grasa", "mixta"], 13, ["farmacia", "online"]],
+  ["3337875398961", "lrp-effaclar-h-limpiador", "La Roche-Posay", "Effaclar H Crema Limpiadora", "limpiador", "Limpiador cremoso para piel resecada por tratamientos antiacné.", ["seca", "sensible", "mixta", "grasa"], 14, ["farmacia", "online"]],
+  ["8480000468772", "deliplus-leche-limpiadora", "Deliplus (Mercadona)", "Leche Limpiadora", "limpiador", "Leche limpiadora con pantenol, económica, para piel seca o normal.", ["seca", "normal"], 2.5, ["supermercado"]],
+  // Hidratantes
+  ["3337875597470", "cerave-crema-hidratante", "CeraVe", "Crema Hidratante", "hidratante", "Crema rica con ceramidas para piel seca; vale para cara y cuerpo.", ["seca", "normal", "sensible"], 15, ["farmacia", "online"]],
+  ["3337875597210", "cerave-locion-hidratante", "CeraVe", "Loción Hidratante", "hidratante", "Loción ligera con ceramidas que se absorbe rápido.", T, 12, ["farmacia", "online"]],
+  ["3574661287201", "neutrogena-hydro-boost", "Neutrogena", "Hydro Boost Gel de Agua", "hidratante", "Gel fresco con ácido hialurónico, no deja sensación grasa.", ["grasa", "mixta", "normal"], 13, ["supermercado", "perfumeria"]],
+  ["8480000502568", "deliplus-crema-hialuronico", "Deliplus (Mercadona)", "Crema Facial Hidrata Ácido Hialurónico y Aloe Vera", "hidratante", "Hidratante básica y económica de Mercadona.", ["normal", "mixta"], 4, ["supermercado"]],
+  ["0769915190731", "the-ordinary-nmf", "The Ordinary", "Natural Moisturizing Factors + HA", "hidratante", "Hidratante sencilla con los componentes naturales que retienen agua en la piel.", ["normal", "seca", "mixta"], 7, ["perfumeria", "online"]],
+  ["3337875588348", "lrp-toleriane-sensitive-rica", "La Roche-Posay", "Toleriane Sensitive Rica", "hidratante", "Crema calmante para piel sensible y seca, fórmula corta.", ["sensible", "seca"], 20, ["farmacia", "online"]],
+  ["3701129804445", "bioderma-sensibio-defensive", "Bioderma", "Sensibio Defensive", "hidratante", "Crema ligera para piel sensible que se irrita con facilidad.", ["sensible", "normal", "seca"], 19, ["farmacia", "online"]],
+  ["3701129812099", "bioderma-sensibio-ar", "Bioderma", "Sensibio AR+ Crema", "hidratante", "Crema para pieles con rojeces.", ["sensible", "normal", "mixta"], 22, ["farmacia", "online"]],
+  ["3337875816847", "lrp-cicaplast-b5", "La Roche-Posay", "Cicaplast Bálsamo B5+", "hidratante", "Bálsamo reparador para piel muy seca, irritada o tirante.", ["seca", "sensible", "normal"], 10, ["farmacia", "online"]],
+  ["3701129805329", "bioderma-atoderm-ultra", "Bioderma", "Atoderm Crema Ultra", "hidratante", "Crema nutritiva para piel muy seca, de cara y cuerpo.", ["seca", "sensible"], 17, ["farmacia", "online"]],
+  ["8809686383559", "isntree-hialuronico-crema", "Isntree", "Hyaluronic Acid Moist Cream", "hidratante", "Crema coreana muy hidratante con varios tipos de ácido hialurónico.", ["seca", "normal", "mixta"], 20, ["perfumeria", "online"]],
+  ["3337875583589", "lrp-hyalu-b5-crema", "La Roche-Posay", "Hyalu B5 Crema", "hidratante", "Crema antiarrugas con ácido hialurónico y pantenol.", ["normal", "seca", "mixta", "sensible"], 35, ["farmacia", "online"]],
+  // Sérums
+  ["3337875543248", "vichy-mineral-89", "Vichy", "Minéral 89 Sérum", "serum", "Sérum hidratante con ácido hialurónico; muy sencillo.", T, 27, ["farmacia", "online"]],
+  ["3600542433273", "garnier-vitamina-c", "Garnier", "Skin Active Sérum Vitamina C Antimanchas", "serum", "Sérum de vitamina C y niacinamida para manchas y luminosidad.", ["normal", "mixta", "grasa"], 13, ["supermercado", "perfumeria"]],
+  ["8410412100076", "babaria-vitamina-c", "Babaria", "Sérum Vitamina C", "serum", "Sérum de vitamina C muy económico, marca española.", ["normal", "mixta", "grasa", "seca"], 6, ["supermercado", "perfumeria"]],
+  ["3337875829007", "cerave-serum-retinol", "CeraVe", "Sérum Retinol Anti-marcas", "serum", "Retinol suave con ceramidas y niacinamida, buena opción para empezar.", T, 26, ["farmacia", "online"]],
+  ["8480000468734", "deliplus-serum-retinol", "Deliplus (Mercadona)", "Sérum Facial Retinol Regen Skin", "serum", "Sérum con retinol y bakuchiol de Mercadona, muy económico.", ["normal", "seca", "mixta"], 7, ["supermercado"]],
+  ["3337875821636", "vichy-liftactiv-retinol", "Vichy", "Liftactiv Retinol Specialist Sérum", "serum", "Sérum de noche con retinol para arrugas marcadas.", ["normal", "seca", "mixta"], 40, ["farmacia", "online"]],
+  ["0769915190045", "the-ordinary-granactive-2", "The Ordinary", "Granactive Retinoid 2% Emulsion", "serum", "Retinoide suave en emulsión, económico.", T, 12, ["perfumeria", "online"]],
+  // Tratamientos
+  ["3337875863377", "lrp-effaclar-duo", "La Roche-Posay", "Effaclar Duo+", "tratamiento", "Crema antiimperfecciones con niacinamida y ácido salicílico.", ["grasa", "mixta", "normal"], 19, ["farmacia", "online"]],
+  ["3337875920742", "lrp-effaclar-az", "La Roche-Posay", "Effaclar A.Z. Gel-Crema", "tratamiento", "Gel-crema con ácido azelaico y salicílico para granos y marcas rojas.", ["grasa", "mixta", "normal", "sensible"], 23, ["farmacia", "online"]],
+  ["0769915190588", "the-ordinary-azelaico", "The Ordinary", "Azelaic Acid Suspension 10%", "tratamiento", "Crema de ácido azelaico al 10% para granos, rojeces y manchas.", T, 11, ["perfumeria", "online"]],
+  // Exfoliantes
+  ["0769915190373", "the-ordinary-lactico-10", "The Ordinary", "Lactic Acid 10% + HA", "exfoliante", "Exfoliante suave de ácido láctico para alisar y dar luz.", ["normal", "seca", "mixta"], 9, ["perfumeria", "online"], ["aha"]],
+  ["0769915190977", "the-ordinary-glicolico-7", "The Ordinary", "Glycolic Acid 7% Solución Tonificante", "exfoliante", "Tónico exfoliante de ácido glicólico; se aplica con algodón.", ["normal", "mixta", "grasa"], 12, ["perfumeria", "online"], ["aha"]],
+  // Fotoprotectores
+  ["8402001017926", "deliplus-solar-facial-50", "Deliplus (Mercadona)", "Crema Protección Solar Facial SPF 50+", "fotoprotector", "Protector facial muy económico de Mercadona.", ["normal", "mixta", "seca"], 6, ["supermercado"]],
+  ["8470001710529", "isdin-fotoultra-active-unify", "ISDIN", "FotoUltra 100 Active Unify Fusion Fluid SPF 50+", "fotoprotector", "Protector fluido con activos antimanchas, pensado para melasma.", T, 33, ["farmacia", "online"]],
+  ["3337875917407", "lrp-anthelios-uvmune-antimanchas", "La Roche-Posay", "Anthelios UVMune 400 Fluido Antimanchas SPF 50+", "fotoprotector", "Protector muy alto con un activo antimanchas, textura fluida.", T, 24, ["farmacia", "online"]],
+  ["3401561197715", "bioderma-photoderm-aquafluide", "Bioderma", "Photoderm Aquafluide SPF 50+", "fotoprotector", "Fluido ligero con acabado seco, bueno para piel mixta o grasa.", ["grasa", "mixta", "normal", "sensible"], 18, ["farmacia", "online"]],
+  ["8809598454354", "cosrx-aloe-sun", "COSRX", "Aloe Soothing Sun Cream SPF 50+", "fotoprotector", "Protector coreano en crema hidratante con aloe.", ["normal", "seca", "mixta"], 16, ["perfumeria", "online"]],
+  ["8809913830450", "skin1004-sun-serum", "SKIN1004", "Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF 50+", "fotoprotector", "Protector coreano muy ligero tipo sérum, sin perfume.", T, 18, ["perfumeria", "online"]],
+];
+
+const productos = [];
+const informe = [];
+for (const [codigo, id, marca, nombre, categoria, descripcion, tiposPiel, euros, canales, declarados = []] of P) {
+  const f = fichas[codigo];
+  if (!f || f.notFound) throw new Error(`Sin ficha OBF: ${codigo} ${id}`);
+  const inci = (f.ingredients_text_es || f.ingredients_text_en || f.ingredients_text_fr || f.ingredients_text || "").replace(/\s+/g, " ");
+  const ignorar = IGNORAR[id] ?? [];
+  const detectados = Object.entries(PATRONES)
+    .filter(([ing, re]) => re.test(inci) && !SOLO_SI_SE_DECLARA.has(ing) && !ignorar.includes(ing))
+    .map(([ing]) => ing);
+  if (categoria === "fotoprotector") {
+    if (!FILTROS.test(inci)) throw new Error(`Fotoprotector sin filtros detectados: ${id}`);
+    detectados.unshift("filtros-solares");
+  }
+  const clave = [...new Set([...detectados, ...declarados])];
+  const sinFragancia = !FRAGANCIA.test(inci);
+  informe.push(`${id.padEnd(36)} ${sinFragancia ? "sin perfume " : "con perfume "} ${clave.join(", ")}`);
+  productos.push({
+    id,
+    marca,
+    nombre,
+    categoria,
+    descripcion,
+    tiposPiel,
+    ingredientesClave: clave,
+    sinFragancia,
+    precio: { euros, tipo: "estimado", fecha: HOY },
+    dondeComprar: canales,
+    imagen: f.image_front_url
+      ? {
+          url: f.image_front_url,
+          fuenteUrl: `https://world.openbeautyfacts.org/product/${codigo}`,
+          autoria: "Colaboradores de Open Beauty Facts",
+          licencia: "CC BY-SA 3.0",
+        }
+      : null,
+    fuenteIngredientes: {
+      url: `https://world.openbeautyfacts.org/product/${codigo}`,
+      codigoBarras: codigo,
+      comprobado: HOY,
+    },
+  });
+}
+
+const salida = `// ARCHIVO GENERADO a partir de fichas de Open Beauty Facts (${HOY}).
+// Los ingredientes clave y "sinFragancia" se detectaron automáticamente en la
+// lista INCI de cada ficha. Los precios son ESTIMACIONES pendientes de comprobar.
+// Imágenes: Open Beauty Facts, licencia CC BY-SA 3.0.
+import type { Producto } from "@/lib/dominio/producto";
+
+export const PRODUCTOS: readonly Producto[] = ${JSON.stringify(productos, null, 2)};
+`;
+writeFileSync(process.argv[2], salida);
+console.log(informe.join("\n"));
+console.log(`\n${productos.length} productos`);
