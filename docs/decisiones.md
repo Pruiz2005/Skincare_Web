@@ -75,6 +75,9 @@ Cada estudio guarda su tipo, tal como lo marca PubMed (guía o declaración de c
 ### La app lee la evidencia de un archivo generado, no de Supabase
 `python -m evidencia exportar` genera `src/data/evidencia.ts` con los estudios aceptados (sin resúmenes ni notas internas). Cambio sobre el plan aprobado, que también preveía una tabla en Supabase: nadie la leería (la evidencia solo cambia al revisar, y eso ya queda en git) y obligaría a pegar otro SQL a mano. Se añadirá cuando las reglas pasen a la base de datos. Los tests comprueban que el archivo está al día con `evidencia.json` y que sus reglas, ingredientes y tipos existen en la app.
 
+### Revisión: Claude propone, Paloma aprueba
+Decisión de Paloma (2026-12-21), al ver que juzgar estudios exige formación científica. Claude lee cada candidato y propone aceptar o descartar con un motivo en lenguaje sencillo; Paloma aprueba la tanda o la cambia. Cada decisión lleva una nota que dice quién la propuso y quién la aprobó. Criterios: se acepta lo que trata de cuidado cosmético de la piel y respalda alguna regla; se descartan enfermedades fuera del alcance de la app (cáncer, dermatitis atópica, incontinencia…), tratamientos con receta u orales, otras técnicas (acupuntura, láser) y versiones antiguas de revisiones actualizadas. Claude no es dermatóloga: conviene que un profesional sanitario revise lo aceptado antes de publicar la app.
+
 ### Revisión en la terminal
 Un comando interactivo en lugar de una página de administración, que exigiría roles y permisos nuevos.
 

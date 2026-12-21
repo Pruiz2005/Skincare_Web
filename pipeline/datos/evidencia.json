@@ -926,9 +926,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: versión antigua (2004) de la revisión Cochrane."
       },
       "tipo_manual": null
     },
@@ -1073,9 +1073,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: versión antigua (2005) de la revisión Cochrane."
       },
       "tipo_manual": null
     },
@@ -1493,9 +1493,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: el ácido azelaico una vez al día es tan eficaz como dos veces en rosácea."
       },
       "tipo_manual": null
     },
@@ -1699,9 +1699,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: versión anterior (2008) de la revisión de Clinical Evidence de 2011."
       },
       "tipo_manual": null
     },
@@ -1966,9 +1966,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: versión antigua (2011) de la revisión Cochrane, sustituida por la de 2015 y la de 2019."
       },
       "tipo_manual": null
     },
@@ -1997,9 +1997,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: revisión sistemática (Clinical Evidence 2011) de tratamientos tópicos y orales del acné."
       },
       "tipo_manual": null
     },
@@ -2324,9 +2324,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: recomendaciones para el acné en niños y adolescentes (AARS/AAP)."
       },
       "tipo_manual": null
     },
@@ -2803,9 +2803,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: trata de acupuntura, no de cosmética; solo menciona el ácido azelaico como comparación."
       },
       "tipo_manual": null
     },
@@ -2835,9 +2835,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: revisión Cochrane 2015 sobre tratamientos de la rosácea (106 estudios)."
       },
       "tipo_manual": null
     },
@@ -2930,7 +2930,7 @@
     },
     "26522401": {
       "pmid": "26522401",
-      "titulo": "[Not Available].",
+      "titulo": "Prise en charge de l'acné. Traitement de l'acné par voie locale et générale.",
       "autores": "Le Cleach L et al.",
       "revista": "Ann Dermatol Venereol",
       "anio": 2015,
@@ -2951,9 +2951,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: guía francesa del acné de 2015, sustituida por la guía europea de 2026."
       },
       "tipo_manual": null
     },
@@ -3017,7 +3017,7 @@
     },
     "26774894": {
       "pmid": "26774894",
-      "titulo": "[Not Available].",
+      "titulo": "Prise en charge de l'acné. Traitement de l'acné par voie locale et générale.",
       "autores": "Le Cleach L et al.",
       "revista": "Arch Pediatr",
       "anio": 2016,
@@ -3038,9 +3038,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: guía francesa del acné de 2015, sustituida por la guía europea de 2026."
       },
       "tipo_manual": null
     },
@@ -3125,9 +3125,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: definición de piel sensible por expertos (IFSI, 2017)."
       },
       "tipo_manual": null
     },
@@ -3885,9 +3885,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: consenso internacional de la Global Alliance sobre el manejo del acné (2018)."
       },
       "tipo_manual": null
     },
@@ -4146,9 +4146,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: guía del tratamiento de la dermatitis atópica (enfermedad), no del cuidado cosmético."
       },
       "tipo_manual": null
     },
@@ -4414,9 +4414,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: hidradenitis supurativa: enfermedad distinta del acné común."
       },
       "tipo_manual": null
     },
@@ -4767,9 +4767,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: actualización 2019 de la revisión Cochrane de rosácea, con evaluación GRADE."
       },
       "tipo_manual": null
     },
@@ -5444,9 +5444,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: dermatitis asociada a incontinencia: problema médico fuera del alcance de la app."
       },
       "tipo_manual": null
     },
@@ -5632,7 +5632,7 @@
     },
     "31997734": {
       "pmid": "31997734",
-      "titulo": "[Not Available].",
+      "titulo": "Histoire naturelle de la dermatite atopique: Natural History of Atopic Dermatitis.",
       "autores": "Braun C et al.",
       "revista": "Ann Dermatol Venereol",
       "anio": 2019,
@@ -5661,7 +5661,7 @@
     },
     "31997737": {
       "pmid": "31997737",
-      "titulo": "[Not Available].",
+      "titulo": "Traitements topiques et photothérapie dans la dermatite atopique: Topical treatments and phototherapy in atopic dermatitis.",
       "autores": "Darrigade AS",
       "revista": "Ann Dermatol Venereol",
       "anio": 2019,
@@ -5770,9 +5770,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: guía del carcinoma escamoso (cáncer de piel): fuera del alcance de la app."
       },
       "tipo_manual": null
     },
@@ -6722,9 +6722,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: metaanálisis en red de 59 ensayos en melasma; ácido azelaico y vitamina C tópicos eficaces."
       },
       "tipo_manual": null
     },
@@ -7486,9 +7486,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Descartado primero por Paloma en la terminal; cambiado a aceptado a propuesta de Claude, aprobado por Paloma: guía/consenso oficial pertinente."
       },
       "tipo_manual": null
     },
@@ -7667,9 +7667,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: consenso de expertos sobre la rutina en acné, rosácea y piel sensible."
       },
       "tipo_manual": null
     },
@@ -7843,9 +7843,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: consenso Delphi sobre las manchas del acné; apoya ácido azelaico y retinoides."
       },
       "tipo_manual": null
     },
@@ -8584,9 +8584,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: consenso internacional sobre dermocosmética antiedad (método RAND/UCLA)."
       },
       "tipo_manual": null
     },
@@ -9095,9 +9095,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: revisión sistemática de 43 ensayos sobre lesiones de rosácea; incluye ácido azelaico."
       },
       "tipo_manual": null
     },
@@ -9154,9 +9154,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: consenso sobre la rutina completa: limpieza, tratamiento, hidratación y fotoprotección."
       },
       "tipo_manual": null
     },
@@ -9361,9 +9361,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: metaanálisis 2025 de tratamientos tópicos para el acné leve o moderado."
       },
       "tipo_manual": null
     },
@@ -9541,9 +9541,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: isotretinoína oral para la rosácea: medicamento con receta, no cosmética."
       },
       "tipo_manual": null
     },
@@ -9749,9 +9749,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: consenso latinoamericano sobre melasma: protector solar y despigmentantes tópicos."
       },
       "tipo_manual": null
     },
@@ -10287,9 +10287,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Aceptado por Paloma en la terminal; Claude está de acuerdo: consenso Delphi de dermatólogos sobre ingredientes."
       },
       "tipo_manual": null
     },
@@ -10318,9 +10318,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: metaanálisis de 21 ensayos; el ácido azelaico es eficaz y bien tolerado en rosácea."
       },
       "tipo_manual": null
     },
@@ -10495,9 +10495,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: limpiadores para la dermatitis por incontinencia: problema médico fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -10556,9 +10556,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: metaanálisis en red 2025 de tratamientos tópicos contra el fotoenvejecimiento."
       },
       "tipo_manual": null
     },
@@ -10765,9 +10765,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Descartado primero por Paloma en la terminal; cambiado a aceptado a propuesta de Claude, aprobado por Paloma: guía/consenso oficial pertinente."
       },
       "tipo_manual": null
     },
@@ -10883,9 +10883,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: trata de problemas oculares por medicamentos, no del cuidado de la piel."
       },
       "tipo_manual": null
     },
@@ -11355,9 +11355,9 @@
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-21",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-21",
+        "nota": "Propuesta de Claude, aprobada por Paloma: guía europea (EuroGuiDerm) del acné, actualización 2026."
       },
       "tipo_manual": null
     },
