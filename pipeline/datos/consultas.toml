@@ -1,0 +1,146 @@
+# Búsquedas en PubMed que alimentan la base de evidencia.
+#
+# Cada búsqueda respalda una o varias reglas (src/lib/motor/reglas.ts) y uno o
+# varios ingredientes (src/lib/dominio/ingredientes.ts). El código añade a
+# todas los mismos filtros (ver evidencia/consultas.py):
+#   - solo estudios en humanos;
+#   - solo los tipos de estudio de `tipos` (por defecto: guia, metaanalisis,
+#     revision-sistematica, ensayo-aleatorizado y revision).
+# De cada búsqueda se toman los `maximo` (por defecto 25) más pertinentes
+# según PubMed ("Best Match").
+# Sintaxis de PubMed: [tiab] = título o resumen, [mh] = término MeSH.
+
+[[consulta]]
+id = "fotoproteccion-envejecimiento"
+descripcion = "Protector solar diario contra el fotoenvejecimiento"
+reglas = ["R01"]
+ingredientes = ["filtros-solares"]
+termino = '(sunscreen*[tiab] OR "Sunscreening Agents"[mh]) AND (photoaging[tiab] OR "Skin Aging"[mh] OR wrinkle*[tiab])'
+
+[[consulta]]
+id = "fotoproteccion-manchas"
+descripcion = "Protector solar en melasma y manchas"
+reglas = ["R12"]
+ingredientes = ["filtros-solares"]
+termino = '(sunscreen*[tiab] OR "Sunscreening Agents"[mh] OR photoprotection[tiab]) AND (melasma[tiab] OR hyperpigmentation[tiab] OR "Melanosis"[mh])'
+
+[[consulta]]
+id = "despigmentantes-manchas"
+descripcion = "Despigmentantes tópicos (niacinamida, ácido tranexámico, arbutina) en melasma y manchas"
+reglas = ["R12"]
+ingredientes = ["despigmentante", "niacinamida"]
+termino = '(niacinamide[tiab] OR "tranexamic acid"[tiab] OR arbutin[tiab]) AND (topical[tiab] OR cream[tiab] OR serum[tiab]) AND (melasma[tiab] OR hyperpigmentation[tiab])'
+
+[[consulta]]
+id = "limpieza"
+descripcion = "Limpiadores suaves y su efecto en la barrera de la piel y el acné"
+reglas = ["R02", "R03", "R06"]
+ingredientes = []
+termino = '(cleanser*[tiab] OR "facial cleansing"[tiab] OR "skin cleansing"[tiab]) AND (acne[tiab] OR "skin barrier"[tiab] OR "Skin Care"[mh])'
+
+[[consulta]]
+id = "hidratantes-barrera"
+descripcion = "Hidratantes y emolientes para la barrera de la piel y la piel seca"
+reglas = ["R04", "R05", "R14"]
+ingredientes = ["glicerina", "urea", "escualano", "pantenol"]
+termino = '(moisturizer*[tiab] OR moisturiser*[tiab] OR emollient*[tiab]) AND ("skin barrier"[tiab] OR xerosis[tiab] OR "dry skin"[tiab] OR acne[tiab])'
+
+[[consulta]]
+id = "ceramidas"
+descripcion = "Ceramidas tópicas para reparar la barrera"
+reglas = ["R05"]
+ingredientes = ["ceramidas"]
+termino = 'ceramide*[tiab] AND (topical[tiab] OR cream[tiab] OR moisturizer*[tiab]) AND (barrier[tiab] OR xerosis[tiab] OR "dry skin"[tiab])'
+
+[[consulta]]
+id = "acido-hialuronico"
+descripcion = "Ácido hialurónico tópico para la hidratación"
+reglas = ["R14"]
+ingredientes = ["acido-hialuronico"]
+termino = '("hyaluronic acid"[tiab] OR hyaluronan[tiab]) AND (topical[tiab] OR serum[tiab] OR cream[tiab]) AND (hydration[tiab] OR wrinkle*[tiab] OR "skin aging"[tiab])'
+
+[[consulta]]
+id = "piel-sensible"
+descripcion = "Piel sensible, fragancias y alergia de contacto a cosméticos"
+reglas = ["R07", "R13"]
+ingredientes = ["centella", "pantenol"]
+termino = '"sensitive skin"[tiab] OR (fragrance*[tiab] AND cosmetic*[tiab] AND ("contact dermatitis"[tiab] OR allergy[tiab]))'
+
+[[consulta]]
+id = "acne-topico"
+descripcion = "Tratamiento tópico del acné (guías y ensayos)"
+reglas = ["R08", "R19", "R20"]
+ingredientes = ["acido-salicilico", "niacinamida", "zinc", "retinoide"]
+termino = '"Acne Vulgaris"[mh] AND (topical[tiab] OR "Administration, Topical"[mh])'
+# Muy amplia (más de 1.000 resultados): solo lo de más peso.
+tipos = ["guia", "metaanalisis", "revision-sistematica"]
+
+[[consulta]]
+id = "niacinamida-acne"
+descripcion = "Niacinamida y zinc en acné y control de la grasa"
+reglas = ["R08", "R06"]
+ingredientes = ["niacinamida", "zinc"]
+termino = '(niacinamide[tiab] OR nicotinamide[tiab] OR zinc[tiab]) AND topical[tiab] AND (acne[tiab] OR sebum[tiab])'
+
+[[consulta]]
+id = "azelaico-rojeces"
+descripcion = "Ácido azelaico en rosácea"
+reglas = ["R09", "R13"]
+ingredientes = ["acido-azelaico"]
+termino = '"azelaic acid"[tiab] AND rosacea[tiab]'
+
+[[consulta]]
+id = "azelaico-manchas-acne"
+descripcion = "Ácido azelaico en manchas y acné"
+reglas = ["R09"]
+ingredientes = ["acido-azelaico"]
+termino = '"azelaic acid"[tiab] AND (melasma[tiab] OR hyperpigmentation[tiab] OR acne[tiab])'
+
+[[consulta]]
+id = "retinoides-envejecimiento"
+descripcion = "Retinoides tópicos (retinol, retinal, tretinoína) contra el fotoenvejecimiento"
+reglas = ["R10"]
+ingredientes = ["retinoide"]
+termino = '(retinol[tiab] OR retinaldehyde[tiab] OR retinoid*[tiab] OR tretinoin[tiab]) AND topical[tiab] AND (photoaging[tiab] OR wrinkle*[tiab] OR "Skin Aging"[mh])'
+
+[[consulta]]
+id = "retinoides-tolerancia"
+descripcion = "Irritación de los retinoides y cómo introducirlos poco a poco"
+reglas = ["R17", "R21"]
+ingredientes = ["retinoide"]
+termino = '(retinol[tiab] OR retinoid*[tiab] OR tretinoin[tiab]) AND topical[tiab] AND (irritation[tiab] OR tolerability[tiab] OR retinization[tiab])'
+
+[[consulta]]
+id = "vitamina-c"
+descripcion = "Vitamina C tópica para manchas y luminosidad"
+reglas = ["R11"]
+ingredientes = ["vitamina-c"]
+termino = '("ascorbic acid"[tiab] OR "vitamin C"[tiab]) AND topical[tiab] AND (skin[tiab] OR photoaging[tiab] OR hyperpigmentation[tiab])'
+
+[[consulta]]
+id = "salicilico-poros"
+descripcion = "Ácido salicílico para poros, brillos y acné"
+reglas = ["R15"]
+ingredientes = ["acido-salicilico"]
+termino = '"salicylic acid"[tiab] AND (acne[tiab] OR pore*[tiab] OR sebum[tiab] OR comedon*[tiab])'
+
+[[consulta]]
+id = "aha-textura"
+descripcion = "Alfa-hidroxiácidos (glicólico, láctico, mandélico) para la textura y el fotoenvejecimiento"
+reglas = ["R16"]
+ingredientes = ["aha"]
+termino = '("glycolic acid"[tiab] OR "lactic acid"[tiab] OR "alpha hydroxy"[tiab] OR "mandelic acid"[tiab]) AND (skin[tiab] OR photoaging[tiab] OR peel*[tiab])'
+
+[[consulta]]
+id = "retinoides-embarazo"
+descripcion = "Retinoides tópicos durante el embarazo"
+reglas = ["R18"]
+ingredientes = ["retinoide"]
+termino = '(retinoid*[tiab] OR tretinoin[tiab] OR retinol[tiab]) AND pregnan*[tiab] AND (topical[tiab] OR dermatolog*[tiab])'
+
+[[consulta]]
+id = "isotretinoina-cuidados"
+descripcion = "Cuidado de la piel durante el tratamiento con isotretinoína oral"
+reglas = ["R19"]
+ingredientes = []
+termino = 'isotretinoin[tiab] AND (moisturizer*[tiab] OR "skin care"[tiab] OR xerosis[tiab] OR cheilitis[tiab] OR "adverse effects"[tiab])'
