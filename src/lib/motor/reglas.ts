@@ -202,7 +202,7 @@ export const REGLAS: readonly Regla[] = [
   },
   {
     id: "R06",
-    nombre: "Piel grasa o mixta: hidratante ligera",
+    nombre: "Piel grasa o mixta: limpieza que controle la grasa e hidratante ligera",
     orden: 20,
     aplica: (p) => p.tipoPiel === "grasa" || p.tipoPiel === "mixta",
     efectos: () => [
@@ -210,7 +210,7 @@ export const REGLAS: readonly Regla[] = [
       { tipo: "anadir-paso", paso: limpiador(["zinc", "niacinamida"]) },
     ],
     justificacion:
-      "Saltarse la hidratante no reduce la grasa. Basta con una textura ligera (gel o fluido) que hidrate sin dejar sensación pesada. La niacinamida y el zinc ayudan a controlar el brillo.",
+      "En piel grasa conviene un limpiador que retire el exceso de sebo sin resecar, y no saltarse la hidratante: no reduce la grasa. Basta con una textura ligera (gel o fluido). La niacinamida y el zinc ayudan a controlar el brillo.",
     evidencia: "consenso",
     referencias: [],
   },
