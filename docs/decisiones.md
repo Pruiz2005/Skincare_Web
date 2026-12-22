@@ -78,6 +78,9 @@ Cada estudio guarda su tipo, tal como lo marca PubMed (guía o declaración de c
 ### Revisión: Claude propone, Paloma aprueba
 Decisión de Paloma (2026-12-21), al ver que juzgar estudios exige formación científica. Claude lee cada candidato y propone aceptar o descartar con un motivo en lenguaje sencillo; Paloma aprueba la tanda o la cambia. Cada decisión lleva una nota que dice quién la propuso y quién la aprobó. Criterios: se acepta lo que trata de cuidado cosmético de la piel y respalda alguna regla; se descartan enfermedades fuera del alcance de la app (cáncer, dermatitis atópica, incontinencia…), tratamientos con receta u orales, otras técnicas (acupuntura, láser) y versiones antiguas de revisiones actualizadas. Claude no es dermatóloga: conviene que un profesional sanitario revise lo aceptado antes de publicar la app.
 
+### Revisiones de nivel moderado: decide Claude
+Decisión de Paloma (2026-12-22): las revisiones narrativas (nivel moderado) que quedan las acepta o descarta Claude con los mismos criterios, sin que Paloma apruebe cada tanda. La nota de cada decisión dice que la tomó Claude sin aprobación. Por eso la revisión de un profesional sanitario antes de publicar la app es aún más necesaria.
+
 ### Revisión en la terminal
 Un comando interactivo en lugar de una página de administración, que exigiría roles y permisos nuevos.
 
