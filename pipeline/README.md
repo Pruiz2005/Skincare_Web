@@ -28,8 +28,9 @@ Todos los comandos se ejecutan desde `pipeline/` con `.venv/Scripts/python -m ev
 | Comando | Qué hace |
 |---|---|
 | `buscar` | Ejecuta las búsquedas de `datos/consultas.toml` y añade a `datos/evidencia.json` los candidatos nuevos, pendientes de revisión. Nunca borra nada ni toca lo ya revisado. `--consulta ID` para una sola. |
-| `revisar` | Muestra los candidatos uno a uno (primero guías, luego metaanálisis, revisiones sistemáticas, ensayos y revisiones) con su resumen. Teclas: `a` aceptar, `d` descartar, `l` luego, `n` nota, `s` saltar, `q` salir. Se guarda tras cada decisión. Filtros: `--regla R09`, `--consulta ID`, `--solo-alta`, `--aplazados`, `--todos`. |
+| `revisar` | Muestra los candidatos uno a uno (primero guías, luego metaanálisis, revisiones sistemáticas, ensayos y revisiones) con su resumen. Teclas: `a` aceptar, `d` descartar, `l` luego, `n` nota, `i` corregir los ingredientes, `s` saltar, `q` salir. Se guarda tras cada decisión. Filtros: `--regla R09`, `--consulta ID`, `--solo-alta`, `--aplazados`, `--todos`. |
 | `anadir PMID… --consulta ID` | Añade artículos concretos que las búsquedas no encuentran. `--tipo revision` (u otro) si PubMed no marca bien el tipo; explícalo en la nota al revisar. |
+| `ingredientes PMID… --son LISTA --nota "motivo"` | Corrige los ingredientes que respalda un estudio (`--son urea,glicerina` o `--son ninguno`). `--automatico` quita la corrección. |
 | `exportar` | Genera `src/data/evidencia.ts` con los aceptados no retractados. `--comprobar` solo verifica que está al día. |
 | `comprobar` | Vuelve a mirar en PubMed (sin caché) si algún estudio aceptado se ha retractado. Termina con error si lo hay. |
 
@@ -43,7 +44,9 @@ Todos los comandos se ejecutan desde `pipeline/` con `.venv/Scripts/python -m ev
 
 ### Qué significa aceptar un estudio
 
-Que es un estudio válido y pertinente para las reglas de las búsquedas en que apareció. Cuenta para los ingredientes que esas búsquedas estudian (campo `ingredientes` de `consultas.toml`) y la app lo muestra como "Lo respaldan N estudios que hemos revisado". Aceptar un estudio **no cambia ninguna regla**: eso se hace en el código, a mano.
+Que es un estudio válido y pertinente para las reglas de las búsquedas en que apareció. Cuenta para los ingredientes que esas búsquedas estudian (campo `ingredientes` de `consultas.toml`), salvo que se corrijan a mano (campo `correccion` de `evidencia.json`), y la app lo muestra como "Lo respaldan N estudios que hemos revisado". Aceptar un estudio **no cambia ninguna regla**: eso se hace en el código, a mano.
+
+Un estudio cuenta para un ingrediente si lo evalúa o si llega a una conclusión favorable sobre él. No cuenta si el ingrediente solo aparece en una lista, si es la crema de comparación o si el resultado le es desfavorable. Las fórmulas combinadas cuentan, con una nota que lo diga. Las correcciones no se pierden al repetir una búsqueda y no cambian las reglas que respalda el estudio.
 
 ## Opiniones de clientes (`python -m opiniones`)
 

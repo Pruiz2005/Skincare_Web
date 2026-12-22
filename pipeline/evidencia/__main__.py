@@ -6,16 +6,17 @@ import argparse
 import datetime
 import sys
 from collections.abc import Sequence
+from dataclasses import replace
 from typing import get_args
 
 from evidencia import almacen
 from evidencia.articulo import leer_articulos
 from evidencia.buscar import anadir, buscar, comprobar
 from evidencia.clasificar import TipoEstudio
-from evidencia.consultas import RAIZ_PIPELINE, leer_consultas
-from evidencia.exportar import ARCHIVO_TS, generar_ts
+from evidencia.consultas import RAIZ_PIPELINE, ingredientes_de_la_app, leer_consultas
+from evidencia.exportar import ARCHIVO_TS, generar_ts, ingredientes
 from evidencia.pubmed import Cache, ClientePubMed, ErrorPubMed
-from evidencia.revisar import Filtro, cola, revisar
+from evidencia.revisar import Filtro, cola, leer_ingredientes, revisar
 
 CARPETA_CACHE = RAIZ_PIPELINE / ".cache" / "pubmed"
 
@@ -113,11 +114,47 @@ def comando_revisar(args: argparse.Namespace) -> int:
         for xml in cliente().descargar([e.pmid for e in pendientes])
         for a in leer_articulos(xml)
     }
-    resultado = revisar(pendientes, entradas, consultas, resumenes, hoy=hoy(), guardar=almacen.guardar)
+    resultado = revisar(
+        pendientes,
+        entradas,
+        consultas,
+        resumenes,
+        hoy=hoy(),
+        validos=ingredientes_de_la_app(),
+        guardar=almacen.guardar,
+    )
     aceptados = sum(1 for e in entradas.values() if e.en_la_app)
     print(f"\nRevisados en esta sesión: {resultado.revisados}. Aceptados en total: {aceptados}.")
     if resultado.revisados:
         print("Los cambios ya están guardados en datos/evidencia.json.")
+    return 0
+
+
+def comando_ingredientes(args: argparse.Namespace) -> int:
+    entradas = almacen.cargar()
+    if desconocidos := [p for p in args.pmid if p not in entradas]:
+        print(f"No están en la base: {', '.join(desconocidos)}", file=sys.stderr)
+        return 2
+    correccion: almacen.CorreccionIngredientes | None = None
+    if not args.automatico:
+        nota = " ".join((args.nota or "").split())
+        if not nota:
+            print("Explica el motivo con --nota.", file=sys.stderr)
+            return 2
+        try:
+            lista = leer_ingredientes(args.son, ingredientes_de_la_app())
+        except ValueError as e:
+            print(e, file=sys.stderr)
+            return 2
+        correccion = almacen.CorreccionIngredientes(lista, hoy(), nota)
+    consultas = leer_consultas()
+    for pmid in args.pmid:
+        antes = ingredientes(entradas[pmid], consultas)
+        entradas[pmid] = replace(entradas[pmid], correccion=correccion)
+        despues = ingredientes(entradas[pmid], consultas)
+        print(f"  {pmid}: {', '.join(antes) or 'ninguno'} → {', '.join(despues) or 'ninguno'}")
+    almacen.guardar(entradas)
+    print("Guardado. Siguiente paso: python -m evidencia exportar")
     return 0
 
 
@@ -173,6 +210,14 @@ def crear_parser() -> argparse.ArgumentParser:
     p.add_argument("--aplazados", action="store_true", help="Incluye también los dejados para luego")
     p.add_argument("--todos", action="store_true", help="Incluye también los ya aceptados o descartados")
     p.set_defaults(funcion=comando_revisar)
+
+    p = sub.add_parser("ingredientes", help="Corrige los ingredientes que respalda un estudio")
+    p.add_argument("pmid", nargs="+", help="PMID del artículo")
+    grupo = p.add_mutually_exclusive_group(required=True)
+    grupo.add_argument("--son", metavar="LISTA", help="Separados por comas (urea,glicerina) o «ninguno»")
+    grupo.add_argument("--automatico", action="store_true", help="Quita la corrección: manda la búsqueda")
+    p.add_argument("--nota", help="Motivo de la corrección (obligatorio con --son)")
+    p.set_defaults(funcion=comando_ingredientes)
 
     p = sub.add_parser("comprobar", help="Comprueba en PubMed si algún estudio aceptado se ha retractado")
     p.set_defaults(funcion=comando_comprobar)

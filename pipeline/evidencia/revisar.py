@@ -7,14 +7,16 @@ from collections.abc import Callable, Iterable, Sequence
 from dataclasses import dataclass, replace
 from typing import get_args
 
-from evidencia.almacen import Entrada, Estado, Revision
+from evidencia.almacen import CorreccionIngredientes, Entrada, Estado, Revision
 from evidencia.clasificar import NOMBRE_TIPO, TipoEstudio
 from evidencia.consultas import Consulta
+from evidencia.exportar import ingredientes
 
 ORDEN_TIPOS: tuple[TipoEstudio, ...] = get_args(TipoEstudio)  # de más fuerte a más débil
 ANCHO = 88
 
-AYUDA = "[a] aceptar  [d] descartar  [l] luego  [n] nota  [s] saltar  [q] salir"
+AYUDA = "[a] aceptar  [d] descartar  [l] luego  [n] nota  [i] ingredientes  [s] saltar  [q] salir"
+AYUDA_INGREDIENTES = "Ingredientes que respalda, separados por comas («ninguno», o vacío para no cambiar): "
 DECISIONES: dict[str, Estado] = {"a": "aceptado", "d": "descartado", "l": "aplazado"}
 
 
@@ -46,6 +48,20 @@ def cola(entradas: Iterable[Entrada], consultas: Sequence[Consulta], filtro: Fil
     return sorted(filter(pasa, entradas), key=clave)
 
 
+def leer_ingredientes(texto: str, validos: set[str]) -> tuple[str, ...]:
+    """Convierte "urea, glicerina" o "ninguno" en una lista ordenada. ValueError si alguno no existe."""
+    if texto.strip().lower() == "ninguno":
+        return ()
+    lista = {i.strip().lower() for i in texto.split(",")} - {""}
+    if desconocidos := lista - validos:
+        raise ValueError(
+            f"No existen en la app: {', '.join(sorted(desconocidos))}. Valen: {', '.join(sorted(validos))}"
+        )
+    if not lista:
+        raise ValueError("Escribe algún ingrediente o «ninguno».")
+    return tuple(sorted(lista))
+
+
 def ficha(e: Entrada, consultas: Sequence[Consulta], resumen: str | None, posicion: str) -> str:
     """Texto que se muestra de un candidato."""
     por_id = {c.id: c for c in consultas}
@@ -61,6 +77,8 @@ def ficha(e: Entrada, consultas: Sequence[Consulta], resumen: str | None, posici
         f"https://pubmed.ncbi.nlm.nih.gov/{e.pmid}/" + (f"   doi:{e.doi}" if e.doi else ""),
         f"Reglas: {', '.join(reglas) or '—'}",
         *(f"Búsqueda: {b}" for b in busquedas),
+        f"Ingredientes: {', '.join(ingredientes(e, consultas)) or 'ninguno'}"
+        + (f"   (corregidos: {e.correccion.nota})" if e.correccion else ""),
     ]
     if e.revision.estado != "pendiente" or e.revision.nota:
         lineas.append(
@@ -88,6 +106,7 @@ def revisar(
     resumenes: dict[str, str],
     *,
     hoy: str,
+    validos: set[str],
     leer: Callable[[str], str] = input,
     escribir: Callable[[str], None] = print,
     guardar: Callable[[dict[str, Entrada]], None] = lambda _: None,
@@ -108,6 +127,20 @@ def revisar(
             if opcion == "n":
                 nota = " ".join(leer("Nota: ").split())
                 escribir("Nota apuntada; ahora decide [a], [d] o [l].")
+            elif opcion == "i":
+                texto = leer(AYUDA_INGREDIENTES)
+                if not texto.strip():
+                    continue
+                try:
+                    lista = leer_ingredientes(texto, validos)
+                except ValueError as e:
+                    escribir(str(e))
+                    continue
+                motivo = " ".join(leer("Motivo: ").split())
+                entrada = replace(entrada, correccion=CorreccionIngredientes(lista, hoy, motivo))
+                entradas[entrada.pmid] = entrada
+                guardar(entradas)
+                escribir(f"Ingredientes: {', '.join(lista) or 'ninguno'}. Ahora decide, o [s] para seguir.")
             elif opcion == "s":
                 break
             elif opcion == "q":
