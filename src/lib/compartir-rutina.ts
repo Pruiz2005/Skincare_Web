@@ -1,10 +1,13 @@
 import { textoFrecuencia } from "./dominio/etiquetas";
 import type { Momento } from "./dominio/rutina";
+import { codificarRutina } from "./enlace-rutina";
 
 export interface PasoCompartido {
   titulo: string;
   /** Marca y nombre, o null si no hay ningún producto adecuado. */
   producto: string | null;
+  /** Id del producto, para el enlace con la tarjeta. */
+  productoId: string | null;
   frecuencia: Parameters<typeof textoFrecuencia>[0];
 }
 
@@ -24,14 +27,18 @@ function lista(pasos: readonly PasoCompartido[]): string {
 /**
  * Mensaje para enviar la rutina a otra persona. Solo recibe pasos y productos, nunca
  * el perfil: así no puede incluir la edad, el tipo de piel ni ningún dato de salud.
+ * El enlace lleva a la rutina con fotos; al enviarlo se ve la tarjeta del neceser.
  */
 export function textoRutina(rutina: RutinaCompartida, web: string): string {
+  const ids = (m: Momento) => rutina[m].flatMap((p) => p.productoId ?? []);
+  const productos = { manana: ids("manana"), noche: ids("noche") };
+  const hayProductos = productos.manana.length + productos.noche.length > 0;
   return [
     "Mi rutina de skincare",
     `☀️ MAÑANA\n${lista(rutina.manana)}`,
     `🌙 NOCHE\n${lista(rutina.noche)}`,
     "Está pensada para mi piel y es orientativa: no sustituye a un dermatólogo.",
-    `Haz el test y descubre la tuya: ${web}`,
+    hayProductos ? `Mírala con fotos y haz tu test: ${web}r/${codificarRutina(productos)}` : `Haz tu test: ${web}`,
   ].join("\n\n");
 }
 

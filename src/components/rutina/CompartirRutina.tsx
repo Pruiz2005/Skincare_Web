@@ -8,8 +8,8 @@ const BOTON =
 const BOTON_CLARO = `${BOTON} bg-white text-tinta shadow-sm hover:text-acento`;
 
 /**
- * Envía la rutina a otra persona desde el propio dispositivo: la web no guarda ni
- * recibe el mensaje. Solo se muestra en el navegador (la rutina necesita el perfil).
+ * Envía la rutina a otra persona desde el propio dispositivo: la web no guarda la rutina
+ * ni recibe el mensaje; los productos van en el enlace. Solo se muestra en el navegador (la rutina necesita el perfil).
  */
 export function CompartirRutina({ rutina }: { rutina: RutinaCompartida }) {
   const [copia, setCopia] = useState<{ texto: string; estado: "copiado" | "error" } | null>(null);
@@ -43,7 +43,8 @@ export function CompartirRutina({ rutina }: { rutina: RutinaCompartida }) {
         Comparte tu <span className="texto-holo">rutina</span>
       </h2>
       <p className="mx-auto mt-2 max-w-md text-sm text-tinta-suave">
-        Se envían solo los pasos y los productos. Tu edad, tu tipo de piel y tus datos de salud no se incluyen.
+        Al enviarla se ve una tarjeta con tu neceser. Van solo los pasos y los productos: tu edad, tu tipo de piel y tus
+        datos de salud no se incluyen.
       </p>
       <div className="mt-5 grid gap-3 sm:flex sm:flex-wrap sm:justify-center">
         <a href={enlaceWhatsApp(texto)} target="_blank" rel="noopener noreferrer" className={`${BOTON} bg-[#0b7a43] text-white shadow-md`}>

@@ -40,6 +40,11 @@ export default function PaginaPrivacidad() {
           normas de privacidad. Lleva los pasos y los productos, sin tus respuestas ni tus datos de salud. Ten en cuenta
           que los productos pueden dar pistas sobre tu piel.
         </p>
+        <p>
+          El mensaje incluye un enlace que lleva dentro la lista de productos, y cualquiera que lo tenga puede verla. No
+          la guardamos, pero al abrirlo (o al crear la app de mensajes la tarjeta con el neceser) nuestro alojamiento
+          recibe esa dirección, como la de cualquier página.
+        </p>
       </Apartado>
 
       <Apartado titulo="Cuentas">

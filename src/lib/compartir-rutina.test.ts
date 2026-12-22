@@ -3,6 +3,7 @@ import { PRODUCTOS } from "@/data/productos";
 import type { Perfil } from "@/lib/dominio/perfil";
 import { pasosDelMomento, type Momento } from "@/lib/dominio/rutina";
 import { generarRutina } from "@/lib/motor/generar-rutina";
+import { codificarRutina } from "./enlace-rutina";
 import { enlaceCorreo, enlaceWhatsApp, textoRutina } from "./compartir-rutina";
 
 const WEB = "https://ejemplo.test/";
@@ -24,6 +25,7 @@ function texto(perfil: Perfil): string {
     pasosDelMomento(rutina, m).map(({ paso, recomendado: r }) => ({
       titulo: paso.titulo,
       producto: r && `${r.producto.marca} ${r.producto.nombre}`,
+      productoId: r?.producto.id ?? null,
       frecuencia: paso.frecuencia,
     }));
   return textoRutina({ manana: de("manana"), noche: de("noche") }, WEB);
@@ -33,17 +35,17 @@ describe("compartir la rutina", () => {
   it("lista los pasos en orden, con el producto y la frecuencia si no es diaria", () => {
     const t = textoRutina(
       {
-        manana: [{ titulo: "Limpiador", producto: "Marca Gel", frecuencia: { tipo: "diaria" } }],
+        manana: [{ titulo: "Limpiador", producto: "Marca Gel", productoId: "marca-gel", frecuencia: { tipo: "diaria" } }],
         noche: [
-          { titulo: "Retinol", producto: "Marca Sérum", frecuencia: { tipo: "semanal", veces: 2 } },
-          { titulo: "Crema", producto: null, frecuencia: { tipo: "diaria" } },
+          { titulo: "Retinol", producto: "Marca Sérum", productoId: "marca-serum", frecuencia: { tipo: "semanal", veces: 2 } },
+          { titulo: "Crema", producto: null, productoId: null, frecuencia: { tipo: "diaria" } },
         ],
       },
       WEB,
     );
     expect(t).toContain("☀️ MAÑANA\n1. Limpiador: Marca Gel\n");
     expect(t).toContain("🌙 NOCHE\n1. Retinol: Marca Sérum (2 veces por semana)\n2. Crema\n");
-    expect(t).toContain(WEB);
+    expect(t).toContain(`${WEB}r/${codificarRutina({ manana: ["marca-gel"], noche: ["marca-serum"] })}`);
   });
 
   it.each([

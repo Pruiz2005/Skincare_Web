@@ -120,7 +120,15 @@ Al pasar a la rutina de noche, un cielo oscuro se abre en círculo desde el bot�
 - **Neceser:** se anima una sola vez al terminar el test y se puede saltar. La marca para saberlo (`sessionStorage`) no contiene respuestas. Después queda una tira con los productos que lleva a cada paso y avisa de los pasos sin producto adecuado.
 
 ### Compartir la rutina
-Al final de la rutina se puede enviar por WhatsApp, por correo, con el menú de compartir del móvil o copiando el texto. Se envía un **texto** creado en el navegador: la función que lo escribe recibe solo pasos y productos, nunca el perfil, así que no puede filtrar datos de salud. Alternativas descartadas: un enlace que abra la misma rutina (habría que guardarla en un servidor o meter las respuestas en el enlace) y una imagen (las fotos CC BY-SA exigen citar la fuente en ella, y el texto no se podría copiar).
+Al final de la rutina se puede enviar por WhatsApp, por correo, con el menú de compartir del móvil o copiando el texto. El mensaje se crea en el navegador; la función que lo escribe recibe solo pasos y productos, nunca el perfil, así que no puede filtrar datos de salud.
+
+Lleva un enlace (`/r/…`) que enseña la rutina con fotos y, en WhatsApp y otras apps, una **tarjeta con el neceser**, pedida por Paloma. Los productos van dentro del enlace como códigos cortos: no se guarda nada en una base de datos. A cambio, el alojamiento ve esos códigos cuando alguien abre el enlace; se explica en la página de privacidad. La página no se indexa. La tarjeta cita la licencia de las fotos. Alternativas descartadas: guardar cada rutina en Supabase (más datos que proteger) y enviar solo una imagen (no funciona desde el botón de WhatsApp y no lleva a la web).
+
+### Casi todas las fotos, recortadas
+Se amplían los recortes de ocho a 38 de las 46 fotos, para que el catálogo se vea uniforme. A 112 px, que es como salen en la rutina, valen también fotos pequeñas o imperfectas que se habían descartado para la portada; en la portada siguen solo las mejores. Se quedan sin recortar ocho: envases transparentes con la mano detrás, fotos con dedos encima, la que tiene marca de agua de una tienda y las que enseñan la parte de atrás tumbada. Siguen sin foto siete productos. Tres la han conseguido con fotos caseras de Open Beauty Facts de otra ficha del mismo producto (`FOTOS_OBF` en el generador). KORRES, fresh y Clinique Moisture Surge se descartan: lo que hay allí son fotos de estudio, casi seguro de la marca, aunque la ficha diga que son libres. Tampoco se usan fotos de Google Imágenes: encontrarlas no da permiso para usarlas.
+
+### Avisos importantes a la vista, consejos plegados
+Los avisos de nivel «importante» (embarazo, isotretinoína, acné grave, menores…) se ven siempre. Los de nivel «info» van en un desplegable que dice cuántos hay. Alternativa descartada: plegarlo todo, porque alguien podría no leer un aviso de seguridad.
 
 ### La rutina se ve por momentos
 Un interruptor mañana/noche muestra un momento cada vez, como una línea de tiempo, en lugar de las dos columnas de antes: en el móvil ya se veían una debajo de otra y así cada rutina se lee como una secuencia.

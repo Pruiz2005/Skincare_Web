@@ -162,6 +162,7 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
       return {
         titulo: item.paso.titulo,
         producto: producto ? `${producto.marca} ${producto.nombre}` : null,
+        productoId: producto?.id ?? null,
         frecuencia: item.paso.frecuencia,
       };
     });
