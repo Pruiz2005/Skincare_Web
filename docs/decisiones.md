@@ -114,6 +114,11 @@ La portada enseña productos reales del catálogo. Casi todas las fotos de Open 
 ### La noche se abre desde el interruptor
 Al pasar a la rutina de noche, un cielo oscuro se abre en círculo desde el botón y la rutina «amanece» o «se pone». Las tarjetas siguen claras para que se lean bien. Al elegir otro producto, su foto vuela hasta el sitio de la grande. Todo con CSS y `<ViewTransition>`, sin librerías.
 
+### Portada con scroll, esfera del test y neceser
+- **Día y noche en la portada:** la animación va ligada al scroll con CSS (`view-timeline`), sin JavaScript. Si el navegador no lo admite, o la persona pide menos movimiento, los dos momentos salen uno debajo del otro. Alternativa descartada: una librería de animación.
+- **Esfera del test:** es un dibujo que cambia con el tipo de piel, las preocupaciones y los objetivos. Es decorativo, no un diagnóstico, y no usa datos de salud (embarazo, medicación). Los granos y manchas se dibujan suaves a propósito, para no resultar desagradables.
+- **Neceser:** se anima una sola vez al terminar el test y se puede saltar. La marca para saberlo (`sessionStorage`) no contiene respuestas. Después queda una tira con los productos que lleva a cada paso y avisa de los pasos sin producto adecuado.
+
 ### La rutina se ve por momentos
 Un interruptor mañana/noche muestra un momento cada vez, como una línea de tiempo, en lugar de las dos columnas de antes: en el móvil ya se veían una debajo de otra y así cada rutina se lee como una secuencia.
 

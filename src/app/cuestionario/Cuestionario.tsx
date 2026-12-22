@@ -1,7 +1,8 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { addTransitionType, startTransition, useState, ViewTransition } from "react";
+import { addTransitionType, startTransition, useRef, useState, ViewTransition } from "react";
+import { EsferaPiel } from "@/components/EsferaPiel";
 import { Opcion } from "@/components/Opcion";
 import {
   ETIQUETA_EDAD,
@@ -24,6 +25,7 @@ import {
   type TipoPiel,
 } from "@/lib/dominio/perfil";
 import { guardarPerfil } from "@/lib/perfil-guardado";
+import { pedirRevelado } from "@/lib/revelar-rutina";
 import { OPCIONES_PRESUPUESTO } from "@/lib/presupuestos";
 
 interface Borrador {
@@ -116,6 +118,19 @@ export function Cuestionario() {
   const [paso, setPaso] = useState(0);
   const [b, setB] = useState<Borrador>({ problemas: [], objetivos: [] });
   const [presupuestoLibre, setPresupuestoLibre] = useState("");
+
+  const tarjeta = useRef<HTMLDivElement>(null);
+
+  /** Recuerda el centro del botón pulsado, respecto a la tarjeta: de ahí sale la gota. */
+  const marcarGota = (e: React.MouseEvent) => {
+    const boton = e.target instanceof Element ? e.target.closest("button") : null;
+    const marco = tarjeta.current?.getBoundingClientRect();
+    if (!boton || !marco) return;
+    const caja = boton.getBoundingClientRect();
+    const raiz = document.documentElement.style;
+    raiz.setProperty("--gota-x", `${Math.round(caja.left + caja.width / 2 - marco.left)}px`);
+    raiz.setProperty("--gota-y", `${Math.round(caja.top + caja.height / 2 - marco.top)}px`);
+  };
 
   const actualizar = (cambios: Partial<Borrador>) => setB((prev) => ({ ...prev, ...cambios }));
 
@@ -308,6 +323,7 @@ export function Cuestionario() {
     const perfil = aPerfil(b);
     if (!perfil) return;
     guardarPerfil(perfil);
+    pedirRevelado();
     router.push("/rutina", { transitionTypes: ["adelante"] });
   };
 
@@ -317,7 +333,10 @@ export function Cuestionario() {
       exit={{ adelante: "adelante", atras: "atras", default: "none" }}
       default="none"
     >
-      <div className="mx-auto max-w-2xl px-4 py-10 sm:py-14">
+      <div className="mx-auto max-w-2xl px-4 py-6 sm:py-10" onClickCapture={marcarGota}>
+        <div className="mb-4 flex justify-center">
+          <EsferaPiel tipoPiel={b.tipoPiel} problemas={b.problemas} objetivos={b.objetivos} />
+        </div>
         {/* Progreso: un segmento por pregunta */}
         <div className="mb-8">
           <div className="flex items-baseline justify-between text-sm">
@@ -349,11 +368,13 @@ export function Cuestionario() {
 
         <ViewTransition
           key={paso}
-          enter={{ adelante: "adelante", atras: "atras", default: "none" }}
-          exit={{ adelante: "adelante", atras: "atras", default: "none" }}
+          enter={{ adelante: "gota", atras: "atras", default: "none" }}
+          exit={{ adelante: "gota", atras: "atras", default: "none" }}
           default="none"
         >
-          <div className="cristal rounded-[2rem] p-5 sm:p-8">{actual.contenido}</div>
+          <div ref={tarjeta} className="cristal rounded-[2rem] p-5 sm:p-8">
+            {actual.contenido}
+          </div>
         </ViewTransition>
 
         <div className="mt-8 flex items-center justify-between">
