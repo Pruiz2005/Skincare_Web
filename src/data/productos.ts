@@ -519,7 +519,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "farmacia",
       "online"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/360/600/053/7750/front_en.20.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3606000537750",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.cerave.es/todos-los-productos/limpiadores/gel-limpiador-espumoso",
       "codigoBarras": "3606000537750",
@@ -552,7 +557,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "farmacia",
       "online"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/578/4054/front_en.21.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337875784054",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.cerave.es/todos-los-productos/control-de-imperfecciones/limpiador-control-imperfecciones",
       "codigoBarras": "3606000575172",
@@ -1121,7 +1131,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "perfumeria",
       "online"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/002/071/422/2857/front_en.3.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/0020714222857",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.clinique.es/product/dramatically-different-hidratante-en-gel",
       "codigoBarras": null,

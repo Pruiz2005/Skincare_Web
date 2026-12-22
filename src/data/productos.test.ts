@@ -22,7 +22,7 @@ describe("catálogo de productos", () => {
     expect(new Set(codigos).size).toBe(codigos.length);
   });
 
-  it("los ingredientes vienen de Open Beauty Facts o de la web oficial guardada, y sin ella no hay foto", () => {
+  it("los ingredientes vienen de Open Beauty Facts o de la web oficial guardada", () => {
     for (const p of PRODUCTOS) {
       const { url, codigoBarras } = p.fuenteIngredientes;
       const obf = URL_OBF.exec(url);
@@ -30,8 +30,16 @@ describe("catálogo de productos", () => {
         expect(codigoBarras, p.id).toBe(obf[1]);
       } else {
         expect(url, p.id).toBe(urlFichaWeb(p.id));
-        expect(p.imagen, p.id).toBeNull();
       }
+    }
+  });
+
+  it("las fotos son siempre de Open Beauty Facts, nunca de la marca o de una tienda", () => {
+    for (const { id, imagen } of PRODUCTOS) {
+      if (!imagen) continue;
+      expect(imagen.url, id).toMatch(/^https:\/\/images\.openbeautyfacts\.org\/images\/products\//);
+      expect(imagen.fuenteUrl, id).toMatch(URL_OBF);
+      expect(imagen.licencia, id).toBe("CC BY-SA 3.0");
     }
   });
 

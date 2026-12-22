@@ -4,9 +4,10 @@
  * licencia) siguiendo los contornos de contornos.json.
  *
  * Uso: node scripts/recortes/recortar.mjs <carpeta con las fotos originales, id.jpg>
- * Genera public/recortes/<id>.webp y src/data/recortes.ts. No descarga nada.
+ * Genera public/recortes/<id>.webp, src/data/recortes.ts y assets/tarjeta/<id>.png (en
+ * PNG porque la tarjeta que se ve al compartir no admite WebP). No descarga nada.
  */
-import { readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp"; // viene con Next.js
 
@@ -19,9 +20,10 @@ const raiz = path.resolve(import.meta.dirname, "../..");
 const contornos = JSON.parse(await readFile(path.join(import.meta.dirname, "contornos.json"), "utf8"));
 
 const recortes = {};
-for (const [id, { contorno, luz = 1 }] of Object.entries(contornos).filter(([id]) => !id.startsWith("_"))) {
-  const { data, info } = await sharp(path.join(carpeta, `${id}.jpg`))
-    .rotate()
+await mkdir(path.join(raiz, "assets/tarjeta"), { recursive: true });
+for (const [id, { contorno, luz = 1, giro = 0 }] of Object.entries(contornos).filter(([id]) => !id.startsWith("_"))) {
+  const original = await sharp(path.join(carpeta, `${id}.jpg`)).rotate().toBuffer({ resolveWithObject: true });
+  const { data, info } = await sharp(original.data)
     .resize({ height: ALTO_CONTORNO })
     .modulate({ brightness: luz })
     .toBuffer({ resolveWithObject: true });
@@ -33,11 +35,18 @@ for (const [id, { contorno, luz = 1 }] of Object.entries(contornos).filter(([id]
     .png()
     .toBuffer();
   const recortada = await sharp(data).ensureAlpha().composite([{ input: mascara, blend: "dest-in" }]).png().toBuffer();
-  const final = await sharp(recortada)
-    .trim()
-    .resize({ height: ALTO_MAXIMO, withoutEnlargement: true })
+  const girada = giro ? await sharp(recortada).rotate(giro, { background: "#0000" }).png().toBuffer() : recortada;
+  const envase = await sharp(girada).trim().toBuffer({ resolveWithObject: true });
+  // Las fotos pequeñas no se guardan a más tamaño del que tenían.
+  const altoReal = Math.round((envase.info.height * original.info.height) / ALTO_CONTORNO);
+  const final = await sharp(envase.data)
+    .resize({ height: Math.min(ALTO_MAXIMO, altoReal), withoutEnlargement: true })
     .webp({ quality: 84 })
     .toFile(path.join(raiz, "public/recortes", `${id}.webp`));
+  await sharp(envase.data)
+    .resize({ width: 220, height: 260, fit: "inside", withoutEnlargement: true })
+    .png({ palette: true, quality: 85 })
+    .toFile(path.join(raiz, "assets/tarjeta", `${id}.png`));
   recortes[id] = { src: `/recortes/${id}.webp`, ancho: final.width, alto: final.height };
   console.log(id, `${final.width}x${final.height}`, `${Math.round(final.size / 1024)} KB`);
 }

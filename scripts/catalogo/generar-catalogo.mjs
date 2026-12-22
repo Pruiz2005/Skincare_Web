@@ -42,6 +42,21 @@ const IGNORAR = {
   "clinique-moisture-surge-100h": ["urea", "vitamina-c"], // hydroxyethyl urea (no es urea) y ascorbyl phosphate al final de la lista
 };
 
+// Fotos de Open Beauty Facts para productos cuyos ingredientes salen de la web de la marca.
+// Solo fotos hechas por colaboradores: las de estudio que alguien haya subido allí son
+// casi seguro de la marca, aunque la ficha diga que tienen licencia libre.
+const FOTOS_OBF = {
+  "cerave-gel-espumoso": ["3606000537750", "360/600/053/7750/front_en.20"],
+  "cerave-control-imperfecciones": ["3337875784054", "333/787/578/4054/front_en.21"],
+  "clinique-dramatically-different-gel": ["0020714222857", "002/071/422/2857/front_en.3"],
+};
+const imagenObf = (url, codigo) => ({
+  url,
+  fuenteUrl: `https://world.openbeautyfacts.org/product/${codigo}`,
+  autoria: "Colaboradores de Open Beauty Facts",
+  licencia: "CC BY-SA 3.0",
+});
+
 const T = ["seca", "normal", "mixta", "grasa", "sensible"];
 // [codigo, id, marca, nombre, categoria, descripcion, tiposPiel, precio, canales, extras(ingredientes declarados a mano y verificados)]
 // codigo: código de barras de la ficha de Open Beauty Facts, o "web" si los ingredientes
@@ -120,7 +135,10 @@ function fuenteDe(codigo, id) {
     }
     return {
       inci: w.ingredientes,
-      imagen: null, // las fotos de las marcas no tienen licencia libre
+      // Las fotos de las marcas no tienen licencia libre.
+      imagen: FOTOS_OBF[id]
+        ? imagenObf(`https://images.openbeautyfacts.org/images/products/${FOTOS_OBF[id][1]}.400.jpg`, FOTOS_OBF[id][0])
+        : null,
       fuenteIngredientes: { url: w.url, codigoBarras: w.codigoBarras ?? null, comprobado: w.comprobado },
     };
   }
@@ -129,9 +147,7 @@ function fuenteDe(codigo, id) {
   const fuenteUrl = `https://world.openbeautyfacts.org/product/${codigo}`;
   return {
     inci: f.ingredients_text_es || f.ingredients_text_en || f.ingredients_text_fr || f.ingredients_text || "",
-    imagen: f.image_front_url
-      ? { url: f.image_front_url, fuenteUrl, autoria: "Colaboradores de Open Beauty Facts", licencia: "CC BY-SA 3.0" }
-      : null,
+    imagen: f.image_front_url ? imagenObf(f.image_front_url, codigo) : null,
     fuenteIngredientes: { url: fuenteUrl, codigoBarras: codigo, comprobado: HOY },
   };
 }
