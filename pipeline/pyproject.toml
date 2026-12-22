@@ -14,7 +14,7 @@ dependencies = []
 dev = ["pytest==9.2.0", "mypy==2.5.0", "ruff==0.17.8"]
 
 [tool.setuptools]
-packages = ["evidencia"]
+packages = ["evidencia", "opiniones"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -23,7 +23,7 @@ addopts = "-q"
 [tool.mypy]
 strict = true
 python_version = "3.12"
-files = ["evidencia", "tests"]
+files = ["evidencia", "opiniones", "tests"]
 warn_unreachable = true
 
 [tool.ruff]

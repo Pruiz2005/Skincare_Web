@@ -1,0 +1,10 @@
+,Unnamed: 0,rating,is_recommended,helpfulness,submission_time,review_text,skin_type,product_id,product_name,brand_name
+0,0,5,1.0,1,2020-01-01,Me encanta,oily,P1,Glow Serum,Marca A
+1,1,5,1.0,1,2020-01-01,Me encanta,oily,P2,Mini Glow Serum,Marca A
+2,2,2,0.0,1,2021-05-03,Me irritó,dry,P1,Glow Serum,Marca A
+3,3,4,,1,2022-07-09,Bien,,P1,Glow Serum,Marca A
+4,4,4,1.0,1,2019-02-02,Hidrata,combination,P3,Daily Cream,Marca B
+5,5,9,1.0,1,2019-02-02,Nota imposible,oily,P3,Daily Cream,Marca B
+6,6,5,1.0,1,2018-03-03,Limpia bien,normal,P4,Ceramide Cleanser,Marca C
+7,7,5,1.0,1,2018-03-04,Labios suaves,dry,P5,Lip Mask with Vitamin C,Marca D
+8,8,1,0.0,1,2017-01-01,Feo,oily,P6,Lipstick,Marca E

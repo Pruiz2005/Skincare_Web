@@ -49,3 +49,6 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 *.egg-info/
+
+# Datos de terceros descargados a mano (p. ej. reseñas de Sephora de Kaggle): pesan mucho y no son nuestros
+pipeline/datos-externos/

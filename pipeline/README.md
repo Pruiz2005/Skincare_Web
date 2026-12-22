@@ -45,6 +45,17 @@ Todos los comandos se ejecutan desde `pipeline/` con `.venv/Scripts/python -m ev
 
 Que es un estudio válido y pertinente para las reglas de las búsquedas en que apareció. Cuenta para los ingredientes que esas búsquedas estudian (campo `ingredientes` de `consultas.toml`) y la app lo muestra como "Lo respaldan N estudios que hemos revisado". Aceptar un estudio **no cambia ninguna regla**: eso se hace en el código, a mano.
 
+## Opiniones de clientes (`python -m opiniones`)
+
+Resume en cifras las reseñas de Sephora EE. UU. del conjunto [Sephora Products and Skincare Reviews](https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews) (Nady Inky, Kaggle, CC BY 4.0). No son evidencia científica: la app las muestra aparte y no cambian ninguna regla (ver `docs/decisiones.md`).
+
+1. Descarga de Kaggle `product_info.csv` y los `reviews_*.csv` y ponlos en `datos-externos/sephora/` (fuera de git: pesan mucho y no son nuestros).
+2. `.venv/Scripts/python -m opiniones resumir`: calcula las cifras por ingrediente (y por producto del catálogo, según `datos/opiniones-catalogo.json`) y las guarda en `datos/opiniones.json`. Solo cifras, nunca textos de reseñas.
+3. `.venv/Scripts/python -m opiniones exportar`: genera `src/data/opiniones.ts`. `--comprobar` solo verifica que está al día.
+4. Commit de `datos/opiniones.json` y `src/data/opiniones.ts`.
+
+Para enlazar un producto del catálogo con Sephora, añade a `datos/opiniones-catalogo.json` su id de la app y los ids de Sephora (`P…`, de `product_info.csv`) del mismo producto, incluido el tamaño «Mini» si lo hay.
+
 ### Qué se guarda y qué no
 
 - En git (`datos/evidencia.json`): metadatos de PubMed (título, primer autor, revista, año, DOI, tipos), la clasificación y tu revisión con su nota.

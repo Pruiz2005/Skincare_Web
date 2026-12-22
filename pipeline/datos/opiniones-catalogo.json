@@ -1,0 +1,3 @@
+{
+  "_nota": "Correspondencias revisadas a mano entre productos del catálogo de la app (clave) y productos de Sephora EE. UU. (ids P… de product_info.csv). Solo si es el mismo producto; el tamaño «Mini» cuenta como el mismo. Ver docs/decisiones.md."
+}

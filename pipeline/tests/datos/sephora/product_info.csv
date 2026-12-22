@@ -1,0 +1,7 @@
+product_id,product_name,brand_id,brand_name,ingredients,highlights,primary_category,secondary_category,tertiary_category
+P1,Glow Serum,1,Marca A,"['Water, Niacinamide, Glycerin']","['Niacinamide', 'Vegan']",Skincare,Treatments,Face Serums
+P2,Mini Glow Serum,1,Marca A,"['Water, Niacinamide, Glycerin']","['Niacinamide']",Skincare,Mini Size,
+P3,Daily Cream,2,Marca B,"['Water, Sodium Hyaluronate, Niacinamide']","['Hydrating']",Skincare,Moisturizers,Moisturizers
+P4,Ceramide Cleanser,3,Marca C,"['Water, Ceramide NP']",,Skincare,Cleansers,Face Wash & Cleansers
+P5,Lip Mask with Vitamin C,4,Marca D,"['Vitamin C']","['Vitamin C']",Skincare,Lip Balms & Treatments,
+P6,Lipstick,5,Marca E,"['Wax']",,Makeup,Lip,Lipstick
