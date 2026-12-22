@@ -29,6 +29,15 @@ Si cambias el catálogo, vuelve a generarlo con
 `node scripts/catalogo/generar-catalogo.mjs src/data/productos.ts supabase/semilla/productos.sql`
 y ejecuta otra vez `supabase/semilla/productos.sql` en el SQL Editor. La app relee el catálogo como mucho cada hora.
 
+## Publicación (versión de prueba)
+
+La versión de prueba está en https://skincare-web-wine.vercel.app (Vercel, plan gratuito). Cada cambio que llega a `main` se publica solo.
+
+- **Sin cuentas:** no se añaden en Vercel las variables de Supabase. La app usa el catálogo del archivo y oculta «Guarda tu rutina».
+- **Probarla igual en el ordenador:** compila con las dos variables `NEXT_PUBLIC_SUPABASE_…` vacías (`npm run build` y `npm start`).
+- **Aviso y buscadores:** `VERSION_PRUEBA`, en `src/lib/version-prueba.ts`, muestra el aviso y pide a los buscadores que no incluyan la web. No ponerla en `false` hasta que un profesional sanitario revise las recomendaciones.
+- **Volver a una versión anterior o retirarla:** en el panel de Vercel, desde *Deployments* o borrando el proyecto en *Settings*.
+
 ## Estructura
 
 - `src/lib/dominio/`: tipos del dominio (perfil, ingredientes, producto, rutina, regla) y textos de la interfaz.

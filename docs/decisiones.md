@@ -125,7 +125,20 @@ En Sephora se recomienda casi todo (el 85 % de media), así que cada cifra se co
 ### Por producto: correspondencias a mano
 Las cifras de un producto del catálogo solo aparecen si está en `pipeline/datos/opiniones-catalogo.json`, revisado a mano. De momento hay cinco (de Korres, Fresh, The INKEY List y Clinique), añadidos al catálogo por tener muchas reseñas: los datos son de marcas de gama media y alta, y casi todo el catálogo es de farmacia y supermercado.
 
+## 2026-12-22 · Versión de prueba publicada
+
+### Vercel, plan gratuito y sin cuentas
+La versión de prueba está en https://skincare-web-wine.vercel.app, conectada al repositorio: cada cambio en `main` se publica solo. Se compila sin las variables de Supabase, así que no hay cuentas y el catálogo sale del archivo. Se eligió Vercel porque Next.js funciona allí sin configuración. Alternativas: Netlify y Cloudflare (más cosas que adaptar) y GitHub Pages (solo archivos estáticos, obliga a cambiar el catálogo y las fotos).
+
+### Aviso visible y fuera de los buscadores
+Mientras `VERSION_PRUEBA` (`src/lib/version-prueba.ts`) sea `true`, todas las páginas avisan de que ningún profesional sanitario ha revisado las recomendaciones y llevan `noindex`. No se usa `robots.txt` para bloquear el rastreo, porque los buscadores no podrían leer el `noindex`. La web no es privada: la puede abrir cualquiera que tenga el enlace.
+
+### Página de privacidad
+`/privacidad` explica en lenguaje sencillo qué se guarda y dónde. El apartado de cuentas cambia solo según esté o no configurado Supabase. Es un borrador, no está revisado legalmente. Si se añade analítica (también la de Vercel), hay que cambiarla antes.
+
 ## Pendiente
+- Antes de quitar el modo de prueba: revisión sanitaria, y revisión legal de la página de privacidad (con quién es responsable y un contacto).
+- Con isotretinoína sale el consejo de repartir los tratamientos «para que el retinol no coincida», aunque la rutina no lleva retinol. Sobra; las recomendaciones son correctas.
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
 - Catálogo: hacer fotos propias de los productos sin foto (ingredientes tomados de la web de la marca) y subirlas a Open Beauty Facts.
 - Catálogo: Open Beauty Facts tiene una ficha de La Roche-Posay Effaclar Gel Limpiador con datos contradictorios (otra marca, dos listas INCI distintas). No se usa hasta que esté corregida.
