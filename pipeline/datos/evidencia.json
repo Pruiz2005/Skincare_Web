@@ -514,6 +514,37 @@
       },
       "tipo_manual": null
     },
+    "10965426": {
+      "pmid": "10965426",
+      "titulo": "Effect of topically applied dexpanthenol on epidermal barrier function and stratum corneum hydration. Results of a human in vivo study.",
+      "autores": "Gehring W et al.",
+      "revista": "Arzneimittelforschung",
+      "anio": 2000,
+      "doi": "10.1055/s-0031-1300268",
+      "tipos": [
+        "Clinical Trial",
+        "Comparative Study",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "11059364": {
       "pmid": "11059364",
       "titulo": "Modern skin cleansers.",
@@ -540,6 +571,36 @@
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: limpiadores modernos (2000), superada por revisiones más recientes."
+      },
+      "tipo_manual": null
+    },
+    "11214479": {
+      "pmid": "11214479",
+      "titulo": "[The modern approach to wound treatment].",
+      "autores": "Komarcević A",
+      "revista": "Med Pregl",
+      "anio": 2000,
+      "doi": null,
+      "tipos": [
+        "English Abstract",
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "hrv"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: tratamiento de heridas: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -601,6 +662,131 @@
       },
       "tipo_manual": null
     },
+    "11737814": {
+      "pmid": "11737814",
+      "titulo": "Instrumental and dermatologist evaluation of the effect of glycerine and urea on dry skin in atopic dermatitis.",
+      "autores": "Lodén M et al.",
+      "revista": "Skin Res Technol",
+      "anio": 2001,
+      "doi": null,
+      "tipos": [
+        "Clinical Trial",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "11978141": {
+      "pmid": "11978141",
+      "titulo": "Clinical evaluation of 40% urea and 12% ammonium lactate in the treatment of xerosis.",
+      "autores": "Ademola J et al.",
+      "revista": "Am J Clin Dermatol",
+      "anio": 2002,
+      "doi": "10.2165/00128071-200203030-00007",
+      "tipos": [
+        "Clinical Trial",
+        "Comparative Study",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "12046488": {
+      "pmid": "12046488",
+      "titulo": "A prospective, randomized, controlled double-blind study of a moisturizer for xerosis of the feet in patients with diabetes.",
+      "autores": "Pham HT et al.",
+      "revista": "Ostomy Wound Manage",
+      "anio": 2002,
+      "doi": null,
+      "tipos": [
+        "Clinical Trial",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "12077469": {
+      "pmid": "12077469",
+      "titulo": "Urea and sodium chloride in moisturisers for skin of the elderly--a comparative, double-blind, randomised study.",
+      "autores": "Kuzmina N et al.",
+      "revista": "Skin Pharmacol Appl Skin Physiol",
+      "anio": 2002,
+      "doi": "10.1159/000063545",
+      "tipos": [
+        "Clinical Trial",
+        "Comparative Study",
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "12100180": {
       "pmid": "12100180",
       "titulo": "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer.",
@@ -630,6 +816,35 @@
         "estado": "aceptado",
         "fecha": "2026-12-21",
         "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
+    },
+    "12113650": {
+      "pmid": "12113650",
+      "titulo": "Topical use of dexpanthenol in skin disorders.",
+      "autores": "Ebner F et al.",
+      "revista": "Am J Clin Dermatol",
+      "anio": 2002,
+      "doi": "10.2165/00128071-200203060-00005",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: dexpantenol tópico (2002): superada por la revisión de 2017 (PMID 28503966)."
       },
       "tipo_manual": null
     },
@@ -802,7 +1017,8 @@
       "consultas": [
         "aha-textura",
         "ceramidas",
-        "hidratantes-barrera"
+        "hidratantes-barrera",
+        "urea"
       ],
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-22",
@@ -839,6 +1055,67 @@
         "estado": "aceptado",
         "fecha": "2026-12-21",
         "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
+    },
+    "14641355": {
+      "pmid": "14641355",
+      "titulo": "Efficacy of dexpanthenol in skin protection against irritation: a double-blind, placebo-controlled study.",
+      "autores": "Biro K et al.",
+      "revista": "Contact Dermatitis",
+      "anio": 2003,
+      "doi": "10.1111/j.0105-1873.2003.00184.x",
+      "tipos": [
+        "Clinical Trial",
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "14697444": {
+      "pmid": "14697444",
+      "titulo": "Randomized, paired comparison of No-Sting Barrier Film versus sorbolene cream (10% glycerine) skin care during postmastectomy irradiation.",
+      "autores": "Graham P et al.",
+      "revista": "Int J Radiat Oncol Biol Phys",
+      "anio": 2004,
+      "doi": "10.1016/s0360-3016(03)01431-7",
+      "tipos": [
+        "Clinical Trial",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -1049,6 +1326,35 @@
       },
       "tipo_manual": null
     },
+    "15943493": {
+      "pmid": "15943493",
+      "titulo": "Dermatologic signs in patients with eating disorders.",
+      "autores": "Strumia R",
+      "revista": "Am J Clin Dermatol",
+      "anio": 2005,
+      "doi": "10.2165/00128071-200506030-00003",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: piel en trastornos alimentarios: fuera del alcance."
+      },
+      "tipo_manual": null
+    },
     "16034895": {
       "pmid": "16034895",
       "titulo": "Interventions for rosacea.",
@@ -1107,6 +1413,35 @@
         "estado": "aplazado",
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: el retinol en crema apenas pasa a la sangre: matiza R18. Se mantiene la regla por precaución; pendiente de decidir si la explicación lo menciona."
+      },
+      "tipo_manual": null
+    },
+    "16679823": {
+      "pmid": "16679823",
+      "titulo": "An in vivo randomized study of human skin moisturization by a new confocal Raman fiber-optic microprobe: assessment of a glycerol-based hydration cream.",
+      "autores": "Chrit L et al.",
+      "revista": "Skin Pharmacol Physiol",
+      "anio": 2006,
+      "doi": "10.1159/000093116",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -1228,6 +1563,37 @@
       },
       "tipo_manual": null
     },
+    "17128840": {
+      "pmid": "17128840",
+      "titulo": "Comparison of dexpanthenol and zinc oxide ointment with ointment base in the treatment of irritant diaper dermatitis from diarrhea: a multicenter study.",
+      "autores": "Wananukul S et al.",
+      "revista": "J Med Assoc Thai",
+      "anio": 2006,
+      "doi": null,
+      "tipos": [
+        "Comparative Study",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "17298101": {
       "pmid": "17298101",
       "titulo": "Acquired palmoplantar keratoderma.",
@@ -1254,6 +1620,36 @@
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: queratodermia palmoplantar: enfermedad fuera del alcance."
+      },
+      "tipo_manual": null
+    },
+    "17300239": {
+      "pmid": "17300239",
+      "titulo": "Changes in skin barrier function following long-term treatment with moisturizers, a randomized controlled trial.",
+      "autores": "Buraczewska I et al.",
+      "revista": "Br J Dermatol",
+      "anio": 2007,
+      "doi": "10.1111/j.1365-2133.2006.07685.x",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -1314,6 +1710,35 @@
         "estado": "aceptado",
         "fecha": "2026-12-21",
         "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
+    },
+    "17524122": {
+      "pmid": "17524122",
+      "titulo": "Skin hydration: a review on its molecular mechanisms.",
+      "autores": "Verdier-Sévrain S et al.",
+      "revista": "J Cosmet Dermatol",
+      "anio": 2007,
+      "doi": "10.1111/j.1473-2165.2007.00300.x",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: mecanismos moleculares de la hidratación: investigación básica."
       },
       "tipo_manual": null
     },
@@ -1438,6 +1863,36 @@
       },
       "tipo_manual": null
     },
+    "18452433": {
+      "pmid": "18452433",
+      "titulo": "Evaluation of the effects of a preparation containing asiaticoside on periocular wrinkles of human volunteers.",
+      "autores": "Lee J et al.",
+      "revista": "Int J Cosmet Sci",
+      "anio": 2008,
+      "doi": "10.1111/j.1468-2494.2008.00440.x",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "18490597": {
       "pmid": "18490597",
       "titulo": "Looking older: fibroblast collapse and therapeutic implications.",
@@ -1465,6 +1920,64 @@
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: mecanismo del envejecimiento de los fibroblastos: investigación básica."
+      },
+      "tipo_manual": null
+    },
+    "18503551": {
+      "pmid": "18503551",
+      "titulo": "Clinical, biometric and structural evaluation of the long-term effects of a topical treatment with ascorbic acid and madecassoside in photoaged human skin.",
+      "autores": "Haftek M et al.",
+      "revista": "Exp Dermatol",
+      "anio": 2008,
+      "doi": "10.1111/j.1600-0625.2008.00732.x",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "18510666": {
+      "pmid": "18510666",
+      "titulo": "Glycerol and the skin: holistic approach to its origin and functions.",
+      "autores": "Fluhr JW et al.",
+      "revista": "Br J Dermatol",
+      "anio": 2008,
+      "doi": "10.1111/j.1365-2133.2008.08643.x",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: glicerina en la piel: hidrata la capa externa y mejora la barrera (R05, R14)."
       },
       "tipo_manual": null
     },
@@ -1705,6 +2218,65 @@
       },
       "tipo_manual": null
     },
+    "19508310": {
+      "pmid": "19508310",
+      "titulo": "Treatment with a barrier-strengthening moisturizing cream delays relapse of atopic dermatitis: a prospective and randomized controlled clinical trial.",
+      "autores": "Wirén K et al.",
+      "revista": "J Eur Acad Dermatol Venereol",
+      "anio": 2009,
+      "doi": "10.1111/j.1468-3083.2009.03303.x",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "19657604": {
+      "pmid": "19657604",
+      "titulo": "[Evidence-based cosmetics: concepts and applications in photoaging of the skin and xerosis].",
+      "autores": "Pavicic T et al.",
+      "revista": "Wien Klin Wochenschr",
+      "anio": 2009,
+      "doi": "10.1007/s00508-009-1204-9",
+      "tipos": [
+        "English Abstract",
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "ger"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: cosmética basada en la evidencia: urea y glicerina, entre lo mejor estudiado para la piel seca (R05). En alemán, leído el resumen."
+      },
+      "tipo_manual": null
+    },
     "19746672": {
       "pmid": "19746672",
       "titulo": "Clinical role and application of superficial chemical peels in today's practice.",
@@ -1732,6 +2304,36 @@
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: peelings químicos superficiales en consulta: tratamiento profesional."
+      },
+      "tipo_manual": null
+    },
+    "19753737": {
+      "pmid": "19753737",
+      "titulo": "Dexpanthenol enhances skin barrier repair and reduces inflammation after sodium lauryl sulphate-induced irritation.",
+      "autores": "Proksch E et al.",
+      "revista": "J Dermatolog Treat",
+      "anio": 2002,
+      "doi": "10.1080/09546630212345674",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -1792,6 +2394,35 @@
         "estado": "descartado",
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: dermatitis atópica moderada o grave en niños: fuera del alcance."
+      },
+      "tipo_manual": null
+    },
+    "20124857": {
+      "pmid": "20124857",
+      "titulo": "Active agents in common skin care products.",
+      "autores": "Draelos ZD",
+      "revista": "Plast Reconstr Surg",
+      "anio": 2010,
+      "doi": "10.1097/PRS.0b013e3181c83192",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: ingredientes de los hidratantes habituales: humectantes como la glicerina y oclusivos (R14)."
       },
       "tipo_manual": null
     },
@@ -1913,6 +2544,36 @@
       },
       "tipo_manual": null
     },
+    "21137794": {
+      "pmid": "21137794",
+      "titulo": "Clinical evaluation of fullerene-C60 dissolved in squalane for anti-wrinkle cosmetics.",
+      "autores": "Kato S et al.",
+      "revista": "J Nanosci Nanotechnol",
+      "anio": 2010,
+      "doi": "10.1166/jnn.2010.3053",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "escualano"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "21261751": {
       "pmid": "21261751",
       "titulo": "Skin ageing.",
@@ -1939,6 +2600,37 @@
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: revisión general del envejecimiento de 2011, superada por revisiones más recientes."
+      },
+      "tipo_manual": null
+    },
+    "21276418": {
+      "pmid": "21276418",
+      "titulo": "Aquaporin-3 in keratinocytes and skin: its role and interaction with phospholipase D2.",
+      "autores": "Qin H et al.",
+      "revista": "Arch Biochem Biophys",
+      "anio": 2011,
+      "doi": "10.1016/j.abb.2011.01.014",
+      "tipos": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: acuaporina 3 en queratinocitos: investigación básica."
       },
       "tipo_manual": null
     },
@@ -2030,6 +2722,36 @@
         "estado": "aceptado",
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: hidratante sencilla sin receta tan eficaz como cremas barrera con receta y mucho más barata."
+      },
+      "tipo_manual": null
+    },
+    "21566547": {
+      "pmid": "21566547",
+      "titulo": "Evaluation of a skin protection cream for dry skin in patients undergoing narrow band UVB phototherapy for psoriasis vulgaris.",
+      "autores": "Pacifico A et al.",
+      "revista": "G Ital Dermatol Venereol",
+      "anio": 2011,
+      "doi": null,
+      "tipos": [
+        "Comparative Study",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -2150,6 +2872,66 @@
       },
       "tipo_manual": null
     },
+    "22115797": {
+      "pmid": "22115797",
+      "titulo": "Bioactive compounds from natural resources against skin aging.",
+      "autores": "Mukherjee PK et al.",
+      "revista": "Phytomedicine",
+      "anio": 2011,
+      "doi": "10.1016/j.phymed.2011.10.003",
+      "tipos": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: compuestos naturales contra el envejecimiento: no trata de calmar la piel (R13)."
+      },
+      "tipo_manual": null
+    },
+    "22206073": {
+      "pmid": "22206073",
+      "titulo": "Two randomized, controlled, comparative studies of the stratum corneum integrity benefits of two cosmetic niacinamide/glycerin body moisturizers vs. conventional body moisturizers.",
+      "autores": "Christman JC et al.",
+      "revista": "J Drugs Dermatol",
+      "anio": 2012,
+      "doi": null,
+      "tipos": [
+        "Comparative Study",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "22220462": {
       "pmid": "22220462",
       "titulo": "Melasma--updated treatments.",
@@ -2180,6 +2962,35 @@
       },
       "tipo_manual": null
     },
+    "22361190": {
+      "pmid": "22361190",
+      "titulo": "Biological importance and applications of squalene and squalane.",
+      "autores": "Kim SK et al.",
+      "revista": "Adv Food Nutr Res",
+      "anio": 2012,
+      "doi": "10.1016/B978-0-12-416003-3.00014-7",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "escualano"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: escualeno y escualano: datos de animales y de laboratorio, no en personas."
+      },
+      "tipo_manual": null
+    },
     "22672280": {
       "pmid": "22672280",
       "titulo": "Melasma in men.",
@@ -2206,6 +3017,36 @@
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: melasma en hombres: revisión antigua y de una población concreta."
+      },
+      "tipo_manual": null
+    },
+    "22759998": {
+      "pmid": "22759998",
+      "titulo": "Dexpanthenol modulates gene expression in skin wound healing in vivo.",
+      "autores": "Heise R et al.",
+      "revista": "Skin Pharmacol Physiol",
+      "anio": 2012,
+      "doi": "10.1159/000341144",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -2240,6 +3081,37 @@
       },
       "tipo_manual": null
     },
+    "23009311": {
+      "pmid": "23009311",
+      "titulo": "An urea, arginine and carnosine based cream (Ureadin Rx Db ISDIN) shows greater efficacy in the treatment of severe xerosis of the feet in Type 2 diabetic patients in comparison with glycerol-based emollient cream. A randomized, assessor-blinded, controlled trial.",
+      "autores": "Federici A et al.",
+      "revista": "BMC Dermatol",
+      "anio": 2012,
+      "doi": "10.1186/1471-5945-12-16",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "glicerina",
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "23121256": {
       "pmid": "23121256",
       "titulo": "Salicylic acid peels versus Jessner's solution for acne vulgaris: a comparative study.",
@@ -2267,6 +3139,38 @@
         "estado": "descartado",
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: peelings de salicílico al 30 %: técnica de consulta."
+      },
+      "tipo_manual": null
+    },
+    "23414763": {
+      "pmid": "23414763",
+      "titulo": "A paired, double-blind, randomized comparison of a moisturizing durable barrier cream to 10% glycerine cream in the prophylactic management of postmastectomy irradiation skin care: trans Tasman Radiation Oncology Group (TROG) 04.01.",
+      "autores": "Graham PH et al.",
+      "revista": "Int J Radiat Oncol Biol Phys",
+      "anio": 2013,
+      "doi": "10.1016/j.ijrobp.2012.12.009",
+      "tipos": [
+        "Comparative Study",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -2387,6 +3291,35 @@
         "estado": "descartado",
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: parche de corticoide tras procedimientos: contexto de consulta."
+      },
+      "tipo_manual": null
+    },
+    "24278045": {
+      "pmid": "24278045",
+      "titulo": "Centella asiatica in cosmetology.",
+      "autores": "Bylka W et al.",
+      "revista": "Postepy Dermatol Alergol",
+      "anio": 2013,
+      "doi": "10.5114/pdia.2013.33378",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: centella en cosmética: heridas, cicatrices, celulitis y estrías; no trata de calmar rojeces (R13)."
       },
       "tipo_manual": null
     },
@@ -2617,10 +3550,11 @@
       "tipo_estudio": "revision",
       "nivel": "moderada",
       "consultas": [
-        "ceramidas"
+        "ceramidas",
+        "urea"
       ],
       "encontrado": "2026-12-21",
-      "comprobado": "2026-12-21",
+      "comprobado": "2026-12-22",
       "revision": {
         "estado": "descartado",
         "fecha": "2026-12-22",
@@ -2656,6 +3590,36 @@
         "estado": "descartado",
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: estudio metodológico sobre el diseño de ensayos, sin resultados útiles para la rutina."
+      },
+      "tipo_manual": null
+    },
+    "25234174": {
+      "pmid": "25234174",
+      "titulo": "Molecular basis for stratum corneum maturation and moisturization.",
+      "autores": "Rawlings AV",
+      "revista": "Br J Dermatol",
+      "anio": 2014,
+      "doi": "10.1111/bjd.13303",
+      "tipos": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: bases moleculares de la capa córnea: investigación básica."
       },
       "tipo_manual": null
     },
@@ -2745,6 +3709,37 @@
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: pimecrolimus en la dermatitis atópica: medicamento con receta."
+      },
+      "tipo_manual": null
+    },
+    "25851453": {
+      "pmid": "25851453",
+      "titulo": "Use of a urea, arginine and carnosine cream versus a standard emollient glycerol cream for treatment of severe xerosis of the feet in patients with type 2 diabetes: a randomized, 8 month, assessor-blinded, controlled trial.",
+      "autores": "Federici A et al.",
+      "revista": "Curr Med Res Opin",
+      "anio": 2015,
+      "doi": "10.1185/03007995.2015.1037731",
+      "tipos": [
+        "Comparative Study",
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -2896,6 +3891,36 @@
         "estado": "aceptado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: cuidado diario de la piel: limpieza, hidratación y fotoprotección."
+      },
+      "tipo_manual": null
+    },
+    "26267423": {
+      "pmid": "26267423",
+      "titulo": "Clinical Effectiveness of Moisturizers in Atopic Dermatitis and Related Disorders: A Systematic Review.",
+      "autores": "Lindh JD et al.",
+      "revista": "Am J Clin Dermatol",
+      "anio": 2015,
+      "doi": "10.1007/s40257-015-0146-4",
+      "tipos": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision-sistematica",
+      "nivel": "alta",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -3247,6 +4272,64 @@
       },
       "tipo_manual": null
     },
+    "27373890": {
+      "pmid": "27373890",
+      "titulo": "Natural (Mineral, Vegetable, Coconut, Essential) Oils and Contact Dermatitis.",
+      "autores": "Verallo-Rowell VM et al.",
+      "revista": "Curr Allergy Asthma Rep",
+      "anio": 2016,
+      "doi": "10.1007/s11882-016-0630-9",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: aceites naturales y dermatitis de contacto: no estudia la glicerina como hidratante."
+      },
+      "tipo_manual": null
+    },
+    "27425824": {
+      "pmid": "27425824",
+      "titulo": "A new topical panthenol-containing emollient: Results from two randomized controlled studies assessing its skin moisturization and barrier restoration potential, and the effect on skin microflora.",
+      "autores": "Stettler H et al.",
+      "revista": "J Dermatolog Treat",
+      "anio": 2017,
+      "doi": "10.1080/09546634.2016.1214235",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "27762647": {
       "pmid": "27762647",
       "titulo": "Clinical comparison of salicylic acid peel and LED-Laser phototherapy for the treatment of Acne vulgaris in teenagers.",
@@ -3386,7 +4469,9 @@
       "tipo_estudio": "metaanalisis",
       "nivel": "alta",
       "consultas": [
-        "hidratantes-barrera"
+        "glicerina",
+        "hidratantes-barrera",
+        "urea"
       ],
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-22",
@@ -3394,6 +4479,35 @@
         "estado": "aceptado",
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: revisión Cochrane de emolientes e hidratantes en el eccema: mejoran la barrera (R04, R05)."
+      },
+      "tipo_manual": null
+    },
+    "28191040": {
+      "pmid": "28191040",
+      "titulo": "Moisturisers for the treatment of foot xerosis: a systematic review.",
+      "autores": "Parker J et al.",
+      "revista": "J Foot Ankle Res",
+      "anio": 2017,
+      "doi": "10.1186/s13047-017-0190-9",
+      "tipos": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision-sistematica",
+      "nivel": "alta",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -3531,7 +4645,8 @@
       "tipo_estudio": "revision",
       "nivel": "moderada",
       "consultas": [
-        "hidratantes-barrera"
+        "hidratantes-barrera",
+        "pantenol"
       ],
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-22",
@@ -3568,6 +4683,36 @@
         "estado": "aceptado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: actualización sobre protectores solares (R01)."
+      },
+      "tipo_manual": null
+    },
+    "28511614": {
+      "pmid": "28511614",
+      "titulo": "A new topical panthenol-containing emollient for maintenance treatment of childhood atopic dermatitis: results from a multicenter prospective study.",
+      "autores": "Stettler H et al.",
+      "revista": "J Dermatolog Treat",
+      "anio": 2017,
+      "doi": "10.1080/09546634.2017.1328938",
+      "tipos": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -3655,6 +4800,68 @@
         "estado": "descartado",
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: extracto de equinácea: ingrediente que la app no usa."
+      },
+      "tipo_manual": null
+    },
+    "28627029": {
+      "pmid": "28627029",
+      "titulo": "Treatment by a moisturizer of xerosis and cracks of the feet in men and women with diabetes: a randomized, double-blind, placebo-controlled study.",
+      "autores": "Gin H et al.",
+      "revista": "Diabet Med",
+      "anio": 2017,
+      "doi": "10.1111/dme.13402",
+      "tipos": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "glicerina",
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "28677237": {
+      "pmid": "28677237",
+      "titulo": "Superiority of a vitamin B12-barrier cream compared with standard glycerol-petrolatum-based emollient cream in the treatment of atopic dermatitis: A randomized, left-to-right comparative trial.",
+      "autores": "Nistico SP et al.",
+      "revista": "Dermatol Ther",
+      "anio": 2017,
+      "doi": "10.1111/dth.12523",
+      "tipos": [
+        "Comparative Study",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -3975,6 +5182,35 @@
         "estado": "aceptado",
         "fecha": "2026-12-21",
         "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
+      },
+      "tipo_manual": null
+    },
+    "29368843": {
+      "pmid": "29368843",
+      "titulo": "Evidence-based treatment of atopic dermatitis with topical moisturizers.",
+      "autores": "Micali G et al.",
+      "revista": "G Ital Dermatol Venereol",
+      "anio": 2018,
+      "doi": "10.23736/S0392-0488.18.05898-4",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "glicerina"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: 92 ensayos de hidratantes en dermatitis atópica: urea y glicerina, las de mayor respaldo (R05)."
       },
       "tipo_manual": null
     },
@@ -4586,7 +5822,8 @@
       "tipo_estudio": "revision",
       "nivel": "moderada",
       "consultas": [
-        "hidratantes-barrera"
+        "hidratantes-barrera",
+        "urea"
       ],
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-22",
@@ -4922,6 +6159,35 @@
       },
       "tipo_manual": null
     },
+    "30742522": {
+      "pmid": "30742522",
+      "titulo": "Effectiveness of Two Moisturizers in the Treatment of Foot Xerosis A Randomized Clinical Trial.",
+      "autores": "Parker JC et al.",
+      "revista": "J Am Podiatr Med Assoc",
+      "anio": 2018,
+      "doi": "10.7547/16-119",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "30850040": {
       "pmid": "30850040",
       "titulo": "What's New in Pigmentary Disorders.",
@@ -4951,6 +6217,35 @@
       },
       "tipo_manual": null
     },
+    "30897983": {
+      "pmid": "30897983",
+      "titulo": "Accelerated wound healing with a dexpanthenol-containing ointment after fractional ablative CO2 laser resurfacing of photo-damaged skin in a randomized prospective clinical trial.",
+      "autores": "Heise R et al.",
+      "revista": "Cutan Ocul Toxicol",
+      "anio": 2019,
+      "doi": "10.1080/15569527.2019.1597879",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "30945430": {
       "pmid": "30945430",
       "titulo": "Efficacy and safety of moisturizer containing 5% panthenol, madecassoside, and copper-zinc-manganese versus 0.02% triamcinolone acetonide cream in decreasing adverse reaction and downtime after ablative fractional carbon dioxide laser resurfacing: A split-face, double-blinded, randomized, controlled trial.",
@@ -4970,10 +6265,11 @@
       "tipo_estudio": "ensayo-aleatorizado",
       "nivel": "alta",
       "consultas": [
-        "niacinamida-acne"
+        "niacinamida-acne",
+        "pantenol"
       ],
       "encontrado": "2026-12-21",
-      "comprobado": "2026-12-21",
+      "comprobado": "2026-12-22",
       "revision": {
         "estado": "descartado",
         "fecha": "2026-12-21",
@@ -5499,10 +6795,11 @@
       "nivel": "moderada",
       "consultas": [
         "ceramidas",
-        "limpieza"
+        "limpieza",
+        "urea"
       ],
       "encontrado": "2026-12-21",
-      "comprobado": "2026-12-21",
+      "comprobado": "2026-12-22",
       "revision": {
         "estado": "descartado",
         "fecha": "2026-12-22",
@@ -5528,6 +6825,7 @@
       "tipo_estudio": "revision-sistematica",
       "nivel": "alta",
       "consultas": [
+        "glicerina",
         "limpieza"
       ],
       "encontrado": "2026-12-21",
@@ -5685,6 +6983,37 @@
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: tratamientos de la dermatitis atópica: enfermedad y medicamentos."
+      },
+      "tipo_manual": null
+    },
+    "32006460": {
+      "pmid": "32006460",
+      "titulo": "Hygiene and emollient interventions for maintaining skin integrity in older people in hospital and residential care settings.",
+      "autores": "Cowdell F et al.",
+      "revista": "Cochrane Database Syst Rev",
+      "anio": 2020,
+      "doi": "10.1002/14651858.CD011377.pub2",
+      "tipos": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "metaanalisis",
+      "nivel": "alta",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -5931,6 +7260,123 @@
       },
       "tipo_manual": null
     },
+    "32406284": {
+      "pmid": "32406284",
+      "titulo": "Prophylaxis of Radiation-Induced Dermatitis in Patients With Breast Cancer Using Herbal Creams: A Prospective Randomized Controlled Trial.",
+      "autores": "Thanthong S et al.",
+      "revista": "Integr Cancer Ther",
+      "anio": 2020,
+      "doi": "10.1177/1534735420920714",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "32472659": {
+      "pmid": "32472659",
+      "titulo": "Management of periorbital hyperpigmentation: An overview of nature-based agents and alternative approaches.",
+      "autores": "Sawant O et al.",
+      "revista": "Dermatol Ther",
+      "anio": 2020,
+      "doi": "10.1111/dth.13717",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: ojeras: no trata de calmar la piel ni de las rojeces (R13)."
+      },
+      "tipo_manual": null
+    },
+    "32610604": {
+      "pmid": "32610604",
+      "titulo": "Dexpanthenol in Wound Healing after Medical and Cosmetic Interventions (Postprocedure Wound Healing).",
+      "autores": "Gorski J et al.",
+      "revista": "Pharmaceuticals (Basel)",
+      "anio": 2020,
+      "doi": "10.3390/ph13070138",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: heridas tras procedimientos médicos y estéticos: contexto de consulta."
+      },
+      "tipo_manual": null
+    },
+    "32683390": {
+      "pmid": "32683390",
+      "titulo": "Efficacy of a topical gel containing chitosan, chlorhexidine, allantoin and dexpanthenol for pain and inflammation control after third molar surgery: A randomized and placebo-controlled clinical trial.",
+      "autores": "Sáez-Alcaide LM et al.",
+      "revista": "Med Oral Patol Oral Cir Bucal",
+      "anio": 2020,
+      "doi": "10.4317/medoral.23661",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "32710585": {
       "pmid": "32710585",
       "titulo": "An herbal cream reduces erythema of sensitive skin.",
@@ -6139,6 +7585,36 @@
       },
       "tipo_manual": null
     },
+    "33413787": {
+      "pmid": "33413787",
+      "titulo": "Efficacy and Safety of Centella Asiatica (L.) Urb. on Wrinkles: A Systematic Review of Published Data and Network Meta-Analysis.",
+      "autores": "Kongkaew C et al.",
+      "revista": "J Cosmet Sci",
+      "anio": 2020,
+      "doi": null,
+      "tipos": [
+        "Journal Article",
+        "Systematic Review",
+        "Network Meta-Analysis"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "metaanalisis",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "33583116": {
       "pmid": "33583116",
       "titulo": "History of sunscreen: An updated view.",
@@ -6319,6 +7795,64 @@
       },
       "tipo_manual": null
     },
+    "33861456": {
+      "pmid": "33861456",
+      "titulo": "Ethnobotany, Phytochemistry and Pharmacological Features of Centella asiatica: A Comprehensive Review.",
+      "autores": "Torbati FA et al.",
+      "revista": "Adv Exp Med Biol",
+      "anio": 2021,
+      "doi": "10.1007/978-3-030-64872-5_25",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: etnobotánica de la centella: usos medicinales generales, sin conclusiones sobre cuidado de la piel."
+      },
+      "tipo_manual": null
+    },
+    "33865303": {
+      "pmid": "33865303",
+      "titulo": "A cream containing linoleic acid, 5% dexpanthenol and ceramide in the treatment of atopic dermatitis.",
+      "autores": "Somjorn P et al.",
+      "revista": "Asian Pac J Allergy Immunol",
+      "anio": 2024,
+      "doi": "10.12932/AP-230920-0969",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "33896049": {
       "pmid": "33896049",
       "titulo": "Daily photoprotection to prevent photoaging.",
@@ -6374,6 +7908,35 @@
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: aceites africanos: ingredientes que la app no usa."
+      },
+      "tipo_manual": null
+    },
+    "33938432": {
+      "pmid": "33938432",
+      "titulo": "The Effectiveness of Galactomyces Ferment Filtrate, Dexpanthenol, and Centella Asiatica Combination Serum in the Treatment of Post-Acne Hyperpigmentation in Subjects with Skin of Color.",
+      "autores": "Anwar AI et al.",
+      "revista": "Skinmed",
+      "anio": 2021,
+      "doi": null,
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -6462,6 +8025,35 @@
         "estado": "descartado",
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: nutrición y heridas: fuera del alcance."
+      },
+      "tipo_manual": null
+    },
+    "34214362": {
+      "pmid": "34214362",
+      "titulo": "Role of Centella asiatica and ceramide in skin barrier improvement: a double blind clinical trial of Indonesian batik workers.",
+      "autores": "Anggraeni S et al.",
+      "revista": "J Basic Clin Physiol Pharmacol",
+      "anio": 2021,
+      "doi": "10.1515/jbcpp-2020-0510",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -6629,7 +8221,8 @@
       "tipo_estudio": "revision",
       "nivel": "moderada",
       "consultas": [
-        "hidratantes-barrera"
+        "hidratantes-barrera",
+        "urea"
       ],
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-22",
@@ -7077,6 +8670,37 @@
       },
       "tipo_manual": null
     },
+    "35167133": {
+      "pmid": "35167133",
+      "titulo": "Different types of emollient cream exhibit diverse physiological effects on the skin barrier in adults with atopic dermatitis.",
+      "autores": "Danby SG et al.",
+      "revista": "Clin Exp Dermatol",
+      "anio": 2022,
+      "doi": "10.1111/ced.15141",
+      "tipos": [
+        "Clinical Trial, Phase II",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "glicerina",
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "35217280": {
       "pmid": "35217280",
       "titulo": "Randomized trial of topical ascorbic acid in DMSO versus imiquimod for the treatment of basal cell carcinoma.",
@@ -7402,6 +9026,35 @@
         "estado": "aceptado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: tratamientos médicos del melasma, incluidos los tópicos (R12)."
+      },
+      "tipo_manual": null
+    },
+    "35887707": {
+      "pmid": "35887707",
+      "titulo": "Use of Dexpanthenol for Atopic Dermatitis-Benefits and Recommendations Based on Current Evidence.",
+      "autores": "Cho YS et al.",
+      "revista": "J Clin Med",
+      "anio": 2022,
+      "doi": "10.3390/jcm11143943",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: dexpantenol en dermatitis atópica: mejora la barrera y se tolera bien (R07)."
       },
       "tipo_manual": null
     },
@@ -7778,14 +9431,45 @@
       "tipo_estudio": "revision",
       "nivel": "moderada",
       "consultas": [
-        "ceramidas"
+        "ceramidas",
+        "urea"
       ],
       "encontrado": "2026-12-21",
-      "comprobado": "2026-12-21",
+      "comprobado": "2026-12-22",
       "revision": {
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: ictiosis vulgar: enfermedad fuera del alcance."
+      },
+      "tipo_manual": null
+    },
+    "36756687": {
+      "pmid": "36756687",
+      "titulo": "Therapeutic properties and pharmacological activities of asiaticoside and madecassoside: A review.",
+      "autores": "Bandopadhyay S et al.",
+      "revista": "J Cell Mol Med",
+      "anio": 2023,
+      "doi": "10.1111/jcmm.17635",
+      "tipos": [
+        "Journal Article",
+        "Review",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: farmacología del asiaticósido: sobre todo enfermedades y estudios de laboratorio."
       },
       "tipo_manual": null
     },
@@ -9130,6 +10814,36 @@
       },
       "tipo_manual": null
     },
+    "38831627": {
+      "pmid": "38831627",
+      "titulo": "A two-center randomized controlled trial of a repairing mask as an adjunctive treatment for mild to moderate rosacea.",
+      "autores": "Wang L et al.",
+      "revista": "J Cosmet Dermatol",
+      "anio": 2024,
+      "doi": "10.1111/jocd.16413",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "38853652": {
       "pmid": "38853652",
       "titulo": "Challenges and real-world solutions for adoption of holistic skincare routine (cleansing, treatment, moisturization, and photoprotection) in acne, rosacea, atopic dermatitis, and sensitive skin: An expert consensus.",
@@ -9517,6 +11231,35 @@
       },
       "tipo_manual": null
     },
+    "39233460": {
+      "pmid": "39233460",
+      "titulo": "Cosmeceuticals in photoaging: A review.",
+      "autores": "Chan LKW et al.",
+      "revista": "Skin Res Technol",
+      "anio": 2024,
+      "doi": "10.1111/srt.13730",
+      "tipos": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision-sistematica",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "39239956": {
       "pmid": "39239956",
       "titulo": "Low-dose isotretinoin for the management of rosacea: A systematic review and meta-analysis.",
@@ -9603,6 +11346,36 @@
         "estado": "aceptado",
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: rutina cosmética sin receta con ácido salicílico reduce el acné y la grasa sin resecar (R15)."
+      },
+      "tipo_manual": null
+    },
+    "39334942": {
+      "pmid": "39334942",
+      "titulo": "Effects of Plant Meristem-Cell-Based Cosmetics on Menopausal Skin: Clinical Data and Mechanisms.",
+      "autores": "Korkina L et al.",
+      "revista": "Biomolecules",
+      "anio": 2024,
+      "doi": "10.3390/biom14091176",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -9813,6 +11586,35 @@
       },
       "tipo_manual": null
     },
+    "39458583": {
+      "pmid": "39458583",
+      "titulo": "Topical Application of Centella asiatica in Wound Healing: Recent Insights into Mechanisms and Clinical Efficacy.",
+      "autores": "Witkowska K et al.",
+      "revista": "Pharmaceutics",
+      "anio": 2024,
+      "doi": "10.3390/pharmaceutics16101252",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: centella en la curación de heridas: fuera del alcance."
+      },
+      "tipo_manual": null
+    },
     "39464747": {
       "pmid": "39464747",
       "titulo": "Azelaic Acid: Mechanisms of Action and Clinical Applications.",
@@ -9840,6 +11642,35 @@
         "estado": "aceptado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: ácido azelaico: cómo actúa y para qué se usa (R09)."
+      },
+      "tipo_manual": null
+    },
+    "39528008": {
+      "pmid": "39528008",
+      "titulo": "Prebiotic and panthenol-containing dermocosmetic improves tolerance from artificial daylight photodynamic therapy: A randomized controlled trial in patients with actinic keratosis.",
+      "autores": "Fredman G et al.",
+      "revista": "Photodiagnosis Photodyn Ther",
+      "anio": 2024,
+      "doi": "10.1016/j.pdpdt.2024.104394",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -9921,6 +11752,7 @@
       "nivel": "moderada",
       "consultas": [
         "acido-hialuronico",
+        "glicerina",
         "hidratantes-barrera",
         "limpieza",
         "retinoides-tolerancia"
@@ -9960,6 +11792,35 @@
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: enfermedad de Darier: fuera del alcance."
+      },
+      "tipo_manual": null
+    },
+    "39714944": {
+      "pmid": "39714944",
+      "titulo": "Panthenol Allergic Contact Dermatitis: Sources of Exposure, Reported Cases, and a Call for More Frequent Testing.",
+      "autores": "Weber B et al.",
+      "revista": "Dermatitis",
+      "anio": 2025,
+      "doi": "10.1089/derm.2024.0489",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: alergia de contacto al pantenol: habla de seguridad, no respalda su eficacia. Dato útil: es poco frecuente, pero sube (hasta el 1,2 %)."
       },
       "tipo_manual": null
     },
@@ -10018,6 +11879,65 @@
         "estado": "aceptado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: protectores solares: mecanismos y seguridad (R01)."
+      },
+      "tipo_manual": null
+    },
+    "39918266": {
+      "pmid": "39918266",
+      "titulo": "Investigating the Efficacy and Safety of Oral Cicaglocal on Wound Healing After Mohs Surgery in Patients With Skin Cancer: A Randomized, Double-Blinded, Placebo-Controlled Clinical Trial.",
+      "autores": "Asilian A et al.",
+      "revista": "J Cosmet Dermatol",
+      "anio": 2025,
+      "doi": "10.1111/jocd.16784",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "39973079": {
+      "pmid": "39973079",
+      "titulo": "Effectiveness and Tolerability of an Emollient \"Plus\" Compared to Urea 10% in Patients With Mild-to-Moderate Atopic Dermatitis.",
+      "autores": "Prakoeswa CRS et al.",
+      "revista": "J Cosmet Dermatol",
+      "anio": 2025,
+      "doi": "10.1111/jocd.70051",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -10198,6 +12118,35 @@
       },
       "tipo_manual": null
     },
+    "40196951": {
+      "pmid": "40196951",
+      "titulo": "An Innovative Cream Improves Signs and Symptoms of Dermatoporosis in Patients Aged 65 and Over.",
+      "autores": "Widgerow A et al.",
+      "revista": "J Drugs Dermatol",
+      "anio": 2025,
+      "doi": "10.36849/JDD.8947",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
     "40213532": {
       "pmid": "40213532",
       "titulo": "The efficacy and safety of minocycline, metronidazole, ivermectin, and azelaic acid in moderate-to-severe papulopustular rosacea: A systematic review and network meta-analysis.",
@@ -10246,7 +12195,9 @@
       "nivel": "moderada",
       "consultas": [
         "aha-textura",
-        "hidratantes-barrera"
+        "glicerina",
+        "hidratantes-barrera",
+        "urea"
       ],
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-22",
@@ -10343,7 +12294,9 @@
       "nivel": "moderada",
       "consultas": [
         "acido-hialuronico",
-        "hidratantes-barrera"
+        "glicerina",
+        "hidratantes-barrera",
+        "urea"
       ],
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-22",
@@ -10351,6 +12304,37 @@
         "estado": "aceptado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: emolientes básicos para la piel seca: mejoran hidratación y barrera (R04, R05)."
+      },
+      "tipo_manual": null
+    },
+    "40327581": {
+      "pmid": "40327581",
+      "titulo": "Randomized-Controlled Trial Comparing Safety and Efficacy of Repairing Balm vs Topical Antimicrobial for Post-Procedural Wounds.",
+      "autores": "Lynde CW et al.",
+      "revista": "J Drugs Dermatol",
+      "anio": 2025,
+      "doi": "10.36849/JDD.8746",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Comparative Study"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -10431,7 +12415,8 @@
       "tipo_estudio": "ensayo-aleatorizado",
       "nivel": "alta",
       "consultas": [
-        "ceramidas"
+        "ceramidas",
+        "glicerina"
       ],
       "encontrado": "2026-12-21",
       "comprobado": "2026-12-22",
@@ -10468,6 +12453,65 @@
         "estado": "descartado",
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: terapia fotodinámica con peeling: técnica de consulta."
+      },
+      "tipo_manual": null
+    },
+    "40444760": {
+      "pmid": "40444760",
+      "titulo": "Basic Emollients for Xerosis Cutis Not Associated With Atopic Dermatitis: A Review of Clinical Studies.",
+      "autores": "Szepietowski JC et al.",
+      "revista": "Int J Dermatol",
+      "anio": 2025,
+      "doi": "10.1111/ijd.17794",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "glicerina",
+        "urea"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: emolientes básicos para la piel seca sin dermatitis atópica: mejoran la sequedad (R05)."
+      },
+      "tipo_manual": null
+    },
+    "40613435": {
+      "pmid": "40613435",
+      "titulo": "Evaluation of the Efficacy and Safety of a Panthenol-Enriched Mask for Skin Barrier Recovery After Facial Laser Treatment: Results of a Double-Blind Randomized Controlled Study.",
+      "autores": "Gao M et al.",
+      "revista": "J Cosmet Dermatol",
+      "anio": 2025,
+      "doi": "10.1111/jocd.70223",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -11185,6 +13229,35 @@
       },
       "tipo_manual": null
     },
+    "41507645": {
+      "pmid": "41507645",
+      "titulo": "Smart Stings of Nature: Harnessing Microneedles Assisted Targeted Phytoconstituent Delivery for Dermatological Disorders.",
+      "autores": "Kumar A et al.",
+      "revista": "AAPS PharmSciTech",
+      "anio": 2026,
+      "doi": "10.1208/s12249-025-03311-4",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: microagujas con extractos vegetales: técnica fuera del alcance."
+      },
+      "tipo_manual": null
+    },
     "41508749": {
       "pmid": "41508749",
       "titulo": "Targeting Melasma: Innovations in Pigment Deposition and Photoaging in Cosmetic Dermatology.",
@@ -11240,6 +13313,35 @@
         "estado": "descartado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: productos sanitarios para heridas: fuera del alcance."
+      },
+      "tipo_manual": null
+    },
+    "41566030": {
+      "pmid": "41566030",
+      "titulo": "Effect of preoperative topical dexpanthenol moisturizer on the prevention of angular cheilitis after pediatric adenotonsillectomy: a prospective randomized controlled trial.",
+      "autores": "İlhan E et al.",
+      "revista": "Eur Arch Otorhinolaryngol",
+      "anio": 2026,
+      "doi": "10.1007/s00405-025-09981-x",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
       },
       "tipo_manual": null
     },
@@ -11474,6 +13576,212 @@
         "estado": "aceptado",
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: avances en el tratamiento de la rosácea, incluido el ácido azelaico (R09, R13)."
+      },
+      "tipo_manual": null
+    },
+    "42686896": {
+      "pmid": "42686896",
+      "titulo": "Skin barrier repairing and anti-aging effects evaluation of a comprehensive topical regimen incorporating niacinamide, Pro-Xylane, and panthenol after PicoWay laser: a randomized controlled study.",
+      "autores": "Liu H et al.",
+      "revista": "Lasers Med Sci",
+      "anio": 2026,
+      "doi": "10.1007/s10103-026-04995-1",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "42696337": {
+      "pmid": "42696337",
+      "titulo": "A Novel Moisturizer Formulated With Micronized Centella asiatica and Mandelic Acid Improves Mature, Crepey Skin.",
+      "autores": "Ablon G et al.",
+      "revista": "J Drugs Dermatol",
+      "anio": 2026,
+      "doi": "10.36849/JDD.10191",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "42876425": {
+      "pmid": "42876425",
+      "titulo": "Effectiveness and Safety of a Moisturizer Containing Centella Asiatica Extract, Ceramide NP, and Panthenol for Erythema and Skin Barrier in Erythematotelangiectatic Rosacea: A Randomized Controlled Trial Study.",
+      "autores": "Jiang X et al.",
+      "revista": "Skin Res Technol",
+      "anio": 2026,
+      "doi": "10.1111/srt.70396",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella",
+        "pantenol"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "42976840": {
+      "pmid": "42976840",
+      "titulo": "A Moisturizer With Centella asiatica and Mandelic Acid Reduces Bruising and Speeds Recovery in Mature Skin.",
+      "autores": "Schlesinger T et al.",
+      "revista": "J Drugs Dermatol",
+      "anio": 2026,
+      "doi": "10.36849/JDD.10326",
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "ensayo-aleatorizado",
+      "nivel": "alta",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "pendiente",
+        "fecha": null,
+        "nota": ""
+      },
+      "tipo_manual": null
+    },
+    "43047057": {
+      "pmid": "43047057",
+      "titulo": "Mechanistic Review of Topical Therapies Targeting Dermal Fibroblasts in Skin Aging and Rejuvenation.",
+      "autores": "Akaberi SM et al.",
+      "revista": "J Cosmet Dermatol",
+      "anio": 2026,
+      "doi": "10.1111/jocd.70987",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: mecanismos en fibroblastos: investigación básica, no trata de calmar la piel."
+      },
+      "tipo_manual": null
+    },
+    "43047130": {
+      "pmid": "43047130",
+      "titulo": "Anti-Aging Potential of Callus Culture: Mechanisms, Efficacy and Future Trends.",
+      "autores": "Sharafi AM et al.",
+      "revista": "J Cosmet Dermatol",
+      "anio": 2026,
+      "doi": "10.1111/jocd.71066",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: cultivos de células vegetales: casi todo son pruebas de laboratorio."
+      },
+      "tipo_manual": null
+    },
+    "43087219": {
+      "pmid": "43087219",
+      "titulo": "Plant-Derived Bioactive Hydrogels for Cutaneous Applications: Extract Standardization, Formulation Design, and Biological Evidence.",
+      "autores": "Raiciu AD et al.",
+      "revista": "Gels",
+      "anio": 2026,
+      "doi": "10.3390/gels12111015",
+      "tipos": [
+        "Journal Article",
+        "Review"
+      ],
+      "idiomas": [
+        "eng"
+      ],
+      "retractado": false,
+      "tipo_estudio": "revision",
+      "nivel": "moderada",
+      "consultas": [
+        "centella"
+      ],
+      "encontrado": "2026-12-22",
+      "comprobado": "2026-12-22",
+      "revision": {
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Decisión de Claude, sin aprobación de Paloma: hidrogeles con extractos vegetales: laboratorio, con pocos datos en personas."
       },
       "tipo_manual": null
     }

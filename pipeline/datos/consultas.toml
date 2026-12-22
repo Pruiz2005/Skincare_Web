@@ -147,3 +147,41 @@ descripcion = "Cuidado de la piel durante el tratamiento con isotretinoína oral
 reglas = ["R19"]
 ingredientes = []
 termino = 'isotretinoin[tiab] AND (moisturizer*[tiab] OR "skin care"[tiab] OR xerosis[tiab] OR cheilitis[tiab] OR "adverse effects"[tiab])'
+
+[[consulta]]
+id = "glicerina"
+descripcion = "Glicerina tópica para la hidratación y la barrera de la piel"
+reglas = ["R05", "R14"]
+ingredientes = ["glicerina"]
+termino = '(glycerol[ti] OR glycerin*[ti] OR ((glycerol[tiab] OR glycerin*[tiab]) AND (moisturizer*[tiab] OR moisturiser*[tiab] OR emollient*[tiab] OR humectant*[tiab]))) AND (skin[tiab] OR xerosis[tiab] OR "stratum corneum"[tiab]) AND (hydration[tiab] OR barrier[tiab] OR xerosis[tiab] OR "dry skin"[tiab])'
+
+[[consulta]]
+id = "urea"
+descripcion = "Urea tópica para la piel seca"
+reglas = ["R05"]
+ingredientes = ["urea"]
+termino = 'urea[tiab] AND (topical[tiab] OR cream*[tiab] OR moisturizer*[tiab] OR moisturiser*[tiab] OR emollient*[tiab] OR lotion*[tiab]) AND (xerosis[tiab] OR "dry skin"[tiab] OR "skin barrier"[tiab] OR "skin hydration"[tiab])'
+
+[[consulta]]
+id = "escualano"
+descripcion = "Escualano tópico como emoliente"
+reglas = ["R05", "R07"]
+ingredientes = ["escualano"]
+# Solo escualano (squalane): el escualeno (squalene) es otra molécula y trae
+# estudios de antifúngicos («squalene epoxidase») y del sebo.
+termino = 'squalane[tiab] AND (topical[tiab] OR cream*[tiab] OR moisturizer*[tiab] OR moisturiser*[tiab] OR emollient*[tiab] OR cosmetic*[tiab]) AND skin[tiab]'
+
+[[consulta]]
+id = "pantenol"
+descripcion = "Pantenol (provitamina B5) tópico para calmar y reparar la barrera"
+reglas = ["R07", "R13"]
+ingredientes = ["pantenol"]
+# En el título: en el resumen suele ser uno más de una lista de ingredientes.
+termino = '(panthenol[ti] OR dexpanthenol[ti]) AND (skin[tiab] OR topical[tiab] OR cream*[tiab]) NOT (radiotherapy[tiab] OR radiation[tiab])'
+
+[[consulta]]
+id = "centella"
+descripcion = "Centella asiática tópica para calmar la piel y las rojeces"
+reglas = ["R13"]
+ingredientes = ["centella"]
+termino = '("centella asiatica"[tiab] OR madecassoside[tiab] OR asiaticoside[tiab]) AND (topical[tiab] OR cream*[tiab] OR cosmetic*[tiab] OR moisturizer*[tiab]) AND skin[tiab]'

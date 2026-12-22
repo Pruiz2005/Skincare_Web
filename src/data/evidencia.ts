@@ -87,7 +87,8 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "aha",
-      "ceramidas"
+      "ceramidas",
+      "urea"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -179,6 +180,23 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-22"
   },
   {
+    "pmid": "18510666",
+    "cita": "Fluhr JW et al. Glycerol and the skin: holistic approach to its origin and functions. Br J Dermatol. 2008.",
+    "doi": "10.1111/j.1365-2133.2008.08643.x",
+    "anio": 2008,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "glicerina"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
     "pmid": "18561584",
     "cita": "Thiboutot DM et al. Azelaic acid 15% gel once daily versus twice daily in papulopustular rosacea. J Drugs Dermatol. 2008.",
     "doi": null,
@@ -207,6 +225,39 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "acido-salicilico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
+    "pmid": "19657604",
+    "cita": "Pavicic T et al. [Evidence-based cosmetics: concepts and applications in photoaging of the skin and xerosis]. Wien Klin Wochenschr. 2009.",
+    "doi": "10.1007/s00508-009-1204-9",
+    "anio": 2009,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R05"
+    ],
+    "ingredientes": [
+      "urea"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
+    "pmid": "20124857",
+    "cita": "Draelos ZD. Active agents in common skin care products. Plast Reconstr Surg. 2010.",
+    "doi": "10.1097/PRS.0b013e3181c83192",
+    "anio": 2010,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "glicerina"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -536,7 +587,10 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R05",
       "R14"
     ],
-    "ingredientes": [],
+    "ingredientes": [
+      "glicerina",
+      "urea"
+    ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -584,9 +638,13 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R04",
       "R05",
+      "R07",
+      "R13",
       "R14"
     ],
-    "ingredientes": [],
+    "ingredientes": [
+      "pantenol"
+    ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -768,6 +826,23 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-22"
   },
   {
+    "pmid": "29368843",
+    "cita": "Micali G et al. Evidence-based treatment of atopic dermatitis with topical moisturizers. G Ital Dermatol Venereol. 2018.",
+    "doi": "10.23736/S0392-0488.18.05898-4",
+    "anio": 2018,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "glicerina"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
     "pmid": "29460655",
     "cita": "Stringer T et al. Clinical evidence for washing and cleansers in acne vulgaris: a systematic review. J Dermatolog Treat. 2018.",
     "doi": "10.1080/09546634.2018.1442552",
@@ -925,7 +1000,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R05",
       "R14"
     ],
-    "ingredientes": [],
+    "ingredientes": [
+      "urea"
+    ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -1170,9 +1247,13 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R02",
       "R03",
-      "R06"
+      "R05",
+      "R06",
+      "R14"
     ],
-    "ingredientes": [],
+    "ingredientes": [
+      "glicerina"
+    ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -1489,7 +1570,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R05",
       "R14"
     ],
-    "ingredientes": [],
+    "ingredientes": [
+      "urea"
+    ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -1743,6 +1826,23 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
+    "pmid": "35887707",
+    "cita": "Cho YS et al. Use of Dexpanthenol for Atopic Dermatitis-Benefits and Recommendations Based on Current Evidence. J Clin Med. 2022.",
+    "doi": "10.3390/jcm11143943",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [
+      "pantenol"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2647,7 +2747,8 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R21"
     ],
     "ingredientes": [
-      "acido-hialuronico"
+      "acido-hialuronico",
+      "glicerina"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2698,7 +2799,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R16"
     ],
     "ingredientes": [
-      "aha"
+      "aha",
+      "glicerina",
+      "urea"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2765,7 +2868,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [
-      "acido-hialuronico"
+      "acido-hialuronico",
+      "glicerina",
+      "urea"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2778,12 +2883,32 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "ensayo-aleatorizado",
     "nivel": "alta",
     "reglas": [
-      "R05"
+      "R05",
+      "R14"
     ],
     "ingredientes": [
-      "ceramidas"
+      "ceramidas",
+      "glicerina"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-22"
+  },
+  {
+    "pmid": "40444760",
+    "cita": "Szepietowski JC et al. Basic Emollients for Xerosis Cutis Not Associated With Atopic Dermatitis: A Review of Clinical Studies. Int J Dermatol. 2025.",
+    "doi": "10.1111/ijd.17794",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "glicerina",
+      "urea"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
   {

@@ -132,5 +132,6 @@ Las cifras de un producto del catálogo solo aparecen si está en `pipeline/dato
 - Fase 3: PMID 16243460 aplazado: el retinol en crema apenas pasa a la sangre. Decidir si la explicación de R18 (sin retinoides en el embarazo) menciona este matiz; la regla se mantiene por precaución.
 - Fase 3: que un profesional sanitario revise los estudios aceptados antes de publicar la app.
 - Fase 3: los ingredientes de un estudio salen de las búsquedas en que aparece, no del propio estudio. Si se queda corto, añadir en la revisión la opción de corregir los ingredientes de cada estudio.
-- Fase 3: búsquedas propias para glicerina, urea, escualano, pantenol y centella, que ahora no cuentan con estudios.
+- Fase 3: búsquedas de glicerina, urea, escualano, pantenol y centella añadidas el 2026-12-22. Las 26 revisiones narrativas ya están decididas por Claude (6 aceptadas, 20 descartadas). Quedan 51 estudios de nivel alto pendientes de que Paloma apruebe la propuesta de Claude.
+- Fase 3: el escualano sigue sin estudios que lo respalden: PubMed solo da dos resultados y ninguno sirve (el escualeno, más estudiado, es otra molécula).
 - Fase 3: las reglas no cambian de nivel solas. Cuando haya más estudios aceptados, revisar a mano si alguna regla de consenso puede subir a moderada o alta.
