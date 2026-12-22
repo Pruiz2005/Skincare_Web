@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Sora } from "next/font/google";
 import Link from "next/link";
+import { FondoAurora } from "@/components/FondoAurora";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,6 +14,12 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+/** Tipografía de los títulos: geométrica y actual. */
+const sora = Sora({
+  variable: "--font-sora",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
   title: "Tu rutina de skincare con evidencia",
   description:
@@ -21,30 +28,42 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="es" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col font-sans">
-        <header className="border-b border-stone-200 bg-white">
-          <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
-            <Link href="/" className="font-semibold tracking-tight text-rose-900">
-              piel<span className="text-rose-500">·</span>evidencia
+    <html lang="es" className={`${geistSans.variable} ${geistMono.variable} ${sora.variable} h-full antialiased`}>
+      <body className="relative flex min-h-full flex-col font-sans">
+        <FondoAurora />
+        <header className="sticky top-0 z-50 px-3 pt-3" style={{ viewTransitionName: "cabecera" }}>
+          <div className="cristal mx-auto flex max-w-5xl items-center justify-between rounded-full py-2 pr-2 pl-5">
+            <Link href="/" transitionTypes={["atras"]} className="group flex items-center gap-2 font-display font-semibold tracking-tight">
+              <span
+                aria-hidden
+                className="h-5 w-5 rounded-full bg-[conic-gradient(from_0deg,var(--color-holo-rosa),var(--color-holo-lila),var(--color-holo-cielo),var(--color-holo-menta),var(--color-holo-rosa))] shadow-[0_0_16px_rgb(167_139_250/0.7)] transition-transform duration-700 group-hover:rotate-180"
+              />
+              <span>
+                piel<span className="texto-holo">·</span>evidencia
+              </span>
             </Link>
-            <Link href="/cuestionario" className="text-sm text-stone-600 hover:text-stone-900">
-              Hacer el cuestionario
+            <Link
+              href="/cuestionario"
+              transitionTypes={["adelante"]}
+              className="boton-holo rounded-full px-4 py-2 text-sm"
+            >
+              Hacer el test
             </Link>
           </div>
         </header>
         <main className="flex-1">{children}</main>
-        <footer className="border-t border-stone-200 bg-white text-xs text-stone-500">
-          <div className="mx-auto max-w-5xl space-y-1 px-4 py-4">
-            <p>
+        <footer className="px-3 pb-3">
+          <div className="cristal mx-auto max-w-5xl space-y-1 rounded-3xl px-5 py-4 text-xs text-tinta-suave">
+            <p className="font-medium text-tinta">
               Esta web ofrece información general y no sustituye la consulta con un dermatólogo o farmacéutico.
             </p>
             <p>
               Fotos e ingredientes de productos:{" "}
-              <a className="underline" href="https://world.openbeautyfacts.org" target="_blank" rel="noreferrer">
+              <a className="underline hover:text-acento" href="https://world.openbeautyfacts.org" target="_blank" rel="noreferrer">
                 Open Beauty Facts
               </a>{" "}
-              (imágenes CC BY-SA 3.0, datos ODbL). No tenemos relación comercial con ninguna marca.
+              (imágenes CC BY-SA 3.0, datos ODbL) o, si no tiene la ficha completa, la web oficial de la marca. No
+              tenemos relación comercial con ninguna marca.
             </p>
           </div>
         </footer>

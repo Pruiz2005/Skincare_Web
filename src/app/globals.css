@@ -1,11 +1,225 @@
 @import "tailwindcss";
 
+/* ───────────── Estilo holográfico claro ─────────────
+   Fondo claro con degradados iridiscentes (rosa, lila, celeste, menta),
+   superficies de cristal esmerilado y brillos suaves. */
+
 @theme inline {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-sora);
+}
+
+@theme {
+  --color-tinta: #1c1433;
+  --color-tinta-suave: #5b5375;
+  --color-holo-rosa: #ff7eb6;
+  --color-holo-lila: #a78bfa;
+  --color-holo-cielo: #67d4ff;
+  --color-holo-menta: #7ef0c9;
+  --color-acento: #7c3aed;
+  --color-acento-oscuro: #6d28d9;
+
+  --animate-aurora: aurora 22s ease-in-out infinite alternate;
+  --animate-flotar: flotar 7s ease-in-out infinite;
+  --animate-holo: holo 8s linear infinite;
+  --animate-aparecer: aparecer 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-girar-lento: girar 30s linear infinite;
+  --animate-latido: latido 2.4s ease-in-out infinite;
+
+  @keyframes aurora {
+    0% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+    50% { transform: translate3d(6%, -4%, 0) scale(1.15) rotate(12deg); }
+    100% { transform: translate3d(-5%, 5%, 0) scale(0.95) rotate(-8deg); }
+  }
+  @keyframes flotar {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-18px) rotate(6deg); }
+  }
+  @keyframes holo {
+    to { background-position: 300% 50%; }
+  }
+  @keyframes aparecer {
+    from { opacity: 0; transform: translateY(24px) scale(0.98); filter: blur(6px); }
+    to { opacity: 1; transform: none; filter: none; }
+  }
+  @keyframes girar {
+    to { transform: rotate(360deg); }
+  }
+  @keyframes latido {
+    0%, 100% { box-shadow: 0 0 0 0 rgb(167 139 250 / 0.45); }
+    50% { box-shadow: 0 0 0 12px rgb(167 139 250 / 0); }
+  }
+}
+
+:root {
+  --degradado-holo: linear-gradient(
+    110deg,
+    var(--color-holo-rosa),
+    var(--color-holo-lila),
+    var(--color-holo-cielo),
+    var(--color-holo-menta),
+    var(--color-holo-lila),
+    var(--color-holo-rosa)
+  );
 }
 
 body {
-  background: var(--color-stone-50);
-  color: var(--color-stone-900);
+  background: #fbf9ff;
+  color: var(--color-tinta);
+}
+
+::selection {
+  background: rgb(167 139 250 / 0.3);
+}
+
+/* Texto con degradado iridiscente que se desplaza despacio. */
+@utility texto-holo {
+  background-image: var(--degradado-holo);
+  background-size: 300% 100%;
+  background-clip: text;
+  color: transparent;
+  animation: var(--animate-holo);
+}
+
+/* Superficie de cristal esmerilado. */
+@utility cristal {
+  background-color: rgb(255 255 255 / 0.62);
+  backdrop-filter: blur(18px) saturate(1.4);
+  border: 1px solid rgb(255 255 255 / 0.8);
+  box-shadow:
+    0 1px 0 rgb(255 255 255 / 0.9) inset,
+    0 12px 40px -12px rgb(76 29 149 / 0.18);
+}
+
+/* Borde iridiscente: el degradado se ve solo en el borde. */
+@utility borde-holo {
+  border: 2px solid transparent;
+  background:
+    linear-gradient(rgb(255 255 255 / 0.92), rgb(255 255 255 / 0.92)) padding-box,
+    var(--degradado-holo) border-box;
+  background-size: 100% 100%, 300% 100%;
+  animation: var(--animate-holo);
+}
+
+/* Botón principal: degradado vivo, brillo y un destello al pasar el ratón. */
+@utility boton-holo {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  color: white;
+  font-weight: 600;
+  background-image: linear-gradient(110deg, #ec4899, #8b5cf6, #3b82f6, #8b5cf6, #ec4899);
+  background-size: 300% 100%;
+  box-shadow: 0 10px 30px -8px rgb(139 92 246 / 0.6);
+  transition:
+    transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.25s,
+    background-position 0.8s;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / 0.45) 50%, transparent 70%);
+    transform: translateX(-120%);
+    transition: transform 0.7s;
+  }
+  &:hover:not(:disabled) {
+    transform: translateY(-2px);
+    background-position: 100% 50%;
+    box-shadow: 0 16px 40px -8px rgb(139 92 246 / 0.75);
+  }
+  &:hover:not(:disabled)::after {
+    transform: translateX(120%);
+  }
+  &:disabled {
+    cursor: not-allowed;
+    filter: grayscale(1);
+    opacity: 0.45;
+    box-shadow: none;
+  }
+}
+
+/* Aparece al entrar en pantalla al hacer scroll (sin JavaScript). Si el navegador
+   no admite animaciones por scroll, el contenido se ve sin más. */
+@utility revelar {
+  @supports (animation-timeline: view()) {
+    animation: aparecer linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+}
+
+/* ───────────── Transiciones entre pantallas y preguntas ───────────── */
+
+::view-transition {
+  pointer-events: none;
+}
+
+::view-transition-group(cabecera) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(cabecera) {
+  display: none;
+}
+::view-transition-new(cabecera) {
+  animation: none;
+}
+
+::view-transition-old(.adelante) {
+  --desplazamiento: -60px;
+  animation:
+    150ms ease-in both desvanecer reverse,
+    400ms ease-in-out both deslizar reverse;
+}
+::view-transition-new(.adelante) {
+  --desplazamiento: 60px;
+  animation:
+    260ms ease-out 120ms both desvanecer,
+    400ms ease-in-out both deslizar;
+}
+::view-transition-old(.atras) {
+  --desplazamiento: 60px;
+  animation:
+    150ms ease-in both desvanecer reverse,
+    400ms ease-in-out both deslizar reverse;
+}
+::view-transition-new(.atras) {
+  --desplazamiento: -60px;
+  animation:
+    260ms ease-out 120ms both desvanecer,
+    400ms ease-in-out both deslizar;
+}
+
+@keyframes desvanecer {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes deslizar {
+  from { translate: var(--desplazamiento); }
+  to { translate: 0; }
+}
+
+/* ───────────── Movimiento reducido ─────────────
+   Quien lo pide en su dispositivo ve la app sin animaciones. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .revelar {
+    animation: none !important;
+  }
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
 }
