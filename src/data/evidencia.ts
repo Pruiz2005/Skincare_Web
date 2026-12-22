@@ -73,6 +73,26 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "14572299",
+    "cita": "Lodén M. Role of topical emollients and moisturizers in the treatment of dry skin barrier disorders. Am J Clin Dermatol. 2003.",
+    "doi": "10.2165/00128071-200304110-00005",
+    "anio": 2003,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14",
+      "R16"
+    ],
+    "ingredientes": [
+      "aha",
+      "ceramidas"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "14572300",
     "cita": "Johansen JD. Fragrance contact allergy: a clinical review. Am J Clin Dermatol. 2003.",
     "doi": "10.2165/00128071-200304110-00006",
@@ -109,6 +129,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "16864974",
+    "cita": "Schmid-Wendtner MH et al. The pH of the skin surface and its impact on the barrier function. Skin Pharmacol Physiol. 2006.",
+    "doi": "10.1159/000094670",
+    "anio": 2006,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R02",
+      "R03",
+      "R06"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "17515510",
     "cita": "Kafi R et al. Improvement of naturally aged skin with vitamin A (retinol). Arch Dermatol. 2007.",
     "doi": "10.1001/archderm.143.5.606",
@@ -122,6 +158,24 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "18046911",
+    "cita": "Mukherjee S et al. Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety. Clin Interv Aging. 2006.",
+    "doi": "10.2147/ciia.2006.1.4.327",
+    "anio": 2006,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -139,6 +193,22 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "18786494",
+    "cita": "Bowe WP et al. Effective over-the-counter acne treatments. Semin Cutan Med Surg. 2008.",
+    "doi": "10.1016/j.sder.2008.07.004",
+    "anio": 2008,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R15"
+    ],
+    "ingredientes": [
+      "acido-salicilico"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -274,6 +344,59 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "24656778",
+    "cita": "González-Muñoz P et al. Allergic contact dermatitis caused by cosmetic products. Actas Dermosifiliogr. 2014.",
+    "doi": "10.1016/j.ad.2013.12.018",
+    "anio": 2014,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "25399625",
+    "cita": "Rolfe HM. A review of nicotinamide: treatment of skin diseases and potential side effects. J Cosmet Dermatol. 2014.",
+    "doi": "10.1111/jocd.12119",
+    "anio": 2014,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R06",
+      "R08",
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "niacinamida",
+      "zinc"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "25890456",
+    "cita": "Two AM et al. Rosacea: part II. Topical and systemic therapies in the treatment of rosacea. J Am Acad Dermatol. 2015.",
+    "doi": "10.1016/j.jaad.2014.08.027",
+    "anio": 2015,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R13",
+      "R19"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "25919144",
     "cita": "van Zuuren EJ et al. Interventions for rosacea. Cochrane Database Syst Rev. 2015.",
     "doi": "10.1002/14651858.CD003262.pub5",
@@ -289,6 +412,22 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "26208767",
+    "cita": "Clark A et al. Skin Care. Facial Plast Surg Clin North Am. 2015.",
+    "doi": "10.1016/j.fsc.2015.04.002",
+    "anio": 2015,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -308,6 +447,21 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "26805416",
+    "cita": "Misery L et al. Sensitive skin. J Eur Acad Dermatol Venereol. 2016.",
+    "doi": "10.1111/jdv.13532",
+    "anio": 2016,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "26939643",
     "cita": "Misery L et al. Definition of Sensitive Skin: An Expert Position Paper from the Special Interest Group on Sensitive Skin of the International Forum for the Study of Itch. Acta Derm Venereol. 2017.",
     "doi": "10.2340/00015555-2397",
@@ -320,6 +474,54 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "26957383",
+    "cita": "Chien AL et al. Treatment of Acne in Pregnancy. J Am Board Fam Med. 2016.",
+    "doi": "10.3122/jabfm.2016.02.150165",
+    "anio": 2016,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R18"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "27224897",
+    "cita": "Sofen B et al. Melasma and Post Inflammatory Hyperpigmentation: Management Update and Expert Opinion. Skin Therapy Lett. 2016.",
+    "doi": null,
+    "anio": 2016,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "27843919",
+    "cita": "Abokwidir M et al. Rosacea Management. Skin Appendage Disord. 2016.",
+    "doi": "10.1159/000446215",
+    "anio": 2016,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R13",
+      "R19"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -339,6 +541,72 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "28210389",
+    "cita": "Zeichner JA. The Use of Lipohydroxy Acid in Skin Care and Acne Treatment. J Clin Aesthet Dermatol. 2016.",
+    "doi": null,
+    "anio": 2016,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R15"
+    ],
+    "ingredientes": [
+      "acido-salicilico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "28220628",
+    "cita": "Walocko FM et al. The role of nicotinamide in acne treatment. Dermatol Ther. 2017.",
+    "doi": "10.1111/dth.12481",
+    "anio": 2017,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R06",
+      "R08"
+    ],
+    "ingredientes": [
+      "niacinamida",
+      "zinc"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "28503966",
+    "cita": "Proksch E et al. Topical use of dexpanthenol: a 70th anniversary article. J Dermatolog Treat. 2017.",
+    "doi": "10.1080/09546634.2017.1325310",
+    "anio": 2017,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "28510141",
+    "cita": "Mancuso JB et al. Sunscreens: An Update. Am J Clin Dermatol. 2017.",
+    "doi": "10.1007/s40257-017-0290-0",
+    "anio": 2017,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "28542914",
     "cita": "Vallerand IA et al. Efficacy and adverse events of oral isotretinoin for acne: a systematic review. Br J Dermatol. 2018.",
     "doi": "10.1111/bjd.15668",
@@ -350,6 +618,39 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "28726212",
+    "cita": "Ogbechie-Godec OA et al. Melasma: an Up-to-Date Comprehensive Review. Dermatol Ther (Heidelb). 2017.",
+    "doi": "10.1007/s13555-017-0194-1",
+    "anio": 2017,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "niacinamida"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "28805671",
+    "cita": "Pullar JM et al. The Roles of Vitamin C in Skin Health. Nutrients. 2017.",
+    "doi": "10.3390/nu9080866",
+    "anio": 2017,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [
+      "vitamina-c"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -366,6 +667,22 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-hialuronico"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "28917452",
+    "cita": "Chaowattanapanit S et al. Postinflammatory hyperpigmentation: A comprehensive overview: Treatment options and prevention. J Am Acad Dermatol. 2017.",
+    "doi": "10.1016/j.jaad.2017.01.036",
+    "anio": 2017,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -398,6 +715,24 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "29193602",
+    "cita": "Cervantes J et al. The role of zinc in the treatment of acne: A review of the literature. Dermatol Ther. 2018.",
+    "doi": "10.1111/dth.12576",
+    "anio": 2018,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R06",
+      "R08"
+    ],
+    "ingredientes": [
+      "niacinamida",
+      "zinc"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -449,6 +784,23 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "29499797",
+    "cita": "McGregor SP et al. A Review of the Current Modalities for the Treatment of Papulopustular Rosacea. Dermatol Clin. 2018.",
+    "doi": "10.1016/j.det.2017.11.009",
+    "anio": 2018,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R13"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "29642579",
     "cita": "Tang SC et al. Dual Effects of Alpha-Hydroxy Acids on the Skin. Molecules. 2018.",
     "doi": "10.3390/molecules23040863",
@@ -483,6 +835,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "30130782",
+    "cita": "Blaak J et al. The Relation of pH and Skin Cleansing. Curr Probl Dermatol. 2018.",
+    "doi": "10.1159/000489527",
+    "anio": 2018,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R02",
+      "R03",
+      "R06"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "30173582",
     "cita": "Zheng Y et al. Efficacy and safety of 2% supramolecular salicylic acid compared with 5% benzoyl peroxide/0.1% adapalene in the acne treatment: a randomized, split-face, open-label, single-center study. Cutan Ocul Toxicol. 2019.",
     "doi": "10.1080/15569527.2018.1518329",
@@ -499,6 +867,38 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "30213422",
+    "cita": "Baumann L. How to Use Oral and Topical Cosmeceuticals to Prevent and Treat Skin Aging. Facial Plast Surg Clin North Am. 2018.",
+    "doi": "10.1016/j.fsc.2018.06.002",
+    "anio": 2018,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R14"
+    ],
+    "ingredientes": [
+      "acido-hialuronico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "30336483",
+    "cita": "Elias PM et al. Moisturizers versus Current and Next-Generation Barrier Repair Therapy for the Management of Atopic Dermatitis. Skin Pharmacol Physiol. 2019.",
+    "doi": "10.1159/000493641",
+    "anio": 2019,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R05"
+    ],
+    "ingredientes": [
+      "ceramidas"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "30370565",
     "cita": "Alinaghi F et al. Prevalence of contact allergy in the general population: A systematic review and meta-analysis. Contact Dermatitis. 2019.",
     "doi": "10.1111/cod.13119",
@@ -511,6 +911,54 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "30378232",
+    "cita": "Celleno L. Topical urea in skincare: A review. Dermatol Ther. 2018.",
+    "doi": "10.1111/dth.12690",
+    "anio": 2018,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "30444533",
+    "cita": "Schneider SL et al. A review of inorganic UV filters zinc oxide and titanium dioxide. Photodermatol Photoimmunol Photomed. 2019.",
+    "doi": "10.1111/phpp.12439",
+    "anio": 2019,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "30466682",
+    "cita": "Draelos ZD. Cosmeceuticals: What's Real, What's Not. Dermatol Clin. 2019.",
+    "doi": "10.1016/j.det.2018.07.001",
+    "anio": 2019,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R02",
+      "R03",
+      "R06"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -552,6 +1000,70 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "30674003",
+    "cita": "Leccia MT et al. New Vision in Photoprotection and Photorepair. Dermatol Ther (Heidelb). 2019.",
+    "doi": "10.1007/s13555-019-0282-5",
+    "anio": 2019,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "30681816",
+    "cita": "Ananthapadmanabhan KP et al. Recent Advances in Mild and Moisturizing Cleansers. J Drugs Dermatol. 2019.",
+    "doi": null,
+    "anio": 2019,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R02",
+      "R03",
+      "R06"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "30731327",
+    "cita": "Singer S et al. Modern sun protection. Curr Opin Pharmacol. 2019.",
+    "doi": "10.1016/j.coph.2018.12.006",
+    "anio": 2019,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "30998081",
+    "cita": "Proksch E et al. Dry skin management: practical approach in light of latest research on skin structure and function. J Dermatolog Treat. 2020.",
+    "doi": "10.1080/09546634.2019.1607024",
+    "anio": 2020,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "31276265",
     "cita": "Yang Q et al. The benefit of a ceramide-linoleic acid-containing moisturizer as an adjunctive therapy for a set of xerotic dermatoses. Dermatol Ther. 2019.",
     "doi": "10.1111/dth.13017",
@@ -565,6 +1077,36 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "31313746",
+    "cita": "de Groot A. Linalool Hydroperoxides. Dermatitis. 2019.",
+    "doi": "10.1097/DER.0000000000000471",
+    "anio": 2019,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "31320184",
+    "cita": "Misery L. [Sensitive skin, reactive skin]. Ann Dermatol Venereol. 2019.",
+    "doi": "10.1016/j.annder.2019.05.007",
+    "anio": 2019,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -582,6 +1124,21 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "31433385",
+    "cita": "de Groot A. Limonene Hydroperoxides. Dermatitis. 2019.",
+    "doi": "10.1097/DER.0000000000000465",
+    "anio": 2019,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -636,6 +1193,20 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "32107726",
+    "cita": "Landis MN. Optimizing Isotretinoin Treatment of Acne: Update on Current Recommendations for Monitoring, Dosing, Safety, Adverse Effects, Compliance, and Outcomes. Am J Clin Dermatol. 2020.",
+    "doi": "10.1007/s40257-020-00508-0",
+    "anio": 2020,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R19"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "32175593",
     "cita": "Yang Z et al. Topical benzoyl peroxide for acne. Cochrane Database Syst Rev. 2020.",
     "doi": "10.1002/14651858.CD011154.pub2",
@@ -649,6 +1220,38 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "32217811",
+    "cita": "Wang Z et al. Aging-associated alterations in epidermal function and their clinical significance. Aging (Albany NY). 2020.",
+    "doi": "10.18632/aging.102946",
+    "anio": 2020,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "32335182",
+    "cita": "Lyons AB et al. Photoprotection beyond ultraviolet radiation: A review of tinted sunscreens. J Am Acad Dermatol. 2021.",
+    "doi": "10.1016/j.jaad.2020.04.079",
+    "anio": 2021,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -675,6 +1278,54 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "32730109",
+    "cita": "Searle T et al. The versatility of azelaic acid in dermatology. J Dermatolog Treat. 2022.",
+    "doi": "10.1080/09546634.2020.1800579",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R13"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "32744074",
+    "cita": "Bagatin E et al. The use of isotretinoin for acne - an update on optimal dosing, surveillance, and adverse effects. Expert Rev Clin Pharmacol. 2020.",
+    "doi": "10.1080/17512433.2020.1796637",
+    "anio": 2020,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R19"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "33764577",
+    "cita": "Passeron T et al. Photoprotection according to skin phototype and dermatoses: practical recommendations from an expert panel. J Eur Acad Dermatol Venereol. 2021.",
+    "doi": "10.1111/jdv.17242",
+    "anio": 2021,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01",
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -711,6 +1362,88 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "33896049",
+    "cita": "Krutmann J et al. Daily photoprotection to prevent photoaging. Photodermatol Photoimmunol Photomed. 2021.",
+    "doi": "10.1111/phpp.12688",
+    "anio": 2021,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "33998768",
+    "cita": "Nautiyal A et al. Management of hyperpigmentation: Current treatments and emerging therapies. Pigment Cell Melanoma Res. 2021.",
+    "doi": "10.1111/pcmr.12986",
+    "anio": 2021,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12",
+      "R16"
+    ],
+    "ingredientes": [
+      "aha",
+      "despigmentante",
+      "niacinamida"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "34379039",
+    "cita": "Fallah H et al. Isotretinoin for acne vulgaris - an update on adverse effects and laboratory monitoring. J Dermatolog Treat. 2022.",
+    "doi": "10.1080/09546634.2021.1967269",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R19"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "34387824",
+    "cita": "Guan LL et al. Sunscreens and Photoaging: A Review of Current Literature. Am J Clin Dermatol. 2021.",
+    "doi": "10.1007/s40257-021-00632-5",
+    "anio": 2021,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "34439563",
+    "cita": "Boo YC. Mechanistic Basis and Clinical Evidence for the Applications of Nicotinamide (Niacinamide) to Control Skin Aging and Pigmentation. Antioxidants (Basel). 2021.",
+    "doi": "10.3390/antiox10081315",
+    "anio": 2021,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "niacinamida"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "34525885",
     "cita": "Tan MG et al. Topical treatment for postinflammatory hyperpigmentation: a systematic review. J Dermatolog Treat. 2022.",
     "doi": "10.1080/09546634.2021.1981814",
@@ -726,6 +1459,38 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "34559950",
+    "cita": "Enescu CD et al. A review of topical vitamin C derivatives and their efficacy. J Cosmet Dermatol. 2022.",
+    "doi": "10.1111/jocd.14465",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [
+      "vitamina-c"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "34596890",
+    "cita": "Piquero-Casals J et al. Urea in Dermatology: A Review of its Emollient, Moisturizing, Keratolytic, Skin Barrier Enhancing and Antimicrobial Properties. Dermatol Ther (Heidelb). 2021.",
+    "doi": "10.1007/s13555-021-00611-y",
+    "anio": 2021,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -748,6 +1513,52 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "34691199",
+    "cita": "Leung AK et al. Dermatology: how to manage acne vulgaris. Drugs Context. 2021.",
+    "doi": "10.7573/dic.2021-8-6",
+    "anio": 2021,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R19"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "34698021",
+    "cita": "Surber C et al. Challenges in Sun Protection. Curr Probl Dermatol. 2021.",
+    "doi": "10.1159/000517590",
+    "anio": 2021,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "34812859",
+    "cita": "Eichenfield DZ et al. Management of Acne Vulgaris: A Review. JAMA. 2021.",
+    "doi": "10.1001/jama.2021.17633",
+    "anio": 2021,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "34910367",
     "cita": "Yokota M et al. Evaluation of the anti-wrinkle effect of a lipophilic pro-vitamin C derivative, tetra-isopalmitoyl ascorbic acid. J Cosmet Dermatol. 2022.",
     "doi": "10.1111/jocd.14604",
@@ -764,6 +1575,95 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "35104917",
+    "cita": "Sharma A et al. Rosacea management: A comprehensive review. J Cosmet Dermatol. 2022.",
+    "doi": "10.1111/jocd.14816",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R13"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "35158001",
+    "cita": "Ko D et al. Disorders of hyperpigmentation. Part II. Review of management and treatment options for hyperpigmentation. J Am Acad Dermatol. 2023.",
+    "doi": "10.1016/j.jaad.2021.12.065",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "35229368",
+    "cita": "Morgado-Carrasco D et al. Melasma: The need for tailored photoprotection to improve clinical outcomes. Photodermatol Photoimmunol Photomed. 2022.",
+    "doi": "10.1111/phpp.12783",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01",
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "35335373",
+    "cita": "Mijaljica D et al. Skin Cleansing without or with Compromise: Soaps and Syndets. Molecules. 2022.",
+    "doi": "10.3390/molecules27062010",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R02",
+      "R03",
+      "R06"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "35642229",
+    "cita": "González-Molina V et al. Topical Treatments for Melasma and Their Mechanism of Action. J Clin Aesthet Dermatol. 2022.",
+    "doi": null,
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R11",
+      "R12",
+      "R16"
+    ],
+    "ingredientes": [
+      "acido-azelaico",
+      "aha",
+      "despigmentante",
+      "niacinamida",
+      "vitamina-c"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "35682048",
     "cita": "Kapała J et al. Adverse Events in Isotretinoin Therapy: A Single-Arm Meta-Analysis. Int J Environ Res Public Health. 2022.",
     "doi": "10.3390/ijerph19116463",
@@ -775,6 +1675,25 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "35720053",
+    "cita": "Chiang C et al. Dermatology: how to manage acne in skin of colour. Drugs Context. 2022.",
+    "doi": "10.7573/dic.2021-10-9",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R17",
+      "R19",
+      "R21"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -797,6 +1716,54 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "35841269",
+    "cita": "Mohsin N et al. Acne treatment review and future perspectives. Dermatol Ther. 2022.",
+    "doi": "10.1111/dth.15719",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "35854432",
+    "cita": "Mahajan VK et al. Medical therapies for melasma. J Cosmet Dermatol. 2022.",
+    "doi": "10.1111/jocd.15242",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "35888607",
+    "cita": "Kang SY et al. Moisturizer in Patients with Inflammatory Skin Diseases. Medicina (Kaunas). 2022.",
+    "doi": "10.3390/medicina58070888",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "35929658",
     "cita": "Clanner-Engelshofen BM et al. S2k guideline: Rosacea. J Dtsch Dermatol Ges. 2022.",
     "doi": "10.1111/ddg.14849",
@@ -811,6 +1778,40 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "36200921",
+    "cita": "Bravo B et al. Benefits of topical hyaluronic acid for skin quality and signs of skin aging: From literature review to clinical evidence. Dermatol Ther. 2022.",
+    "doi": "10.1111/dth.15903",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R14"
+    ],
+    "ingredientes": [
+      "acido-hialuronico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "36220974",
+    "cita": "Milosheska D et al. Use of Retinoids in Topical Antiaging Treatments: A Focused Review of Clinical Evidence for Conventional and Nanoformulations. Adv Ther. 2022.",
+    "doi": "10.1007/s12325-022-02319-7",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -829,6 +1830,39 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "36447117",
+    "cita": "Ly S et al. Treatment of Acne Vulgaris During Pregnancy and Lactation: A Narrative Review. Dermatol Ther (Heidelb). 2023.",
+    "doi": "10.1007/s13555-022-00854-3",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "36606378",
+    "cita": "Konisky H et al. Tranexamic acid in melasma: A focused review on drug administration routes. J Cosmet Dermatol. 2023.",
+    "doi": "10.1111/jocd.15589",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "niacinamida"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -864,6 +1898,24 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "37169404",
+    "cita": "Berry K et al. Photoaging and Topical Rejuvenation. Clin Plast Surg. 2023.",
+    "doi": "10.1016/j.cps.2022.12.003",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10",
+      "R11"
+    ],
+    "ingredientes": [
+      "retinoide",
+      "vitamina-c"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "37276158",
     "cita": "Draelos ZD et al. Ceramide-Containing Adjunctive Skin Care for Skin Barrier Restoration During Acne Vulgaris Treatment. J Drugs Dermatol. 2023.",
     "doi": "10.36849/JDD.7142",
@@ -884,6 +1936,38 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "37315800",
+    "cita": "Kamrani P et al. Petroleum jelly: A comprehensive review of its history, uses, and safety. J Am Acad Dermatol. 2024.",
+    "doi": "10.1016/j.jaad.2023.06.010",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "37457606",
+    "cita": "Albzea W et al. Azelaic Acid Versus Hydroquinone for Managing Patients With Melasma: Systematic Review and Meta-Analysis of Randomized Controlled Trials. Cureus. 2023.",
+    "doi": "10.7759/cureus.41796",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -923,6 +2007,122 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "37717558",
+    "cita": "Rajkumar J et al. The Skin Barrier and Moisturization: Function, Disruption, and Mechanisms of Repair. Skin Pharmacol Physiol. 2023.",
+    "doi": "10.1159/000534136",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "ceramidas"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "37903073",
+    "cita": "Griffiths TW et al. Skin ageing and topical rejuvenation strategies. Br J Dermatol. 2023.",
+    "doi": "10.1093/bjd/ljad282",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38002296",
+    "cita": "Quan T. Human Skin Aging and the Anti-Aging Properties of Retinol. Biomolecules. 2023.",
+    "doi": "10.3390/biom13111614",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38099013",
+    "cita": "Sarkar R et al. Topical and Systemic Therapies in Melasma: A Systematic Review. Indian Dermatol Online J. 2023.",
+    "doi": "10.4103/idoj.idoj_490_22",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R12"
+    ],
+    "ingredientes": [
+      "acido-azelaico",
+      "despigmentante",
+      "filtros-solares",
+      "niacinamida"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38140732",
+    "cita": "Fluhr JW et al. Epidermal barrier function in dry, flaky and sensitive skin: A narrative review. J Eur Acad Dermatol Venereol. 2024.",
+    "doi": "10.1111/jdv.19745",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38154809",
+    "cita": "Santer M et al. Managing acne vulgaris: an update. Drug Ther Bull. 2023.",
+    "doi": "10.1136/dtb.2023.000051",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38206142",
+    "cita": "Gold M et al. Promoting a Healthy Skin Barrier Using Skin Care in People With Mature Skin Xerosis. J Drugs Dermatol. 2024.",
+    "doi": "10.36849/JDD.7560",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R02",
+      "R03",
+      "R06"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "38206152",
     "cita": "Draelos ZD et al. International Consensus on Anti-Aging Dermocosmetics and Skin Care for Clinical Practice Using the RAND/UCLA Appropriateness Method. J Drugs Dermatol. 2024.",
     "doi": "10.36849/JDD.7798",
@@ -940,6 +2140,23 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38282869",
+    "cita": "Sauer N et al. The multiple uses of azelaic acid in dermatology: mechanism of action, preparations, and potential therapeutic applications. Postepy Dermatol Alergol. 2023.",
+    "doi": "10.5114/ada.2023.133955",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R13"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -979,6 +2196,121 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-salicilico"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38453786",
+    "cita": "Rau A et al. Management of Acne in Pregnancy. Am J Clin Dermatol. 2024.",
+    "doi": "10.1007/s40257-024-00851-6",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R06",
+      "R08",
+      "R09",
+      "R15",
+      "R18"
+    ],
+    "ingredientes": [
+      "acido-azelaico",
+      "acido-salicilico",
+      "niacinamida",
+      "zinc"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38549597",
+    "cita": "Gaćina K et al. THE USE OF TRANEXAMIC ACID IN DERMATOLOGY. Acta Clin Croat. 2023.",
+    "doi": "10.20471/acc.2023.62.02.16",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "niacinamida"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38722460",
+    "cita": "Ong RR et al. Niacinamide: a review on dermal delivery strategies and clinical evidence. Drug Deliv Transl Res. 2024.",
+    "doi": "10.1007/s13346-024-01593-y",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R02",
+      "R03",
+      "R06",
+      "R08"
+    ],
+    "ingredientes": [
+      "niacinamida",
+      "zinc"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38725769",
+    "cita": "Althwanay A et al. Efficacy of Topical Treatments in the Management of Mild-to-Moderate Acne Vulgaris: A Systematic Review. Cureus. 2024.",
+    "doi": "10.7759/cureus.57909",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R06",
+      "R08",
+      "R09"
+    ],
+    "ingredientes": [
+      "acido-azelaico",
+      "niacinamida",
+      "zinc"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38772426",
+    "cita": "Abdel Azim S et al. Sunscreens part 1: Mechanisms and efficacy. J Am Acad Dermatol. 2025.",
+    "doi": "10.1016/j.jaad.2024.02.065",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01",
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38800358",
+    "cita": "Philipp-Dormston WG. Melasma: A Step-by-Step Approach Towards a Multimodal Combination Therapy. Clin Cosmet Investig Dermatol. 2024.",
+    "doi": "10.2147/CCID.S372456",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "filtros-solares",
+      "niacinamida"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -1030,6 +2362,58 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "38881445",
+    "cita": "Draelos Z et al. Top weapons in skin aging and actives to target the consequences of skin cell senescence. J Eur Acad Dermatol Venereol. 2024.",
+    "doi": "10.1111/jdv.19648",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10",
+      "R14"
+    ],
+    "ingredientes": [
+      "acido-hialuronico",
+      "retinoide"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38896402",
+    "cita": "Gan C et al. An Update on New and Existing Treatments for the Management of Melasma. Am J Clin Dermatol. 2024.",
+    "doi": "10.1007/s40257-024-00863-2",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "38905551",
+    "cita": "Frazier W et al. Rosacea: Common Questions and Answers. Am Fam Physician. 2024.",
+    "doi": null,
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R13",
+      "R19"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "38918942",
     "cita": "Yasnova N et al. The effectiveness and safety of 3% tranexamic acid cream vs. 4% hydroquinone cream for mixed-type melasma in skin of color: a double-blind, split-face, randomized controlled trial. Acta Dermatovenerol Alp Pannonica Adriat. 2024.",
     "doi": null,
@@ -1047,6 +2431,23 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "38924160",
+    "cita": "Pellacani G et al. Photoprotection: Current developments and controversies. J Eur Acad Dermatol Venereol. 2024.",
+    "doi": "10.1111/jdv.19677",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01",
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "38943431",
     "cita": "Kakpovbia EE et al. Efficacy of topical treatments for mild-to-moderate acne: A systematic review and meta-analysis of randomized control trials. J Eur Acad Dermatol Venereol. 2025.",
     "doi": "10.1111/jdv.20154",
@@ -1060,6 +2461,38 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "39113291",
+    "cita": "Schild J et al. The role of ceramides in skin barrier function and the importance of their correct formulation for skincare applications. Int J Cosmet Sci. 2024.",
+    "doi": "10.1111/ics.12972",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R05"
+    ],
+    "ingredientes": [
+      "ceramidas"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "39128883",
+    "cita": "Mambwe B et al. Cosmetic retinoid use in photoaged skin: A review of the compounds, their use and mechanisms of action. Int J Cosmet Sci. 2025.",
+    "doi": "10.1111/ics.13013",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -1099,6 +2532,23 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "39350932",
+    "cita": "Chen T et al. Tranexamic Acid for the Treatment of Hyperpigmentation and Telangiectatic Disorders Other Than Melasma: An Update. Clin Cosmet Investig Dermatol. 2024.",
+    "doi": "10.2147/CCID.S479411",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "niacinamida"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "39415312",
     "cita": "Ocampo-Candiani J et al. Latin American consensus on the treatment of melasma. Int J Dermatol. 2025.",
     "doi": "10.1111/ijd.17522",
@@ -1115,6 +2565,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "39420562",
+    "cita": "Valente Duarte de Sousa IC. An update on the pharmacological management of acne vulgaris: the state of the art. Expert Opin Pharmacother. 2024.",
+    "doi": "10.1080/14656566.2024.2418986",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R15"
+    ],
+    "ingredientes": [
+      "acido-salicilico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "39440650",
     "cita": "Yuan Y et al. Topical, light-based, and complementary interventions for acne: an overview of systematic reviews. Cochrane Database Syst Rev. 2024.",
     "doi": "10.1002/14651858.CD014918.pub2",
@@ -1128,6 +2594,113 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "39464747",
+    "cita": "Feng X et al. Azelaic Acid: Mechanisms of Action and Clinical Applications. Clin Cosmet Investig Dermatol. 2024.",
+    "doi": "10.2147/CCID.S485237",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R13"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "39542559",
+    "cita": "Obeng-Nyarko CN et al. Innovations in Hyperpigmentation. Dermatol Clin. 2025.",
+    "doi": "10.1016/j.det.2024.08.009",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "39551973",
+    "cita": "Kircik L et al. One Acne™: A holistic management approach to improve overall skin quality and treatment outcomes in acne with or without sensitive skin. Int J Dermatol. 2025.",
+    "doi": "10.1111/ijd.17546",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R14",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [
+      "acido-hialuronico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "39913224",
+    "cita": "Chałupczak NV et al. Sunscreens: Mechanisms and Safety in Depth. J Drugs Dermatol. 2025.",
+    "doi": "10.36849/JDD.8102",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "40072791",
+    "cita": "Kaltchenko MV et al. Photoaging: Current Concepts on Molecular Mechanisms, Prevention, and Treatment. Am J Clin Dermatol. 2025.",
+    "doi": "10.1007/s40257-025-00933-z",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "40231699",
+    "cita": "Fluhr JW et al. Restoring Skin Hydration and Barrier Function: Mechanistic Insights Into Basic Emollients for Xerosis Cutis. Int J Dermatol. 2025.",
+    "doi": "10.1111/ijd.17790",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14",
+      "R16"
+    ],
+    "ingredientes": [
+      "aha"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   },
   {
@@ -1180,6 +2753,24 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "40265493",
+    "cita": "Wollenberg A et al. Basic Emollients for Xerosis Cutis in Atopic Dermatitis: A Review of Clinical Studies. Int J Dermatol. 2025.",
+    "doi": "10.1111/ijd.17793",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R04",
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "acido-hialuronico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "40408261",
     "cita": "Andrew PV et al. Topical supplementation with physiological lipids rebalances the stratum corneum ceramide profile and strengthens skin barrier function in adults predisposed to atopic dermatitis. Br J Dermatol. 2025.",
     "doi": "10.1093/bjd/ljaf200",
@@ -1214,6 +2805,58 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "40730431",
+    "cita": "Keow S et al. Update to acne vulgaris treatment for Canadian practice. Can Fam Physician. 2025.",
+    "doi": "10.46747/cfp.710708455",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R15",
+      "R18"
+    ],
+    "ingredientes": [
+      "acido-azelaico",
+      "acido-salicilico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "40776734",
+    "cita": "Makhakhe L. The role of vitamin C on the skin. S Afr Fam Pract (2004). 2025.",
+    "doi": "10.4102/safp.v67i1.6098",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [
+      "vitamina-c"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "40836652",
+    "cita": "Volk K et al. Treatment management for rosacea: current pharmacological and non-pharmacological options. Expert Rev Clin Pharmacol. 2025.",
+    "doi": "10.1080/17512433.2025.2550727",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R13"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "40996222",
     "cita": "Sarkar R et al. Delphi consensus on melasma management by international experts and pigmentary disorders society. J Eur Acad Dermatol Venereol. 2026.",
     "doi": "10.1111/jdv.70066",
@@ -1234,6 +2877,60 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "41011144",
+    "cita": "Petrovici AG et al. A Comprehensive Review of Azelaic Acid Pharmacological Properties, Clinical Applications, and Innovative Topical Formulations. Pharmaceuticals (Basel). 2025.",
+    "doi": "10.3390/ph18091273",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R13",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "41134517",
+    "cita": "Sukakul T et al. What is New in Contact Allergy To Cosmetics for Physicians, Cosmetologists, and Cosmetic Users? Curr Allergy Asthma Rep. 2025.",
+    "doi": "10.1007/s11882-025-01226-5",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "41307217",
+    "cita": "Suliman RS et al. Emerging topical therapies for melasma: a comparative analysis of efficacy and safety. J Dermatolog Treat. 2025.",
+    "doi": "10.1080/09546634.2025.2591502",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R11",
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "filtros-solares",
+      "niacinamida",
+      "vitamina-c"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "41315336",
     "cita": "Ghasemiyeh P et al. Safety and efficacy of niosomal and conventional tranexamic acid/niacinamide vs. hydroquinone creams in melasma: A randomized, double-blind, case-controlled clinical trial. Sci Rep. 2025.",
     "doi": "10.1038/s41598-025-26693-8",
@@ -1251,6 +2948,93 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-21"
   },
   {
+    "pmid": "41362125",
+    "cita": "Passeron T et al. Global consensus on the management of melanin hyperpigmentation disorders. J Eur Acad Dermatol Venereol. 2026.",
+    "doi": "10.1111/jdv.70185",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "filtros-solares",
+      "niacinamida"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "41463312",
+    "cita": "Zanchetta C et al. Hyaluronic Acid in Topical Applications: The Various Forms and Biological Effects of a Hero Molecule in the Cosmetics Industry. Biomolecules. 2025.",
+    "doi": "10.3390/biom15121656",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R14"
+    ],
+    "ingredientes": [
+      "acido-hialuronico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "41508749",
+    "cita": "Liao T et al. Targeting Melasma: Innovations in Pigment Deposition and Photoaging in Cosmetic Dermatology. J Cosmet Dermatol. 2026.",
+    "doi": "10.1111/jocd.70665",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "niacinamida"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "41846007",
+    "cita": "Gürtler AL et al. Topical and systemic skin aging interventions: Evidence, pitfalls and perspectives. Biochem Pharmacol. 2026.",
+    "doi": "10.1016/j.bcp.2026.117898",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10",
+      "R14",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [
+      "acido-hialuronico",
+      "retinoide"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "41847987",
+    "cita": "Yadav G et al. A Review of Post-Inflammatory Pigmentation Changes: Pathophysiology, Diagnosis and Treatment. J Cutan Med Surg. 2026.",
+    "doi": "10.1177/12034754261427395",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R15"
+    ],
+    "ingredientes": [
+      "acido-salicilico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
     "pmid": "41847993",
     "cita": "Nast A et al. Update of the EuroGuiDerm evidence-based guideline for the treatment of acne-Short version. J Eur Acad Dermatol Venereol. 2026.",
     "doi": "10.1111/jdv.70331",
@@ -1264,6 +3048,39 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "42244270",
+    "cita": "Tsai J et al. Photoaging: Update on Pathogenesis, Prevention, and Treatment. Ann Dermatol. 2026.",
+    "doi": "10.5021/ad.26.006",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-21"
+  },
+  {
+    "pmid": "42515667",
+    "cita": "Andrusiewicz A et al. The Latest Advances in Rosacea Treatment: A Systematic Review. Pharmaceuticals (Basel). 2026.",
+    "doi": "10.3390/ph19070982",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R09",
+      "R13"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-21"
   }
 ];

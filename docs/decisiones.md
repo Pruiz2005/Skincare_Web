@@ -128,7 +128,7 @@ Las cifras de un producto del catálogo solo aparecen si está en `pipeline/dato
 - Revisar con regularidad las fórmulas, que las marcas cambian.
 - Opiniones: añadir al catálogo productos con muchas reseñas en Sephora que también se vendan en España (con su comprobación de ingredientes) y enlazarlos en `pipeline/datos/opiniones-catalogo.json`.
 - Fase 2: mostrar las rutinas guardadas y cargar el perfil de la cuenta al entrar desde otro dispositivo (volviendo a preguntar embarazo e isotretinoína, que no están en el servidor).
-- Fase 3: revisados todos los candidatos de nivel alto (2026-12-21). Quedan unas 230 revisiones narrativas (nivel moderado) por revisar. Las 15 referencias de la Fase 1 se aceptaron al migrarlas, sin revisión de Paloma.
+- Fase 3: revisados todos los candidatos: los de nivel alto el 2026-12-21 (propuesta de Claude, aprobada por Paloma) y las 232 revisiones narrativas de nivel moderado el 2026-12-22 (decididas por Claude sin aprobación: 108 aceptadas, 124 descartadas). Hay 181 estudios aceptados. **Antes de publicar la app, un profesional sanitario debe revisar lo aceptado.** Las 15 referencias de la Fase 1 se aceptaron al migrarlas, sin revisión de Paloma.
 - Fase 3: PMID 16243460 aplazado: el retinol en crema apenas pasa a la sangre. Decidir si la explicación de R18 (sin retinoides en el embarazo) menciona este matiz; la regla se mantiene por precaución.
 - Fase 3: que un profesional sanitario revise los estudios aceptados antes de publicar la app.
 - Fase 3: los ingredientes de un estudio salen de las búsquedas en que aparece, no del propio estudio. Si se queda corto, añadir en la revisión la opción de corregir los ingredientes de cada estudio.
