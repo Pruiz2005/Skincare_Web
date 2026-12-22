@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { addTransitionType, startTransition, useEffect, useMemo, useState, useSyncExternalStore, ViewTransition } from "react";
 import { CieloNocturno, type Origen } from "@/components/rutina/CieloNocturno";
+import { CompartirRutina } from "@/components/rutina/CompartirRutina";
 import { GuardarRutina } from "@/components/rutina/GuardarRutina";
 import { NeceserAnimado, TiraNeceser, type PiezaNeceser } from "@/components/rutina/Neceser";
 import { PasoCard } from "@/components/rutina/PasoCard";
@@ -156,6 +157,15 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
 
   const porcentajeGastado = presupuesto ? Math.min(100, (total / presupuesto) * 100) : 100;
   const pasosMomento = pasosDelMomento(rutina, momento);
+  const paraCompartir = (m: Momento) =>
+    pasosDelMomento(rutina, m).map((item) => {
+      const producto = elegidoPara(item, elecciones)?.producto;
+      return {
+        titulo: item.paso.titulo,
+        producto: producto ? `${producto.marca} ${producto.nombre}` : null,
+        frecuencia: item.paso.frecuencia,
+      };
+    });
 
   return (
     <ViewTransition enter={TRANSICION_PAGINA} exit={TRANSICION_PAGINA} default="none">
@@ -370,6 +380,8 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
             </ul>
           </section>
         )}
+
+        <CompartirRutina rutina={{ manana: paraCompartir("manana"), noche: paraCompartir("noche") }} />
       </div>
     </ViewTransition>
   );

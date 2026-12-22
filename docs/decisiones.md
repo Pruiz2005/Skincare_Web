@@ -119,6 +119,9 @@ Al pasar a la rutina de noche, un cielo oscuro se abre en círculo desde el bot�
 - **Esfera del test:** es un dibujo que cambia con el tipo de piel, las preocupaciones y los objetivos. Es decorativo, no un diagnóstico, y no usa datos de salud (embarazo, medicación). Los granos y manchas se dibujan suaves a propósito, para no resultar desagradables.
 - **Neceser:** se anima una sola vez al terminar el test y se puede saltar. La marca para saberlo (`sessionStorage`) no contiene respuestas. Después queda una tira con los productos que lleva a cada paso y avisa de los pasos sin producto adecuado.
 
+### Compartir la rutina
+Al final de la rutina se puede enviar por WhatsApp, por correo, con el menú de compartir del móvil o copiando el texto. Se envía un **texto** creado en el navegador: la función que lo escribe recibe solo pasos y productos, nunca el perfil, así que no puede filtrar datos de salud. Alternativas descartadas: un enlace que abra la misma rutina (habría que guardarla en un servidor o meter las respuestas en el enlace) y una imagen (las fotos CC BY-SA exigen citar la fuente en ella, y el texto no se podría copiar).
+
 ### La rutina se ve por momentos
 Un interruptor mañana/noche muestra un momento cada vez, como una línea de tiempo, en lugar de las dos columnas de antes: en el móvil ya se veían una debajo de otra y así cada rutina se lee como una secuencia.
 

@@ -34,6 +34,14 @@ export default function PaginaPrivacidad() {
         </p>
       </Apartado>
 
+      <Apartado titulo="Si compartes tu rutina">
+        <p>
+          El mensaje se crea en tu dispositivo y lo envías tú desde WhatsApp, tu correo u otra app, que tienen sus propias
+          normas de privacidad. Lleva los pasos y los productos, sin tus respuestas ni tus datos de salud. Ten en cuenta
+          que los productos pueden dar pistas sobre tu piel.
+        </p>
+      </Apartado>
+
       <Apartado titulo="Cuentas">
         {hayCuentas ? (
           <p>
