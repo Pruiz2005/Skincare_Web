@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { RECORTES } from "@/data/recortes";
 import type { Producto } from "@/lib/dominio/producto";
 import type { CategoriaPaso } from "@/lib/dominio/rutina";
 
@@ -36,6 +37,19 @@ export function FotoProducto({ producto, tamano }: { producto: Producto; tamano:
           </span>
         )}
       </div>
+    );
+  }
+  const recorte = RECORTES[producto.id];
+  if (recorte) {
+    return (
+      <Image
+        src={recorte.src}
+        alt={`${producto.marca} ${producto.nombre}`}
+        width={tamano}
+        height={tamano}
+        className="rounded-2xl bg-[linear-gradient(145deg,#ffe3ef,#ece4ff_55%,#dcf4ff)] object-contain p-1.5 ring-1 ring-white/80"
+        style={{ width: tamano, height: tamano }}
+      />
     );
   }
   return (

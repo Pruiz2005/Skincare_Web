@@ -67,7 +67,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <a className="underline hover:text-acento" href="https://world.openbeautyfacts.org" target="_blank" rel="noreferrer">
                 Open Beauty Facts
               </a>{" "}
-              (imágenes CC BY-SA 3.0, datos ODbL) o, si no tiene la ficha completa, la web oficial de la marca. No
+              (imágenes CC BY-SA 3.0, algunas con el fondo recortado; datos ODbL) o, si no tiene la ficha completa, la web oficial de la marca. No
               tenemos relación comercial con ninguna marca.
             </p>
             <p>
