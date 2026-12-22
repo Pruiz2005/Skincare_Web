@@ -9,13 +9,18 @@ export interface RequisitoActivo {
   regla: string;
 }
 
+/** Aviso con la condición que debe cumplir la rutina final para mostrarse (si tiene alguna). */
+export interface AvisoPropuesto extends Aviso {
+  siRutinaFinal?: (pasos: readonly Paso[]) => boolean;
+}
+
 /** Resultado de aplicar las reglas, antes de elegir productos. */
 export interface ResultadoReglas {
   pasos: Paso[];
   pospuestos: Paso[];
   ingredientesExcluidos: Ingrediente[];
   requisitos: RequisitoActivo[];
-  avisos: Aviso[];
+  avisos: AvisoPropuesto[];
   reglasAplicadas: string[];
 }
 
@@ -65,7 +70,7 @@ export function aplicarReglas(perfil: Perfil, reglas: readonly Regla[]): Resulta
   const pospuestos: Paso[] = [];
   const excluidos: Ingrediente[] = [];
   const requisitos: RequisitoActivo[] = [];
-  const avisos: Aviso[] = [];
+  const avisos: AvisoPropuesto[] = [];
   const reglasAplicadas: string[] = [];
 
   const ordenadas = [...reglas].sort((a, b) => a.orden - b.orden);
@@ -106,7 +111,7 @@ export function aplicarReglas(perfil: Perfil, reglas: readonly Regla[]): Resulta
           break;
         }
         case "aviso": {
-          avisos.push({ nivel: efecto.nivel, mensaje: efecto.mensaje, regla: regla.id });
+          avisos.push({ nivel: efecto.nivel, mensaje: efecto.mensaje, regla: regla.id, siRutinaFinal: efecto.siRutinaFinal });
           break;
         }
         case "posponer-pasos": {

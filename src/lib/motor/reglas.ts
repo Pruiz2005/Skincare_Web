@@ -97,6 +97,12 @@ function tienePaso(rutina: RutinaEnConstruccion, id: string): boolean {
   return rutina.pasos.some((p) => p.id === id);
 }
 
+/** ¿Lleva la rutina retinoide y además otro tratamiento que irrita si coinciden la misma noche? */
+function combinaRetinoide(pasos: readonly Paso[]): boolean {
+  const ids = pasos.map((p) => p.id);
+  return ids.includes("retinoide") && ["exfoliante-aha", "acido-azelaico", "tratamiento-acne"].some((id) => ids.includes(id));
+}
+
 /** Ingredientes que cuentan como "activo" para la introducción gradual. */
 const INGREDIENTES_ACTIVOS: readonly Ingrediente[] = [
   "acido-salicilico",
@@ -473,9 +479,7 @@ export const REGLAS: readonly Regla[] = [
     id: "R17",
     nombre: "No mezclar activos fuertes la misma noche",
     orden: 80,
-    aplica: (_p, r) =>
-      tienePaso(r, "retinoide") &&
-      (tienePaso(r, "exfoliante-aha") || tienePaso(r, "acido-azelaico") || tienePaso(r, "tratamiento-acne")),
+    aplica: (_p, r) => combinaRetinoide(r.pasos),
     efectos: (_p, r) => [
       ...(tienePaso(r, "exfoliante-aha")
         ? [
@@ -499,6 +503,7 @@ export const REGLAS: readonly Regla[] = [
         nivel: "info",
         mensaje:
           "Hemos repartido tus tratamientos entre la mañana y la noche para que el retinol no coincida con otros activos que pueden irritar.",
+        siRutinaFinal: combinaRetinoide,
       },
     ],
     justificacion:

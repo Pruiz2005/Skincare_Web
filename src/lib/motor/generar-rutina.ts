@@ -1,7 +1,7 @@
 import type { Perfil } from "@/lib/dominio/perfil";
 import type { Producto } from "@/lib/dominio/producto";
 import type { Regla } from "@/lib/dominio/regla";
-import type { Rutina } from "@/lib/dominio/rutina";
+import type { Aviso, Rutina } from "@/lib/dominio/rutina";
 import { aplicarReglas } from "./aplicar-reglas";
 import { REGLAS } from "./reglas";
 import { seleccionarProductos } from "./seleccionar-productos";
@@ -26,7 +26,11 @@ export function generarRutina(
     perfil.presupuestoMaximo,
   );
 
-  const avisos = [...r.avisos];
+  // Los avisos se comprueban con la rutina ya terminada, que puede tener menos pasos que cuando se crearon.
+  const pasosFinales = seleccion.pasos.map((p) => p.paso);
+  const avisos: Aviso[] = r.avisos
+    .filter((a) => a.siRutinaFinal?.(pasosFinales) ?? true)
+    .map(({ nivel, mensaje, regla }) => ({ nivel, mensaje, regla }));
   if (seleccion.excedePresupuesto) {
     avisos.push({
       nivel: "importante",

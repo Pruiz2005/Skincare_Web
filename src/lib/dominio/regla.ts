@@ -23,7 +23,16 @@ export type Efecto =
   | { tipo: "quitar-paso"; id: string }
   | { tipo: "excluir-ingredientes"; ingredientes: readonly Ingrediente[] }
   | { tipo: "requisito"; requisito: RequisitoProducto; categorias: readonly CategoriaPaso[] | "todas" }
-  | { tipo: "aviso"; nivel: NivelAviso; mensaje: string }
+  | {
+      tipo: "aviso";
+      nivel: NivelAviso;
+      mensaje: string;
+      /**
+       * Si se indica, el aviso solo se muestra si la rutina final la cumple: una regla
+       * posterior o el presupuesto pueden quitar los pasos de los que habla.
+       */
+      siRutinaFinal?: (pasos: readonly Paso[]) => boolean;
+    }
   | { tipo: "posponer-pasos"; ids: readonly string[] };
 
 /** Estado de la rutina mientras se aplican las reglas (lo que una regla puede consultar). */

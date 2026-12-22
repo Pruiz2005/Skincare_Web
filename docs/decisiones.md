@@ -25,6 +25,9 @@ El usuario elige cuánto gastar en total (comprar todos los productos una vez). 
 ### Seguridad: reglas al final del orden
 Las reglas de embarazo, isotretinoína, menores de 18 e introducción gradual se aplican las últimas y excluyen ingredientes. Un producto que contenga un ingrediente excluido no se recomienda nunca, ni siquiera como alternativa (hay tests que lo comprueban).
 
+### Avisos que dependen de la rutina final
+Un aviso puede llevar una condición (`siRutinaFinal`) que se comprueba al terminar, cuando ya se han quitado los pasos por seguridad, por introducción gradual o por presupuesto. Así el consejo de repartir los tratamientos (R17) solo sale si la rutina lleva de verdad retinol y otro tratamiento.
+
 ### Adapaleno y peróxido de benzoilo como avisos, no como productos
 En España son medicamentos: el adapaleno necesita receta y el peróxido de benzoilo se vende en farmacia. La app los menciona en un aviso, pero no los recomienda como producto del catálogo.
 
@@ -138,7 +141,6 @@ Mientras `VERSION_PRUEBA` (`src/lib/version-prueba.ts`) sea `true`, todas las p�
 
 ## Pendiente
 - Antes de quitar el modo de prueba: revisión sanitaria, y revisión legal de la página de privacidad (con quién es responsable y un contacto).
-- Con isotretinoína sale el consejo de repartir los tratamientos «para que el retinol no coincida», aunque la rutina no lleva retinol. Sobra; las recomendaciones son correctas.
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
 - Catálogo: hacer fotos propias de los productos sin foto (ingredientes tomados de la web de la marca) y subirlas a Open Beauty Facts.
 - Catálogo: Open Beauty Facts tiene una ficha de La Roche-Posay Effaclar Gel Limpiador con datos contradictorios (otra marca, dos listas INCI distintas). No se usa hasta que esté corregida.
