@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ViewTransition } from "react";
 import { Contador } from "@/components/Contador";
+import { DiaYNoche } from "@/components/DiaYNoche";
 import { EscenaProductos } from "@/components/EscenaProductos";
 import { ESTUDIOS } from "@/data/evidencia";
 import { PRODUCTOS } from "@/data/productos";
@@ -125,6 +126,11 @@ export default function Inicio() {
           </ol>
         </section>
 
+      </div>
+
+      <DiaYNoche />
+
+      <div className="mx-auto max-w-5xl px-4 pt-24">
         {/* Por qué */}
         <section className="grid gap-4 sm:grid-cols-3">
           {PUNTOS.map((p) => (
