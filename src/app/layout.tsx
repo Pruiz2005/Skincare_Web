@@ -83,6 +83,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               (Nady Inky, Kaggle, CC BY 4.0), reseñas de Sephora EE. UU. resumidas en cifras. No son evidencia
               científica.
             </p>
+            <p>
+              <Link className="underline hover:text-acento" href="/privacidad">
+                Privacidad
+              </Link>
+            </p>
           </div>
         </footer>
       </body>
