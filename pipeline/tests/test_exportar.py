@@ -4,7 +4,7 @@ from dataclasses import replace
 from typing import get_args
 
 from evidencia import almacen
-from evidencia.almacen import Entrada, Revision
+from evidencia.almacen import CorreccionIngredientes, Entrada, Revision
 from evidencia.clasificar import TipoEstudio
 from evidencia.consultas import RAIZ_APP, Consulta, leer_consultas
 from evidencia.exportar import ARCHIVO_TS, cita, generar_ts
@@ -65,6 +65,19 @@ def test_reglas_e_ingredientes_salen_de_las_busquedas() -> None:
         "revisado": "2026-12-22",
         "comprobado": "2026-12-21",
     }
+
+
+def test_la_correccion_manda_sobre_los_ingredientes_de_las_busquedas() -> None:
+    def exportados(*corregidos: str) -> object:
+        correccion = CorreccionIngredientes(corregidos, "2026-12-22", "motivo interno")
+        ts = generar_ts([replace(ACEPTADA, correccion=correccion)], CONSULTAS)
+        assert "motivo interno" not in ts
+        [estudio] = datos(ts)
+        assert estudio["reglas"] == ["R08", "R09", "R13"]  # las reglas no cambian
+        return estudio["ingredientes"]
+
+    assert exportados("zinc", "acido-azelaico") == ["acido-azelaico", "zinc"]
+    assert exportados() == []
 
 
 def test_la_nota_interna_no_llega_a_la_app() -> None:

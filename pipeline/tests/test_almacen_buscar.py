@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 
 from evidencia import almacen
-from evidencia.almacen import ErrorAlmacen, Revision
+from evidencia.almacen import CorreccionIngredientes, ErrorAlmacen, Revision
 from evidencia.buscar import anadir, buscar, comprobar
 from evidencia.consultas import Consulta
 from evidencia.pubmed import Cache, ClientePubMed
@@ -58,11 +58,13 @@ def test_volver_a_buscar_conserva_las_revisiones() -> None:
     pubmed = PubMedFalso({"x": TODOS})
     buscar(sin_esperas(pubmed), [consulta("a", "x")], entradas, "2026-12-01")
     revisada = Revision("aceptado", "2026-12-02", "Ensayo de referencia")
-    entradas["27874885"] = replace(entradas["27874885"], revision=revisada)
+    correccion = CorreccionIngredientes(("acido-azelaico",), "2026-12-02", "Solo estudia este")
+    entradas["27874885"] = replace(entradas["27874885"], revision=revisada, correccion=correccion)
 
     informe = buscar(sin_esperas(pubmed), [consulta("b", "x")], entradas, "2026-12-21")
     e = entradas["27874885"]
     assert e.revision == revisada
+    assert e.correccion == correccion
     assert e.encontrado == "2026-12-01"
     assert e.comprobado == "2026-12-21"
     assert e.consultas == ("a", "b")
@@ -96,7 +98,9 @@ def test_guardar_y_cargar_es_estable(tmp_path: Path) -> None:
     entradas: dict[str, almacen.Entrada] = {}
     buscar(sin_esperas(PubMedFalso({"x": TODOS})), [consulta("a", "x")], entradas, "2026-12-21")
     entradas["41847993"] = replace(
-        entradas["41847993"], revision=Revision("aceptado", "2026-12-21", "Guía EDF")
+        entradas["41847993"],
+        revision=Revision("aceptado", "2026-12-21", "Guía EDF"),
+        correccion=CorreccionIngredientes((), "2026-12-22", "No evalúa ninguno"),
     )
     almacen.guardar(entradas, archivo)
     texto = archivo.read_text(encoding="utf-8")
@@ -104,6 +108,7 @@ def test_guardar_y_cargar_es_estable(tmp_path: Path) -> None:
     almacen.guardar(almacen.cargar(archivo), archivo)
     assert archivo.read_text(encoding="utf-8") == texto  # mismo orden, mismo texto
     assert list(json.loads(texto)["articulos"]) == sorted(entradas, key=int)
+    assert texto.count('"correccion"') == 1  # solo en el estudio corregido
     assert "resumen" not in texto  # los resúmenes no se guardan
 
 
@@ -120,6 +125,12 @@ def test_si_no_hay_archivo_la_base_esta_vacia(tmp_path: Path) -> None:
         (["articulos", "41847993", "anio"], "2026", "anio"),
         (["articulos", "41847993", "comprobado"], "ayer", "fecha"),
         (["articulos", "41847993", "pmid"], "1", "no coincide"),
+        (
+            ["articulos", "41847993", "correccion"],
+            {"ingredientes": ["oro"], "fecha": "2026-12-22", "nota": ""},
+            "ingredientes que no existen",
+        ),
+        (["articulos", "41847993", "correccion"], {"ingredientes": []}, "fecha"),
     ],
 )
 def test_rechaza_archivos_mal_formados(tmp_path: Path, ruta: list[str], valor: object, mensaje: str) -> None:

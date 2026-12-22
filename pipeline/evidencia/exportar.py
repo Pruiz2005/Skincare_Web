@@ -32,6 +32,13 @@ def cita(e: Entrada) -> str:
     return " ".join(p for p in partes if p)
 
 
+def ingredientes(e: Entrada, consultas: Sequence[Consulta]) -> list[str]:
+    """Los corregidos a mano o, si no hay corrección, los que estudian sus búsquedas."""
+    if e.correccion is not None:
+        return sorted(e.correccion.ingredientes)
+    return sorted({i for c in consultas if c.id in e.consultas for i in c.ingredientes})
+
+
 def estudio(e: Entrada, consultas: Sequence[Consulta]) -> dict[str, object]:
     por_id = {c.id: c for c in consultas}
     usadas = [por_id[c] for c in e.consultas if c in por_id]
@@ -43,7 +50,7 @@ def estudio(e: Entrada, consultas: Sequence[Consulta]) -> dict[str, object]:
         "tipo": e.tipo_estudio,
         "nivel": e.nivel,
         "reglas": sorted({r for c in usadas for r in c.reglas}, key=lambda r: int(r[1:])),
-        "ingredientes": sorted({i for c in usadas for i in c.ingredientes}),
+        "ingredientes": ingredientes(e, consultas),
         "revisado": e.revision.fecha,
         "comprobado": e.comprobado,
     }

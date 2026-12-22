@@ -14,7 +14,7 @@ from typing import Literal, get_args
 
 from evidencia.articulo import Articulo
 from evidencia.clasificar import NIVEL_POR_TIPO, Nivel, TipoEstudio, clasificar
-from evidencia.consultas import RAIZ_PIPELINE
+from evidencia.consultas import RAIZ_PIPELINE, ingredientes_de_la_app
 
 ARCHIVO_EVIDENCIA = RAIZ_PIPELINE / "datos" / "evidencia.json"
 VERSION = 1
@@ -32,6 +32,18 @@ class Revision:
     estado: Estado = "pendiente"
     fecha: str | None = None
     nota: str = ""
+
+
+@dataclass(frozen=True)
+class CorreccionIngredientes:
+    """Ingredientes que respalda de verdad el estudio, decididos al leerlo.
+
+    Sustituyen a los de sus búsquedas. Vacío = no respalda ninguno.
+    """
+
+    ingredientes: tuple[str, ...]
+    fecha: str
+    nota: str
 
 
 @dataclass(frozen=True)
@@ -55,6 +67,8 @@ class Entrada:
     revision: Revision = field(default_factory=Revision)
     tipo_manual: TipoEstudio | None = None
     """Tipo asignado a mano cuando PubMed no marca bien el artículo (se explica en la nota)."""
+    correccion: CorreccionIngredientes | None = None
+    """Si existe, manda sobre los ingredientes de las búsquedas."""
 
     @property
     def en_la_app(self) -> bool:
@@ -91,7 +105,12 @@ def entrada_desde_articulo(
 def actualizar(anterior: Entrada, articulo: Articulo, consultas: tuple[str, ...], hoy: str) -> Entrada:
     """Datos frescos de PubMed, conservando la revisión y la fecha en que se encontró."""
     nueva = entrada_desde_articulo(articulo, anterior.consultas + consultas, hoy, anterior.tipo_manual)
-    return replace(nueva, encontrado=anterior.encontrado, revision=anterior.revision)
+    return replace(
+        nueva,
+        encontrado=anterior.encontrado,
+        revision=anterior.revision,
+        correccion=anterior.correccion,
+    )
 
 
 # --- Lectura y escritura -------------------------------------------------
@@ -102,6 +121,8 @@ def _a_json(entrada: Entrada) -> dict[str, object]:
     datos["tipos"] = list(entrada.tipos)
     datos["idiomas"] = list(entrada.idiomas)
     datos["consultas"] = list(entrada.consultas)
+    if entrada.correccion is None:
+        del datos["correccion"]  # solo se guarda en los estudios corregidos
     return datos
 
 
@@ -147,7 +168,21 @@ def _literal[T](valor: object, opciones: tuple[T, ...], nombre: str, pmid: str) 
     raise ErrorAlmacen(f"{pmid}: «{nombre}» debe ser uno de {list(opciones)}")
 
 
-def _entrada(pmid: str, datos: object) -> Entrada:
+def _correccion(datos: dict[str, object], pmid: str, ingredientes: set[str]) -> CorreccionIngredientes | None:
+    bruto = _opcional(datos, "correccion", dict, pmid)
+    if bruto is None:
+        return None
+    lista = _textos(bruto, "ingredientes", pmid)
+    if desconocidos := set(lista) - ingredientes:
+        raise ErrorAlmacen(f"{pmid}: ingredientes que no existen en la app {sorted(desconocidos)}")
+    return CorreccionIngredientes(
+        ingredientes=lista,
+        fecha=_fecha(bruto, "fecha", pmid),
+        nota=_campo(bruto, "nota", str, pmid),
+    )
+
+
+def _entrada(pmid: str, datos: object, ingredientes: set[str]) -> Entrada:
     if not pmid.isdigit() or not isinstance(datos, dict):
         raise ErrorAlmacen(f"Entrada no válida: {pmid!r}")
     if datos.get("pmid") != pmid:
@@ -179,6 +214,7 @@ def _entrada(pmid: str, datos: object) -> Entrada:
         tipo_manual=None
         if tipo_manual is None
         else _literal(tipo_manual, get_args(TipoEstudio), "tipo_manual", pmid),
+        correccion=_correccion(datos, pmid, ingredientes),
     )
 
 
@@ -195,4 +231,5 @@ def cargar(archivo: Path = ARCHIVO_EVIDENCIA) -> dict[str, Entrada]:
     articulos = datos.get("articulos")
     if not isinstance(articulos, dict):
         raise ErrorAlmacen("evidencia.json: falta «articulos»")
-    return {str(pmid): _entrada(str(pmid), valor) for pmid, valor in articulos.items()}
+    ingredientes = ingredientes_de_la_app()
+    return {str(pmid): _entrada(str(pmid), valor, ingredientes) for pmid, valor in articulos.items()}
