@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Sora } from "next/font/google";
 import Link from "next/link";
+import { AvisoPrueba } from "@/components/AvisoPrueba";
 import { FondoAurora } from "@/components/FondoAurora";
 import "./globals.css";
 
@@ -31,6 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="es" className={`${geistSans.variable} ${geistMono.variable} ${sora.variable} h-full antialiased`}>
       <body className="relative flex min-h-full flex-col font-sans">
         <FondoAurora />
+        <AvisoPrueba />
         <header className="cabecera sticky top-0 z-50" style={{ viewTransitionName: "cabecera" }}>
           <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
             <Link href="/" transitionTypes={["atras"]} className="group flex items-center gap-2 font-display font-semibold tracking-tight">
