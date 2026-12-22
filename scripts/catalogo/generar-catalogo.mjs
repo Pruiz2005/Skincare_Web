@@ -58,6 +58,10 @@ const P = [
   ["3401381507565", "bioderma-sensibio-gel", "Bioderma", "Sensibio Gel Moussant", "limpiador", "Gel limpiador muy suave para piel sensible.", ["sensible", "normal", "seca"], 11.5, ["farmacia", "online"]],
   ["3282770207712", "avene-cleanance-gel", "Avène", "Cleanance Gel Limpiador", "limpiador", "Gel limpiador para piel grasa con tendencia a granos.", ["grasa", "mixta"], 13, ["farmacia", "online"]],
   ["3337875398961", "lrp-effaclar-h-limpiador", "La Roche-Posay", "Effaclar H Crema Limpiadora", "limpiador", "Limpiador cremoso para piel resecada por tratamientos antiacné.", ["seca", "sensible", "mixta", "grasa"], 14, ["farmacia", "online"]],
+  ["web", "cerave-gel-espumoso", "CeraVe", "Gel Limpiador Espumoso", "limpiador", "Gel que hace espuma y quita la grasa sin resecar; sin perfume.", ["grasa", "mixta", "normal"], 11, ["farmacia", "online"]],
+  ["web", "cerave-control-imperfecciones", "CeraVe", "Limpiador Control Imperfecciones", "limpiador", "Gel limpiador con ácido salicílico para granitos y puntos negros; sin perfume.", ["grasa", "mixta"], 13.5, ["farmacia", "online"]],
+  ["web", "garnier-pure-active-gel-hidratante", "Garnier", "Pure Active Gel Limpiador Hidratante", "limpiador", "Gel limpiador barato de supermercado para piel grasa con granitos.", ["grasa", "mixta"], 8, ["supermercado", "perfumeria"]],
+  ["3337875663076", "vichy-normaderm-gel", "Vichy", "Normaderm Gel Limpiador Purificante", "limpiador", "Gel limpiador con ácido salicílico para piel grasa con granitos.", ["grasa", "mixta"], 14, ["farmacia", "online"]],
   ["8480000468772", "deliplus-leche-limpiadora", "Deliplus (Mercadona)", "Leche Limpiadora", "limpiador", "Leche limpiadora con pantenol, económica, para piel seca o normal.", ["seca", "normal"], 2.5, ["supermercado"]],
   // Hidratantes
   ["3337875597470", "cerave-crema-hidratante", "CeraVe", "Crema Hidratante", "hidratante", "Crema rica con ceramidas para piel seca; vale para cara y cuerpo.", ["seca", "normal", "sensible"], 15, ["farmacia", "online"]],
@@ -84,6 +88,8 @@ const P = [
   ["3337875863377", "lrp-effaclar-duo", "La Roche-Posay", "Effaclar Duo+", "tratamiento", "Crema antiimperfecciones con niacinamida y ácido salicílico.", ["grasa", "mixta", "normal"], 19, ["farmacia", "online"]],
   ["3337875920742", "lrp-effaclar-az", "La Roche-Posay", "Effaclar A.Z. Gel-Crema", "tratamiento", "Gel-crema con ácido azelaico y salicílico para granos y marcas rojas.", ["grasa", "mixta", "normal", "sensible"], 23, ["farmacia", "online"]],
   ["0769915190588", "the-ordinary-azelaico", "The Ordinary", "Azelaic Acid Suspension 10%", "tratamiento", "Crema de ácido azelaico al 10% para granos, rojeces y manchas.", T, 11, ["perfumeria", "online"]],
+  ["web", "the-ordinary-niacinamida-10", "The Ordinary", "Niacinamide 10% + Zinc 1%", "tratamiento", "Sérum económico de niacinamida y zinc para granitos, brillos y poros.", ["grasa", "mixta", "normal"], 6, ["perfumeria", "online"]],
+  ["web", "the-ordinary-salicilico-2", "The Ordinary", "Salicylic Acid 2% Anhydrous Solution", "tratamiento", "Sérum de ácido salicílico sin aclarado para poros obstruidos y puntos negros.", ["grasa", "mixta", "normal"], 8, ["perfumeria", "online"]],
   // Exfoliantes
   ["0769915190373", "the-ordinary-lactico-10", "The Ordinary", "Lactic Acid 10% + HA", "exfoliante", "Exfoliante suave de ácido láctico para alisar y dar luz.", ["normal", "seca", "mixta"], 9, ["perfumeria", "online"], ["aha"]],
   ["0769915190977", "the-ordinary-glicolico-7", "The Ordinary", "Glycolic Acid 7% Solución Tonificante", "exfoliante", "Tónico exfoliante de ácido glicólico; se aplica con algodón.", ["normal", "mixta", "grasa"], 12, ["perfumeria", "online"], ["aha"]],

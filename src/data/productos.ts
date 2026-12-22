@@ -401,6 +401,140 @@ export const PRODUCTOS: readonly Producto[] = [
     }
   },
   {
+    "id": "cerave-gel-espumoso",
+    "marca": "CeraVe",
+    "nombre": "Gel Limpiador Espumoso",
+    "categoria": "limpiador",
+    "descripcion": "Gel que hace espuma y quita la grasa sin resecar; sin perfume.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "ceramidas",
+      "acido-hialuronico",
+      "niacinamida"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 11,
+      "tipo": "estimado",
+      "fecha": "2026-12-21"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.cerave.es/todos-los-productos/limpiadores/gel-limpiador-espumoso",
+      "codigoBarras": "3606000537750",
+      "comprobado": "2026-12-21"
+    }
+  },
+  {
+    "id": "cerave-control-imperfecciones",
+    "marca": "CeraVe",
+    "nombre": "Limpiador Control Imperfecciones",
+    "categoria": "limpiador",
+    "descripcion": "Gel limpiador con ácido salicílico para granitos y puntos negros; sin perfume.",
+    "tiposPiel": [
+      "grasa",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "ceramidas",
+      "acido-hialuronico",
+      "niacinamida",
+      "acido-salicilico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 13.5,
+      "tipo": "estimado",
+      "fecha": "2026-12-21"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.cerave.es/todos-los-productos/control-de-imperfecciones/limpiador-control-imperfecciones",
+      "codigoBarras": "3606000575172",
+      "comprobado": "2026-12-21"
+    }
+  },
+  {
+    "id": "garnier-pure-active-gel-hidratante",
+    "marca": "Garnier",
+    "nombre": "Pure Active Gel Limpiador Hidratante",
+    "categoria": "limpiador",
+    "descripcion": "Gel limpiador barato de supermercado para piel grasa con granitos.",
+    "tiposPiel": [
+      "grasa",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico",
+      "niacinamida",
+      "acido-salicilico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 8,
+      "tipo": "estimado",
+      "fecha": "2026-12-21"
+    },
+    "dondeComprar": [
+      "supermercado",
+      "perfumeria"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.garnier.es/marcas/skin-active/pure-active/gel-limpiador-hidratante",
+      "codigoBarras": "3600542488075",
+      "comprobado": "2026-12-21"
+    }
+  },
+  {
+    "id": "vichy-normaderm-gel",
+    "marca": "Vichy",
+    "nombre": "Normaderm Gel Limpiador Purificante",
+    "categoria": "limpiador",
+    "descripcion": "Gel limpiador con ácido salicílico para piel grasa con granitos.",
+    "tiposPiel": [
+      "grasa",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "zinc",
+      "acido-salicilico"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 14,
+      "tipo": "estimado",
+      "fecha": "2026-12-21"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/566/3076/front_en.14.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337875663076",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://world.openbeautyfacts.org/product/3337875663076",
+      "codigoBarras": "3337875663076",
+      "comprobado": "2026-12-21"
+    }
+  },
+  {
     "id": "deliplus-leche-limpiadora",
     "marca": "Deliplus (Mercadona)",
     "nombre": "Leche Limpiadora",
@@ -1250,6 +1384,70 @@ export const PRODUCTOS: readonly Producto[] = [
     "fuenteIngredientes": {
       "url": "https://world.openbeautyfacts.org/product/0769915190588",
       "codigoBarras": "0769915190588",
+      "comprobado": "2026-12-21"
+    }
+  },
+  {
+    "id": "the-ordinary-niacinamida-10",
+    "marca": "The Ordinary",
+    "nombre": "Niacinamide 10% + Zinc 1%",
+    "categoria": "tratamiento",
+    "descripcion": "Sérum económico de niacinamida y zinc para granitos, brillos y poros.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "niacinamida",
+      "zinc"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 6,
+      "tipo": "estimado",
+      "fecha": "2026-12-21"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://theordinary.com/es-es/niacinamide-10-zinc-1-serum-100436.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-21"
+    }
+  },
+  {
+    "id": "the-ordinary-salicilico-2",
+    "marca": "The Ordinary",
+    "nombre": "Salicylic Acid 2% Anhydrous Solution",
+    "categoria": "tratamiento",
+    "descripcion": "Sérum de ácido salicílico sin aclarado para poros obstruidos y puntos negros.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "escualano",
+      "acido-salicilico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 8,
+      "tipo": "estimado",
+      "fecha": "2026-12-21"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://theordinary.com/es-es/salicylic-acid-2-anhydrous-solution-exfoliator-100442.html",
+      "codigoBarras": null,
       "comprobado": "2026-12-21"
     }
   },

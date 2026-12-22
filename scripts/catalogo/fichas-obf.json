@@ -655,5 +655,19 @@
   "last_modified_t": 1794768611,
   "product_name": "Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF 50+",
   "quantity": "50 ml"
+ },
+ "3337875663076": {
+  "brands": "Vichy",
+  "code": "3337875663076",
+  "countries_tags": [
+   "en:mauritius",
+   "en:morocco"
+  ],
+  "image_front_small_url": "https://images.openbeautyfacts.org/images/products/333/787/566/3076/front_en.14.200.jpg",
+  "image_front_url": "https://images.openbeautyfacts.org/images/products/333/787/566/3076/front_en.14.400.jpg",
+  "ingredients_text": "aqua, coco-betaine, propanediol, sodium cocoyl glycinate, sodium chloride, peg-120 methyl glucose dioleate, peg-7 glyceryl cocoate, caprylyl glycol, tetrasodium edta, salicylic acid, sodium hydroxide, dipropylene glycol, zinc gluconate, copper gluconate, citric acid, parfum",
+  "ingredients_text_en": "aqua, coco-betaine, propanediol, sodium cocoyl glycinate, sodium chloride, peg-120 methyl glucose dioleate, peg-7 glyceryl cocoate, caprylyl glycol, tetrasodium edta, salicylic acid, sodium hydroxide, dipropylene glycol, zinc gluconate, copper gluconate, citric acid, parfum",
+  "last_modified_t": 1784447157,
+  "product_name": "Normaderm Intensive Purifying Cleanser"
  }
 }

@@ -88,7 +88,9 @@ Decisión de Paloma. Open Beauty Facts no tiene ficha completa de muchos product
 
 ## Pendiente
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
-- Ampliar el catálogo: faltan limpiadores baratos (menos de 10 €) para piel grasa o mixta, un sérum de niacinamida y un exfoliante BHA de dejar puesto.
+- Catálogo: hacer fotos propias de los productos sin foto (ingredientes tomados de la web de la marca) y subirlas a Open Beauty Facts.
+- Catálogo: Open Beauty Facts tiene una ficha de La Roche-Posay Effaclar Gel Limpiador con datos contradictorios (otra marca, dos listas INCI distintas). No se usa hasta que esté corregida.
+- Volver a aplicar `supabase/semilla/productos.sql` en el SQL Editor cada vez que cambie el catálogo.
 - Revisar con regularidad las fórmulas, que las marcas cambian.
 - Fase 2: mostrar las rutinas guardadas y cargar el perfil de la cuenta al entrar desde otro dispositivo (volviendo a preguntar embarazo e isotretinoína, que no están en el servidor).
 - Fase 3: revisados todos los candidatos de nivel alto (2026-12-21). Quedan unas 230 revisiones narrativas (nivel moderado) por revisar. Las 15 referencias de la Fase 1 se aceptaron al migrarlas, sin revisión de Paloma.
