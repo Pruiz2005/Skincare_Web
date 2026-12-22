@@ -539,9 +539,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: dexpantenol frente a su vehículo: más hidratación y menos pérdida de agua (R07)."
       },
       "tipo_manual": null
     },
@@ -686,9 +686,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: glicerina al 20 % en dermatitis atópica: sin diferencias con el placebo en la pérdida de agua, y la urea fue mejor. Resultado contrario a tener en cuenta: no respalda la glicerina."
       },
       "tipo_manual": null
     },
@@ -717,9 +717,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: urea al 40 %: concentración muy superior a la de un hidratante cosmético."
       },
       "tipo_manual": null
     },
@@ -749,9 +749,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: pies de personas con diabetes: población fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -781,9 +781,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: las dos cremas llevaban urea y no había grupo sin ella: no demuestra su eficacia."
       },
       "tipo_manual": null
     },
@@ -1083,9 +1083,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: dexpantenol al 5 % frente a placebo: cierta protección frente a la irritación; ensayo pequeño (R07)."
       },
       "tipo_manual": null
     },
@@ -1113,9 +1113,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: cuidado de la piel en radioterapia: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -1439,9 +1439,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: crema con glicerina en 26 personas sanas: aumenta el agua de la piel (R14)."
       },
       "tipo_manual": null
     },
@@ -1588,9 +1588,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: dermatitis del pañal: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -1647,9 +1647,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: efecto distinto según la crema: no permite atribuirlo a la urea."
       },
       "tipo_manual": null
     },
@@ -1887,9 +1887,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: asiaticósido en arrugas: no trata de calmar rojeces (R13)."
       },
       "tipo_manual": null
     },
@@ -1946,9 +1946,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: vitamina C con madecasósido en fotoenvejecimiento: no trata de calmar rojeces (R13)."
       },
       "tipo_manual": null
     },
@@ -2241,9 +2241,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: hidratante con urea: retrasa las recaídas del eccema frente a no tratar (R05)."
       },
       "tipo_manual": null
     },
@@ -2331,9 +2331,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: dexpantenol tras irritar la piel: repara antes la barrera y reduce la rojez (R07, R13)."
       },
       "tipo_manual": null
     },
@@ -2568,9 +2568,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: estudia el fullereno; el escualano solo es el disolvente."
       },
       "tipo_manual": null
     },
@@ -2749,9 +2749,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: piel seca en psoriasis con fototerapia: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -2926,9 +2926,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: hidratantes corporales con niacinamida y glicerina: mejoran la sequedad y la barrera; no separa los dos ingredientes (R05, R14)."
       },
       "tipo_manual": null
     },
@@ -3044,9 +3044,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: expresión de genes en heridas: investigación básica."
       },
       "tipo_manual": null
     },
@@ -3106,9 +3106,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: pies de personas con diabetes: población fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -3168,9 +3168,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: cuidado de la piel en radioterapia: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -3737,9 +3737,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: pies de personas con diabetes: población fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -3918,9 +3918,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: revisión sistemática de hidratantes: urea y glicerina, las mejor documentadas; los estudios de glicerina tienen más riesgo de sesgo (R05)."
       },
       "tipo_manual": null
     },
@@ -4324,9 +4324,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: emoliente con pantenol en piel sana: hidrata y repara la barrera (R07)."
       },
       "tipo_manual": null
     },
@@ -4505,9 +4505,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: piel seca de los pies: sin conclusiones sobre ningún ingrediente."
       },
       "tipo_manual": null
     },
@@ -4710,9 +4710,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: dermatitis atópica en bebés y niños pequeños: población fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -4829,9 +4829,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: grietas en pies de personas con diabetes: población fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -4859,9 +4859,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: estudia una crema de vitamina B12; la de glicerina es solo la comparación."
       },
       "tipo_manual": null
     },
@@ -6182,9 +6182,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: piel seca de los pies: urea al 25 % sin diferencias con una crema básica."
       },
       "tipo_manual": null
     },
@@ -6240,9 +6240,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: heridas tras láser: contexto de consulta."
       },
       "tipo_manual": null
     },
@@ -7011,9 +7011,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: mayores en hospitales y residencias: evidencia de baja calidad y no trata de la urea en concreto."
       },
       "tipo_manual": null
     },
@@ -7284,9 +7284,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: cremas de plantas durante la radioterapia: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -7371,9 +7371,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: cirugía de las muelas del juicio: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -7609,9 +7609,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: centella en arrugas (cinco ensayos pequeños, con mejoría): la app la recomienda para calmar rojeces, no para arrugas."
       },
       "tipo_manual": null
     },
@@ -7847,9 +7847,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: dermatitis atópica infantil: población fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -7934,9 +7934,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: sérum combinado en marcas de acné: no trata de calmar la piel ni separa el pantenol."
       },
       "tipo_manual": null
     },
@@ -8051,9 +8051,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: crema con centella en manos secas: mejora la hidratación, sin diferencias con ceramidas; 30 personas (R13)."
       },
       "tipo_manual": null
     },
@@ -8695,9 +8695,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: crema con urea y glicerina: refuerza la barrera y protege de la irritación, más que la de glicerina sola (R05)."
       },
       "tipo_manual": null
     },
@@ -10838,9 +10838,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: mascarilla con centella en rosácea, junto con antibiótico oral: menos rojez y sequedad; ensayo pequeño (R13)."
       },
       "tipo_manual": null
     },
@@ -11254,9 +11254,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: cosmecéuticos en fotoenvejecimiento: no trata de calmar rojeces (R13)."
       },
       "tipo_manual": null
     },
@@ -11373,9 +11373,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: cosméticos con células de cuatro plantas en la menopausia: no separa la centella ni trata de rojeces."
       },
       "tipo_manual": null
     },
@@ -11668,9 +11668,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: después de terapia fotodinámica por queratosis actínica: contexto de consulta."
       },
       "tipo_manual": null
     },
@@ -11905,9 +11905,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: suplemento oral tras cirugía de cáncer de piel: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -11935,9 +11935,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: dermatitis atópica: la urea es solo la comparación y sale peor que la otra crema."
       },
       "tipo_manual": null
     },
@@ -12141,9 +12141,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: fragilidad de la piel en mayores, con ácido mandélico: no trata de calmar rojeces (R13)."
       },
       "tipo_manual": null
     },
@@ -12332,9 +12332,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: heridas tras crioterapia: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -12509,9 +12509,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: mascarilla para después del láser: contexto de consulta."
       },
       "tipo_manual": null
     },
@@ -13339,9 +13339,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: labios tras cirugía de amígdalas en niños: fuera del alcance."
       },
       "tipo_manual": null
     },
@@ -13602,9 +13602,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: cuidado después del láser: contexto de consulta."
       },
       "tipo_manual": null
     },
@@ -13632,9 +13632,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: piel madura del cuerpo, con ácido mandélico: no trata de calmar rojeces (R13)."
       },
       "tipo_manual": null
     },
@@ -13662,9 +13662,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "aceptado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: crema con centella, ceramida y pantenol en rosácea, junto con antibiótico oral: menos rojez; no separa lo que aporta cada ingrediente (R13)."
       },
       "tipo_manual": null
     },
@@ -13692,9 +13692,9 @@
       "encontrado": "2026-12-22",
       "comprobado": "2026-12-22",
       "revision": {
-        "estado": "pendiente",
-        "fecha": null,
-        "nota": ""
+        "estado": "descartado",
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: moratones en piel madura, con ácido mandélico: fuera del alcance."
       },
       "tipo_manual": null
     },

@@ -39,6 +39,23 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-22"
   },
   {
+    "pmid": "10965426",
+    "cita": "Gehring W et al. Effect of topically applied dexpanthenol on epidermal barrier function and stratum corneum hydration. Results of a human in vivo study. Arzneimittelforschung. 2000.",
+    "doi": "10.1055/s-0031-1300268",
+    "anio": 2000,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [
+      "pantenol"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
     "pmid": "12100180",
     "cita": "Hakozaki T et al. The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer. Br J Dermatol. 2002.",
     "doi": "10.1046/j.1365-2133.2002.04834.x",
@@ -106,6 +123,40 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-22"
+  },
+  {
+    "pmid": "14641355",
+    "cita": "Biro K et al. Efficacy of dexpanthenol in skin protection against irritation: a double-blind, placebo-controlled study. Contact Dermatitis. 2003.",
+    "doi": "10.1111/j.0105-1873.2003.00184.x",
+    "anio": 2003,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [
+      "pantenol"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
+    "pmid": "16679823",
+    "cita": "Chrit L et al. An in vivo randomized study of human skin moisturization by a new confocal Raman fiber-optic microprobe: assessment of a glycerol-based hydration cream. Skin Pharmacol Physiol. 2006.",
+    "doi": "10.1159/000093116",
+    "anio": 2006,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "glicerina"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
   {
@@ -230,6 +281,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-22"
   },
   {
+    "pmid": "19508310",
+    "cita": "Wirén K et al. Treatment with a barrier-strengthening moisturizing cream delays relapse of atopic dermatitis: a prospective and randomized controlled clinical trial. J Eur Acad Dermatol Venereol. 2009.",
+    "doi": "10.1111/j.1468-3083.2009.03303.x",
+    "anio": 2009,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05"
+    ],
+    "ingredientes": [
+      "urea"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
     "pmid": "19657604",
     "cita": "Pavicic T et al. [Evidence-based cosmetics: concepts and applications in photoaging of the skin and xerosis]. Wien Klin Wochenschr. 2009.",
     "doi": "10.1007/s00508-009-1204-9",
@@ -241,6 +308,23 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "urea"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
+    "pmid": "19753737",
+    "cita": "Proksch E et al. Dexpanthenol enhances skin barrier repair and reduces inflammation after sodium lauryl sulphate-induced irritation. J Dermatolog Treat. 2002.",
+    "doi": "10.1080/09546630212345674",
+    "anio": 2002,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [
+      "pantenol"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -328,6 +412,23 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-hialuronico"
     ],
     "revisado": "2026-12-21",
+    "comprobado": "2026-12-22"
+  },
+  {
+    "pmid": "22206073",
+    "cita": "Christman JC et al. Two randomized, controlled, comparative studies of the stratum corneum integrity benefits of two cosmetic niacinamide/glycerin body moisturizers vs. conventional body moisturizers. J Drugs Dermatol. 2012.",
+    "doi": null,
+    "anio": 2012,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "glicerina"
+    ],
+    "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
   {
@@ -482,6 +583,23 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-22"
   },
   {
+    "pmid": "26267423",
+    "cita": "Lindh JD et al. Clinical Effectiveness of Moisturizers in Atopic Dermatitis and Related Disorders: A Systematic Review. Am J Clin Dermatol. 2015.",
+    "doi": "10.1007/s40257-015-0146-4",
+    "anio": 2015,
+    "tipo": "revision-sistematica",
+    "nivel": "alta",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "glicerina"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
     "pmid": "26347269",
     "cita": "Arif T. Salicylic acid as a peeling agent: a comprehensive review. Clin Cosmet Investig Dermatol. 2015.",
     "doi": "10.2147/CCID.S84765",
@@ -553,6 +671,23 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
+    "pmid": "27425824",
+    "cita": "Stettler H et al. A new topical panthenol-containing emollient: Results from two randomized controlled studies assessing its skin moisturization and barrier restoration potential, and the effect on skin microflora. J Dermatolog Treat. 2017.",
+    "doi": "10.1080/09546634.2016.1214235",
+    "anio": 2017,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [
+      "pantenol"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -1478,6 +1613,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-22"
   },
   {
+    "pmid": "34214362",
+    "cita": "Anggraeni S et al. Role of Centella asiatica and ceramide in skin barrier improvement: a double blind clinical trial of Indonesian batik workers. J Basic Clin Physiol Pharmacol. 2021.",
+    "doi": "10.1515/jbcpp-2020-0510",
+    "anio": 2021,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R13"
+    ],
+    "ingredientes": [
+      "centella"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
     "pmid": "34379039",
     "cita": "Fallah H et al. Isotretinoin for acne vulgaris - an update on adverse effects and laboratory monitoring. J Dermatolog Treat. 2022.",
     "doi": "10.1080/09546634.2021.1967269",
@@ -1686,6 +1837,24 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "filtros-solares"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
+    "pmid": "35167133",
+    "cita": "Danby SG et al. Different types of emollient cream exhibit diverse physiological effects on the skin barrier in adults with atopic dermatitis. Clin Exp Dermatol. 2022.",
+    "doi": "10.1111/ced.15141",
+    "anio": 2022,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "glicerina",
+      "urea"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2447,6 +2616,22 @@ export const ESTUDIOS: readonly Estudio[] = [
     "comprobado": "2026-12-22"
   },
   {
+    "pmid": "38831627",
+    "cita": "Wang L et al. A two-center randomized controlled trial of a repairing mask as an adjunctive treatment for mild to moderate rosacea. J Cosmet Dermatol. 2024.",
+    "doi": "10.1111/jocd.16413",
+    "anio": 2024,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R13"
+    ],
+    "ingredientes": [
+      "centella"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
     "pmid": "38853652",
     "cita": "Goh CL et al. Challenges and real-world solutions for adoption of holistic skincare routine (cleansing, treatment, moisturization, and photoprotection) in acne, rosacea, atopic dermatitis, and sensitive skin: An expert consensus. J Cosmet Dermatol. 2024.",
     "doi": "10.1111/jocd.16396",
@@ -3204,6 +3389,24 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "acido-azelaico"
+    ],
+    "revisado": "2026-12-22",
+    "comprobado": "2026-12-22"
+  },
+  {
+    "pmid": "42876425",
+    "cita": "Jiang X et al. Effectiveness and Safety of a Moisturizer Containing Centella Asiatica Extract, Ceramide NP, and Panthenol for Erythema and Skin Barrier in Erythematotelangiectatic Rosacea: A Randomized Controlled Trial Study. Skin Res Technol. 2026.",
+    "doi": "10.1111/srt.70396",
+    "anio": 2026,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [
+      "centella",
+      "pantenol"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
