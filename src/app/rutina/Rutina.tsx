@@ -1,10 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState, useSyncExternalStore } from "react";
+import { addTransitionType, startTransition, useMemo, useState, useSyncExternalStore, ViewTransition } from "react";
 import { GuardarRutina } from "@/components/rutina/GuardarRutina";
 import { PasoCard } from "@/components/rutina/PasoCard";
-import { ETIQUETA_MOMENTO, formatearEuros } from "@/lib/dominio/etiquetas";
+import { ETIQUETA_EDAD, ETIQUETA_MOMENTO, INFO_TIPO_PIEL, formatearEuros } from "@/lib/dominio/etiquetas";
 import type { Perfil } from "@/lib/dominio/perfil";
 import type { Producto } from "@/lib/dominio/producto";
 import type { Regla } from "@/lib/dominio/regla";
@@ -17,6 +17,46 @@ import { OPCIONES_PRESUPUESTO } from "@/lib/presupuestos";
 
 const REGLAS_POR_ID: ReadonlyMap<string, Regla> = new Map(REGLAS.map((r) => [r.id, r]));
 const MOMENTOS: readonly Momento[] = ["manana", "noche"];
+const TRANSICION_PAGINA = { adelante: "adelante", atras: "atras", default: "none" } as const;
+
+/** Interruptor mañana/noche: una pastilla que se desliza con un sol o una luna. */
+function SelectorMomento({ momento, onCambiar }: { momento: Momento; onCambiar: (m: Momento) => void }) {
+  const noche = momento === "noche";
+  return (
+    <div role="tablist" aria-label="Momento del día" className="cristal relative grid w-full max-w-sm grid-cols-2 rounded-full p-1.5">
+      <span
+        aria-hidden
+        className={`absolute top-1.5 bottom-1.5 left-1.5 w-[calc(50%-0.375rem)] rounded-full transition-all duration-500 ease-[cubic-bezier(0.2,0.8,0.2,1)] ${
+          noche
+            ? "translate-x-full bg-[linear-gradient(135deg,#312e81,#6d28d9)] shadow-[0_8px_24px_-6px_rgb(76_29_149/0.7)]"
+            : "bg-[linear-gradient(135deg,#fbbf24,#f472b6)] shadow-[0_8px_24px_-6px_rgb(244_114_182/0.7)]"
+        }`}
+      />
+      {MOMENTOS.map((m) => {
+        const activo = m === momento;
+        return (
+          <button
+            key={m}
+            type="button"
+            role="tab"
+            id={`pestana-${m}`}
+            aria-selected={activo}
+            aria-controls="panel-momento"
+            onClick={() => onCambiar(m)}
+            className={`relative z-10 flex items-center justify-center gap-2 rounded-full py-2.5 font-display font-semibold transition-colors duration-300 focus-visible:ring-2 focus-visible:ring-acento focus-visible:outline-none ${
+              activo ? "text-white" : "text-tinta-suave hover:text-tinta"
+            }`}
+          >
+            <span aria-hidden className={`inline-block transition-transform duration-700 ${activo ? "scale-125 rotate-[360deg]" : ""}`}>
+              {m === "manana" ? "☀️" : "🌙"}
+            </span>
+            {ETIQUETA_MOMENTO[m]}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
 
 function elegidoPara(item: PasoConProductos, elecciones: Readonly<Record<string, string>>): OpcionProducto | null {
   const id = elecciones[item.paso.id];
@@ -30,12 +70,15 @@ export function Rutina({ productos }: { productos: readonly Producto[] }) {
 
   if (!perfil) {
     return (
-      <div className="mx-auto max-w-xl px-4 py-20 text-center">
-        <h1 className="text-2xl font-semibold">Aún no tenemos tu perfil</h1>
-        <p className="mt-2 text-stone-600">Responde el cuestionario para ver tu rutina.</p>
-        <Link href="/cuestionario" className="mt-6 inline-block rounded-full bg-rose-600 px-6 py-3 font-medium text-white">
-          Empezar el cuestionario
-        </Link>
+      <div className="mx-auto max-w-xl px-4 py-24">
+        <div className="cristal animate-aparecer rounded-[2rem] p-10 text-center">
+          <span aria-hidden className="mx-auto block h-16 w-16 animate-girar-lento rounded-full bg-[conic-gradient(from_0deg,var(--color-holo-rosa),var(--color-holo-lila),var(--color-holo-cielo),var(--color-holo-menta),var(--color-holo-rosa))] blur-[2px]" />
+          <h1 className="mt-6 font-display text-2xl font-semibold">Aún no tenemos tu perfil</h1>
+          <p className="mt-2 text-tinta-suave">Responde el cuestionario para ver tu rutina.</p>
+          <Link href="/cuestionario" transitionTypes={["adelante"]} className="boton-holo mt-6 inline-block rounded-full px-6 py-3">
+            Empezar el cuestionario
+          </Link>
+        </div>
       </div>
     );
   }
@@ -47,6 +90,15 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
   const rutina = useMemo(() => generarRutina(perfil, productos), [perfil, productos]);
   const [elecciones, setElecciones] = useState<Record<string, string>>({});
   const [presupuestoLibre, setPresupuestoLibre] = useState("");
+  const [momento, setMomento] = useState<Momento>("manana");
+
+  const cambiarMomento = (m: Momento) => {
+    if (m === momento) return;
+    startTransition(() => {
+      addTransitionType(m === "noche" ? "adelante" : "atras");
+      setMomento(m);
+    });
+  };
 
   const cambiarPresupuesto = (presupuestoMaximo: number | null) => guardarPerfil({ ...perfil, presupuestoMaximo });
 
@@ -60,121 +112,183 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
 
   const avisos = [...rutina.avisos].sort((a, b) => (a.nivel === b.nivel ? 0 : a.nivel === "importante" ? -1 : 1));
 
-  return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <h1 className="text-3xl font-semibold tracking-tight">Tu rutina</h1>
-          <p className="mt-1 text-stone-600">Basada en tus respuestas. Toca «¿Por qué?» en cada paso para ver la explicación.</p>
-        </div>
-        <Link href="/cuestionario" className="text-sm text-rose-700 underline">
-          Cambiar mis respuestas
-        </Link>
-      </div>
+  const porcentajeGastado = presupuesto ? Math.min(100, (total / presupuesto) * 100) : 100;
+  const pasosMomento = pasosDelMomento(rutina, momento);
 
-      {/* Filtro de presupuesto */}
-      <section className="mt-6 rounded-2xl border border-stone-200 bg-white p-4 sm:p-5" aria-labelledby="titulo-presupuesto">
-        <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 id="titulo-presupuesto" className="font-semibold">
-            ¿Cuánto quieres gastar?
-          </h2>
-          <p className={`text-sm ${pasado ? "font-medium text-amber-700" : "text-stone-600"}`}>
-            Total de la rutina: <span className="text-lg font-semibold text-stone-900">≈ {formatearEuros(total)}</span>
-            {presupuesto !== null && <> de {formatearEuros(presupuesto)}</>}
-          </p>
+  return (
+    <ViewTransition enter={TRANSICION_PAGINA} exit={TRANSICION_PAGINA} default="none">
+      <div className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
+        {/* Cabecera */}
+        <div className="flex animate-aparecer flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="text-xs font-semibold tracking-widest text-acento uppercase">Tu resultado</p>
+            <h1 className="mt-1 font-display text-4xl font-semibold tracking-tight sm:text-5xl">
+              Tu rutina <span className="texto-holo">personalizada</span>
+            </h1>
+            <div className="mt-3 flex flex-wrap gap-2 text-sm">
+              <span className="cristal rounded-full px-3 py-1">Piel {INFO_TIPO_PIEL[perfil.tipoPiel].nombre.toLowerCase()}</span>
+              <span className="cristal rounded-full px-3 py-1">{ETIQUETA_EDAD[perfil.edad]} años</span>
+              <span className="cristal rounded-full px-3 py-1">{rutina.pasos.length} pasos</span>
+            </div>
+          </div>
+          <Link
+            href="/cuestionario"
+            transitionTypes={["atras"]}
+            className="cristal rounded-full px-4 py-2 text-sm font-medium transition hover:-translate-y-0.5 hover:text-acento"
+          >
+            ↺ Cambiar mis respuestas
+          </Link>
         </div>
-        <div className="mt-3 flex flex-wrap gap-2">
-          {OPCIONES_PRESUPUESTO.map((o) => {
-            const activo = presupuesto === o.valor && presupuestoLibre === "";
-            return (
+
+        {/* Filtro de presupuesto */}
+        <section
+          className="cristal mt-8 animate-aparecer rounded-3xl p-5 [animation-delay:80ms] sm:p-6"
+          aria-labelledby="titulo-presupuesto"
+        >
+          <div className="flex flex-wrap items-end justify-between gap-2">
+            <h2 id="titulo-presupuesto" className="font-display font-semibold">
+              ¿Cuánto quieres gastar?
+            </h2>
+            <p className={`text-sm ${pasado ? "font-medium text-amber-700" : "text-tinta-suave"}`}>
+              Total de la rutina:{" "}
+              <span className="font-display text-2xl font-semibold text-tinta">≈ {formatearEuros(total)}</span>
+              {presupuesto !== null && <> de {formatearEuros(presupuesto)}</>}
+            </p>
+          </div>
+          {/* Medidor: cuánto del presupuesto se gasta */}
+          <div
+            className="mt-3 h-2.5 overflow-hidden rounded-full bg-tinta/10"
+            role="meter"
+            aria-label="Parte del presupuesto que se gasta"
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={Math.round(porcentajeGastado)}
+          >
+            <div
+              className={`h-full rounded-full transition-all duration-700 ease-out ${
+                pasado
+                  ? "bg-[linear-gradient(90deg,#f59e0b,#ef4444)]"
+                  : "bg-[linear-gradient(90deg,#ec4899,#8b5cf6,#3b82f6)] shadow-[0_0_14px_rgb(139_92_246/0.6)]"
+              }`}
+              style={{ width: `${porcentajeGastado}%` }}
+            />
+          </div>
+          <div className="mt-4 flex flex-wrap gap-2">
+            {OPCIONES_PRESUPUESTO.map((o) => {
+              const activo = presupuesto === o.valor && presupuestoLibre === "";
+              return (
+                <button
+                  key={o.etiqueta}
+                  type="button"
+                  aria-pressed={activo}
+                  onClick={() => {
+                    setPresupuestoLibre("");
+                    cambiarPresupuesto(o.valor);
+                  }}
+                  className={`rounded-full px-4 py-1.5 text-sm font-medium transition duration-300 ${
+                    activo
+                      ? "boton-holo"
+                      : "border border-white/80 bg-white/60 hover:-translate-y-0.5 hover:bg-white hover:text-acento"
+                  }`}
+                >
+                  {o.etiqueta}
+                </button>
+              );
+            })}
+            <form
+              className="flex items-center gap-1 text-sm"
+              onSubmit={(e) => {
+                e.preventDefault();
+                const n = Number(presupuestoLibre);
+                if (n > 0) cambiarPresupuesto(n);
+              }}
+            >
+              <input
+                type="number"
+                min={1}
+                inputMode="numeric"
+                placeholder="Otra"
+                value={presupuestoLibre}
+                onChange={(e) => setPresupuestoLibre(e.target.value)}
+                className="w-20 rounded-full border border-white/80 bg-white/60 px-3 py-1.5 focus-visible:ring-2 focus-visible:ring-acento focus-visible:outline-none"
+                aria-label="Otra cantidad en euros"
+              />
               <button
-                key={o.etiqueta}
-                type="button"
-                aria-pressed={activo}
-                onClick={() => {
-                  setPresupuestoLibre("");
-                  cambiarPresupuesto(o.valor);
-                }}
-                className={`rounded-full border px-4 py-1.5 text-sm ${
-                  activo ? "border-rose-600 bg-rose-600 text-white" : "border-stone-300 bg-white hover:border-stone-400"
+                type="submit"
+                className="rounded-full border border-white/80 bg-white/60 px-3 py-1.5 font-medium hover:bg-white hover:text-acento"
+              >
+                Aplicar
+              </button>
+            </form>
+          </div>
+          {pasado && (
+            <p className="mt-2 text-sm text-amber-700">
+              Con los productos que has elegido te pasas del presupuesto. Prueba con otras opciones.
+            </p>
+          )}
+          <p className="mt-3 text-xs text-tinta-suave">
+            Es lo que cuesta comprar una vez todos los productos; la mayoría duran entre 1 y 3 meses. Precios orientativos.
+          </p>
+        </section>
+
+        <GuardarRutina
+          rutina={{
+            perfil,
+            pasos: rutina.pasos.map((item) => ({
+              paso: item.paso.id,
+              productoId: elegidoPara(item, elecciones)?.producto.id ?? null,
+            })),
+            totalEuros: total,
+          }}
+        />
+
+        {/* Avisos */}
+        {avisos.length > 0 && (
+          <ul className="mt-6 space-y-3">
+            {avisos.map((a, i) => (
+              <li
+                key={i}
+                className={`cristal flex gap-3 rounded-2xl border-l-4 p-4 text-sm ${
+                  a.nivel === "importante" ? "border-l-amber-400 text-amber-950" : "border-l-sky-400 text-sky-950"
                 }`}
               >
-                {o.etiqueta}
-              </button>
-            );
-          })}
-          <form
-            className="flex items-center gap-1 text-sm"
-            onSubmit={(e) => {
-              e.preventDefault();
-              const n = Number(presupuestoLibre);
-              if (n > 0) cambiarPresupuesto(n);
-            }}
-          >
-            <input
-              type="number"
-              min={1}
-              inputMode="numeric"
-              placeholder="Otra"
-              value={presupuestoLibre}
-              onChange={(e) => setPresupuestoLibre(e.target.value)}
-              className="w-20 rounded-full border border-stone-300 px-3 py-1.5"
-              aria-label="Otra cantidad en euros"
-            />
-            <button type="submit" className="rounded-full border border-stone-300 px-3 py-1.5 hover:border-stone-400">
-              Aplicar
-            </button>
-          </form>
-        </div>
-        {pasado && (
-          <p className="mt-2 text-sm text-amber-700">
-            Con los productos que has elegido te pasas del presupuesto. Prueba con otras opciones.
-          </p>
+                <span aria-hidden className="text-lg leading-none">
+                  {a.nivel === "importante" ? "⚠️" : "💡"}
+                </span>
+                <span>{a.mensaje}</span>
+              </li>
+            ))}
+          </ul>
         )}
-        <p className="mt-2 text-xs text-stone-500">
-          Es lo que cuesta comprar una vez todos los productos; la mayoría duran entre 1 y 3 meses. Precios orientativos.
-        </p>
-      </section>
 
-      <GuardarRutina
-        rutina={{
-          perfil,
-          pasos: rutina.pasos.map((item) => ({
-            paso: item.paso.id,
-            productoId: elegidoPara(item, elecciones)?.producto.id ?? null,
-          })),
-          totalEuros: total,
-        }}
-      />
+        {/* Mañana y noche */}
+        <div className="mt-12 flex flex-col items-center gap-3">
+          <SelectorMomento momento={momento} onCambiar={cambiarMomento} />
+          <p className="text-sm text-tinta-suave">Toca «¿Por qué?» en cada paso para ver la explicación.</p>
+        </div>
 
-      {/* Avisos */}
-      {avisos.length > 0 && (
-        <ul className="mt-6 space-y-2">
-          {avisos.map((a, i) => (
-            <li
-              key={i}
-              className={`rounded-xl p-3 text-sm ${
-                a.nivel === "importante" ? "border border-amber-300 bg-amber-50 text-amber-900" : "bg-sky-50 text-sky-900"
+        <ViewTransition key={momento} enter={TRANSICION_PAGINA} exit={TRANSICION_PAGINA} default="none">
+          <section
+            id="panel-momento"
+            role="tabpanel"
+            aria-labelledby={`pestana-${momento}`}
+            className="relative mx-auto mt-8 max-w-3xl"
+          >
+            {/* Línea de tiempo que une los pasos */}
+            <div
+              aria-hidden
+              className={`absolute top-4 bottom-4 left-[1.1rem] w-0.5 rounded-full sm:left-[1.35rem] ${
+                momento === "manana"
+                  ? "bg-[linear-gradient(180deg,#fbbf24,#f472b6,#a78bfa)]"
+                  : "bg-[linear-gradient(180deg,#6d28d9,#3b82f6,#67d4ff)]"
               }`}
-            >
-              {a.mensaje}
-            </li>
-          ))}
-        </ul>
-      )}
-
-      {/* Mañana y noche */}
-      <div className="mt-8 grid gap-8 lg:grid-cols-2">
-        {MOMENTOS.map((momento) => (
-          <section key={momento} aria-labelledby={`titulo-${momento}`}>
-            <h2 id={`titulo-${momento}`} className="mb-3 text-xl font-semibold">
-              {momento === "manana" ? "☀️" : "🌙"} {ETIQUETA_MOMENTO[momento]}
-            </h2>
-            <ol className="space-y-4">
-              {pasosDelMomento(rutina, momento).map((item, i) => (
+            />
+            <ol className="space-y-5">
+              {pasosMomento.map((item, i) => (
                 <PasoCard
                   key={item.paso.id}
                   numero={i + 1}
+                  momento={momento}
                   item={item}
                   elegido={elegidoPara(item, elecciones)}
                   onElegir={(productoId) => setElecciones((prev) => ({ ...prev, [item.paso.id]: productoId }))}
@@ -184,28 +298,28 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
               ))}
             </ol>
           </section>
-        ))}
-      </div>
+        </ViewTransition>
 
-      {/* Para más adelante */}
-      {rutina.pospuestos.length > 0 && (
-        <section className="mt-10 rounded-2xl border border-dashed border-stone-300 p-5">
-          <h2 className="font-semibold">Para más adelante</h2>
-          <ul className="mt-3 space-y-2 text-sm">
-            {rutina.pospuestos.map(({ paso, motivo }) => (
-              <li key={paso.id}>
-                <span className="font-medium">{paso.titulo}</span>{" "}
-                <span className="text-stone-500">
-                  —{" "}
-                  {motivo === "presupuesto"
-                    ? "no cabe en tu presupuesto actual; súbelo para verlo."
-                    : "añádelo cuando tu piel se haya acostumbrado a lo anterior (2-4 semanas)."}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-    </div>
+        {/* Para más adelante */}
+        {rutina.pospuestos.length > 0 && (
+          <section className="revelar mx-auto mt-12 max-w-3xl rounded-3xl border-2 border-dashed border-acento/25 bg-white/40 p-6 backdrop-blur">
+            <h2 className="font-display font-semibold">🔭 Para más adelante</h2>
+            <ul className="mt-3 space-y-2 text-sm">
+              {rutina.pospuestos.map(({ paso, motivo }) => (
+                <li key={paso.id}>
+                  <span className="font-medium">{paso.titulo}</span>{" "}
+                  <span className="text-tinta-suave">
+                    —{" "}
+                    {motivo === "presupuesto"
+                      ? "no cabe en tu presupuesto actual; súbelo para verlo."
+                      : "añádelo cuando tu piel se haya acostumbrado a lo anterior (2-4 semanas)."}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </div>
+    </ViewTransition>
   );
 }

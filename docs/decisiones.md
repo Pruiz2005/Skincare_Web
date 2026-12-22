@@ -89,6 +89,17 @@ Un comando interactivo en lugar de una página de administración, que exigiría
 ### Ingredientes desde la web oficial de la marca, sin foto
 Decisión de Paloma. Open Beauty Facts no tiene ficha completa de muchos productos baratos que se venden en España (The Ordinary, Garnier, Deliplus…). Si falta, la lista de ingredientes se copia literalmente de la web oficial de la marca en España y se guarda con su dirección y la fecha en `scripts/catalogo/fichas-web.json`; el generador detecta los ingredientes clave igual que con Open Beauty Facts. Esos productos van sin foto, porque las fotos de las marcas no tienen licencia libre: la app muestra un icono de la categoría. Alternativas descartadas: limitarse a Open Beauty Facts (no resolvía el hueco de productos baratos) y copiar listas de webs de terceros como INCIDecoder (no son la fuente original). Más adelante se pueden subir fotos propias a Open Beauty Facts. El código de barras pasa a ser opcional, porque las webs de las marcas no siempre lo muestran.
 
+## 2026-12-22 · Rediseño visual
+
+### Estilo holográfico claro
+Decisión de Paloma: fondo claro con degradados iridiscentes (rosa, lila, celeste, menta), superficies de cristal esmerilado y brillos suaves, con la tipografía Sora en los títulos. Alternativas descartadas: oscuro neón (más llamativo, pero transmite menos calma y cuesta más mantener la legibilidad), claro y oscuro a la vez (casi el doble de trabajo) y minimalista de laboratorio (serio, menos llamativo).
+
+### Animaciones sin librería
+CSS y el componente `<ViewTransition>` de React 19.3 (ya incluido) para deslizar las preguntas del cuestionario, cambiar de mañana a noche y pasar de una página a otra; las apariciones al hacer scroll usan animaciones de CSS ligadas al scroll. Alternativa descartada: Motion (antes framer-motion), más cómoda para animaciones complejas pero con unos 35 KB más y una dependencia que no hace falta. En navegadores sin soporte todo funciona igual, sin animar. Con «reducir movimiento» activado en el dispositivo, las animaciones se apagan.
+
+### La rutina se ve por momentos
+Un interruptor mañana/noche muestra un momento cada vez, como una línea de tiempo, en lugar de las dos columnas de antes: en el móvil ya se veían una debajo de otra y así cada rutina se lee como una secuencia.
+
 ## Pendiente
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
 - Catálogo: hacer fotos propias de los productos sin foto (ingredientes tomados de la web de la marca) y subirlas a Open Beauty Facts.

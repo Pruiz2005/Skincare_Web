@@ -84,16 +84,16 @@ export function GuardarRutina({ rutina }: { rutina: RutinaParaGuardar }) {
     }
   }
 
-  const boton = "rounded-full bg-rose-600 px-5 py-2 text-sm font-medium text-white hover:bg-rose-700 disabled:opacity-60";
+  const boton = "boton-holo rounded-full px-5 py-2 text-sm";
 
   return (
-    <section className="mt-6 rounded-2xl border border-stone-200 bg-white p-4 sm:p-5" aria-labelledby="titulo-guardar">
+    <section className="cristal mt-6 animate-aparecer rounded-3xl p-5 [animation-delay:160ms] sm:p-6" aria-labelledby="titulo-guardar">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 id="titulo-guardar" className="font-semibold">
-            Guarda tu rutina
+          <h2 id="titulo-guardar" className="font-display font-semibold">
+            💾 Guarda tu rutina
           </h2>
-          <p className="text-sm text-stone-600">
+          <p className="text-sm text-tinta-suave">
             {sesion
               ? `Has entrado como ${sesion.user.email ?? "usuario"}.`
               : "Para guardarla necesitas una cuenta. Te enviamos un enlace al correo, sin contraseña."}
@@ -107,7 +107,7 @@ export function GuardarRutina({ rutina }: { rutina: RutinaParaGuardar }) {
               </button>
               <button
                 type="button"
-                className="text-sm text-stone-600 underline"
+                className="text-sm text-tinta-suave underline hover:text-acento"
                 onClick={() => {
                   void cliente.auth.signOut();
                   setEstado({ tipo: "inicio" });
@@ -140,7 +140,7 @@ export function GuardarRutina({ rutina }: { rutina: RutinaParaGuardar }) {
             placeholder="tu@correo.com"
             value={correo}
             onChange={(e) => setCorreo(e.target.value)}
-            className="min-w-0 flex-1 rounded-full border border-stone-300 px-4 py-2 text-sm"
+            className="min-w-0 flex-1 rounded-full border border-white/80 bg-white/70 px-4 py-2 text-sm focus-visible:ring-2 focus-visible:ring-acento focus-visible:outline-none"
           />
           <button type="submit" className={boton} disabled={estado.tipo === "enviando"}>
             {estado.tipo === "enviando" ? "Enviando…" : "Enviarme el enlace"}

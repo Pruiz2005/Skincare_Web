@@ -24,14 +24,14 @@ export function FotoProducto({ producto, tamano }: { producto: Producto; tamano:
         role="img"
         aria-label="Foto no disponible"
         title="Foto no disponible"
-        className="flex shrink-0 flex-col items-center justify-center gap-1 rounded-lg bg-stone-100 text-center"
+        className="flex shrink-0 flex-col items-center justify-center gap-1 rounded-2xl bg-[linear-gradient(135deg,rgb(255_126_182/0.18),rgb(167_139_250/0.18),rgb(103_212_255/0.18))] text-center ring-1 ring-white/80"
         style={{ width: tamano, height: tamano }}
       >
         <span aria-hidden style={{ fontSize: conTexto ? tamano / 3.5 : tamano / 2.5 }}>
           {ICONO_CATEGORIA[producto.categoria]}
         </span>
         {conTexto && (
-          <span aria-hidden className="px-1 text-[11px] leading-tight text-stone-500">
+          <span aria-hidden className="px-1 text-[11px] leading-tight text-tinta-suave">
             Foto no disponible
           </span>
         )}
@@ -44,7 +44,7 @@ export function FotoProducto({ producto, tamano }: { producto: Producto; tamano:
       alt={`${producto.marca} ${producto.nombre}`}
       width={tamano}
       height={tamano}
-      className="rounded-lg bg-white object-contain"
+      className="rounded-2xl bg-white object-contain p-1 ring-1 ring-white/80"
       style={{ width: tamano, height: tamano }}
     />
   );
