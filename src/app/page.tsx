@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ViewTransition } from "react";
 import { Contador } from "@/components/Contador";
 import { DiaYNoche } from "@/components/DiaYNoche";
+import { MotorScroll } from "@/components/MotorScroll";
 import { EscenaProductos } from "@/components/EscenaProductos";
 import { ESTUDIOS } from "@/data/evidencia";
 import { PRODUCTOS } from "@/data/productos";
@@ -128,6 +129,7 @@ export default function Inicio() {
 
       </div>
 
+      <MotorScroll />
       <DiaYNoche />
 
       <div className="mx-auto max-w-5xl px-4 pt-24">

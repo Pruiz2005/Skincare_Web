@@ -33,8 +33,8 @@ const MOMENTOS: readonly Momento[] = [
 
 /**
  * Escena fija de la portada: al bajar, el sol se pone, sale la luna y los
- * productos de la mañana dejan paso a los de la noche. La animación va ligada
- * al scroll (globals.css); sin soporte o con movimiento reducido, los dos
+ * productos de la mañana dejan paso a los de la noche. La animación avanza
+ * con el scroll (MotorScroll y globals.css); con movimiento reducido, los dos
  * momentos se ven uno debajo del otro.
  */
 export function DiaYNoche() {
