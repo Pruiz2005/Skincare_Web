@@ -44,7 +44,9 @@ def comando_resumir(_args: argparse.Namespace) -> int:
     except (ErrorDatos, ErrorCatalogo) as e:
         print(e, file=sys.stderr)
         return 2
-    ARCHIVO_JSON.write_text(texto_json(a_json(resumen, datetime.date.today().isoformat())), encoding="utf-8")
+    ARCHIVO_JSON.write_text(
+        texto_json(a_json(resumen, datetime.date.today().isoformat())), encoding="utf-8", newline="\n"
+    )
     print(f"Reseñas leídas: {resumen.resenas_leidas} (descartadas por no válidas: {descartes.resenas}).")
     print(f"Productos descartados por datos no válidos: {descartes.productos}.")
     g = resumen.general
@@ -68,7 +70,7 @@ def comando_exportar(args: argparse.Namespace) -> int:
             return 1
         print("Al día.")
         return 0
-    ARCHIVO_TS.write_text(nuevo, encoding="utf-8")
+    ARCHIVO_TS.write_text(nuevo, encoding="utf-8", newline="\n")
     print(f"Generado {ARCHIVO_TS}.")
     return 0
 
