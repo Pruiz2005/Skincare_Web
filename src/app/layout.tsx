@@ -31,8 +31,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="es" className={`${geistSans.variable} ${geistMono.variable} ${sora.variable} h-full antialiased`}>
       <body className="relative flex min-h-full flex-col font-sans">
         <FondoAurora />
-        <header className="sticky top-0 z-50 px-3 pt-3" style={{ viewTransitionName: "cabecera" }}>
-          <div className="cristal mx-auto flex max-w-5xl items-center justify-between rounded-full py-2 pr-2 pl-5">
+        <header className="cabecera sticky top-0 z-50" style={{ viewTransitionName: "cabecera" }}>
+          <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
             <Link href="/" transitionTypes={["atras"]} className="group flex items-center gap-2 font-display font-semibold tracking-tight">
               <span
                 aria-hidden

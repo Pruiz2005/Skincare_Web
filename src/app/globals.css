@@ -151,6 +151,36 @@ body {
   }
 }
 
+/* Cabecera opaca: lo que pasa por debajo al hacer scroll no se transparenta.
+   Al bajar aparece una línea iridiscente y una sombra suave. */
+@utility cabecera {
+  background-color: rgb(251 249 255);
+  &::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 2px;
+    background-image: var(--degradado-holo);
+    background-size: 300% 100%;
+    box-shadow: 0 6px 20px rgb(124 58 237 / 0.18);
+    animation: var(--animate-holo);
+  }
+  @supports (animation-timeline: scroll()) {
+    &::after {
+      animation:
+        var(--animate-holo),
+        linea-al-bajar linear both;
+      animation-timeline: auto, scroll();
+      animation-range: normal, 0 80px;
+    }
+  }
+}
+
+@keyframes linea-al-bajar {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
 /* ───────────── Transiciones entre pantallas y preguntas ───────────── */
 
 ::view-transition {
