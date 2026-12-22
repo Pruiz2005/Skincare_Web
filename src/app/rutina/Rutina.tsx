@@ -293,6 +293,7 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
                   elegido={elegidoPara(item, elecciones)}
                   onElegir={(productoId) => setElecciones((prev) => ({ ...prev, [item.paso.id]: productoId }))}
                   reglas={REGLAS_POR_ID}
+                  tipoPiel={perfil.tipoPiel}
                   repetido={momento === "noche" && item.paso.momentos.includes("manana")}
                 />
               ))}

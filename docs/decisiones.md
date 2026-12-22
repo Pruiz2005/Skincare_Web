@@ -100,12 +100,30 @@ CSS y el componente `<ViewTransition>` de React 19.3 (ya incluido) para deslizar
 ### La rutina se ve por momentos
 Un interruptor mañana/noche muestra un momento cada vez, como una línea de tiempo, en lugar de las dos columnas de antes: en el móvil ya se veían una debajo de otra y así cada rutina se lee como una secuencia.
 
+## 2026-12-22 · Opiniones de clientes
+
+### Opiniones aparte de la evidencia
+Decisión de Paloma: la app muestra lo que opinan quienes han usado los productos, a partir de su trabajo anterior con reseñas de Sephora ([Pruiz2005/Sephora](https://github.com/Pruiz2005/Sephora)). Las opiniones no son evidencia científica (quien escribe suele estar muy contento o muy enfadado, algunas reseñas vienen de productos regalados, son de EE. UU. y de 2008 a 2023), así que se muestran en un bloque propio, después de los estudios, con ese aviso, y no intervienen en el motor de reglas.
+
+### Solo cifras, nunca textos
+Datos: «Sephora Products and Skincare Reviews» (Nady Inky, Kaggle, CC BY 4.0), en la versión de unas 285 000 reseñas que usó Paloma. Los CSV se guardan fuera de git (`pipeline/datos-externos/`). Solo se guardan cifras agregadas (reseñas, nota media, % que lo recomienda y desglose por tipo de piel): los textos de las reseñas son de quienes las escribieron. Se cita la fuente en cada bloque y en el pie.
+
+### Por ingrediente: solo productos que lo destacan
+Un producto de Sephora cuenta para un ingrediente si Sephora lo destaca como ingrediente clave o si va en su nombre, no por aparecer en cualquier punto de la lista INCI (muchos llevan trazas de ácido hialurónico o vitamina C). Solo cuidado facial; el tamaño «Mini» y el normal son el mismo producto y sus reseñas, repetidas, cuentan una vez. Mínimos: 3 productos y 200 reseñas por ingrediente, 50 por producto o por tipo de piel. Alternativa descartada: clasificar el texto con un modelo (como en el trabajo original), que añade dependencias y no mejora una cifra que ya da cada reseña (si lo recomienda).
+
+### Comparar con la media
+En Sephora se recomienda casi todo (el 85 % de media), así que cada cifra se compara con la media del cuidado facial y una diferencia de menos de 3 puntos se presenta como «como la media». Así un 84 % no parece un éxito especial.
+
+### Por producto: correspondencias a mano
+Las cifras de un producto del catálogo solo aparecen si está en `pipeline/datos/opiniones-catalogo.json`, revisado a mano. De momento ninguno: los datos son de marcas de gama media y alta, y el catálogo de farmacia y supermercado; solo coincide la marca The Ordinary, con productos distintos.
+
 ## Pendiente
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
 - Catálogo: hacer fotos propias de los productos sin foto (ingredientes tomados de la web de la marca) y subirlas a Open Beauty Facts.
 - Catálogo: Open Beauty Facts tiene una ficha de La Roche-Posay Effaclar Gel Limpiador con datos contradictorios (otra marca, dos listas INCI distintas). No se usa hasta que esté corregida.
 - Volver a aplicar `supabase/semilla/productos.sql` en el SQL Editor cada vez que cambie el catálogo.
 - Revisar con regularidad las fórmulas, que las marcas cambian.
+- Opiniones: añadir al catálogo productos con muchas reseñas en Sephora que también se vendan en España (con su comprobación de ingredientes) y enlazarlos en `pipeline/datos/opiniones-catalogo.json`.
 - Fase 2: mostrar las rutinas guardadas y cargar el perfil de la cuenta al entrar desde otro dispositivo (volviendo a preguntar embarazo e isotretinoína, que no están en el servidor).
 - Fase 3: revisados todos los candidatos de nivel alto (2026-12-21). Quedan unas 230 revisiones narrativas (nivel moderado) por revisar. Las 15 referencias de la Fase 1 se aceptaron al migrarlas, sin revisión de Paloma.
 - Fase 3: PMID 16243460 aplazado: el retinol en crema apenas pasa a la sangre. Decidir si la explicación de R18 (sin retinoides en el embarazo) menciona este matiz; la regla se mantiene por precaución.

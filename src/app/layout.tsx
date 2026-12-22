@@ -65,6 +65,19 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               (imágenes CC BY-SA 3.0, datos ODbL) o, si no tiene la ficha completa, la web oficial de la marca. No
               tenemos relación comercial con ninguna marca.
             </p>
+            <p>
+              Opiniones de clientes:{" "}
+              <a
+                className="underline hover:text-acento"
+                href="https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Sephora Products and Skincare Reviews
+              </a>{" "}
+              (Nady Inky, Kaggle, CC BY 4.0), reseñas de Sephora EE. UU. resumidas en cifras. No son evidencia
+              científica.
+            </p>
           </div>
         </footer>
       </body>

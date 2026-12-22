@@ -11,7 +11,9 @@ import {
 } from "@/lib/dominio/etiquetas";
 import type { Regla } from "@/lib/dominio/regla";
 import type { Momento, OpcionProducto, PasoConProductos } from "@/lib/dominio/rutina";
+import type { TipoPiel } from "@/lib/dominio/perfil";
 import { FotoProducto } from "./FotoProducto";
+import { OpinionesClientes, ValoracionProducto } from "./OpinionesClientes";
 
 interface Props {
   numero: number;
@@ -20,6 +22,8 @@ interface Props {
   elegido: OpcionProducto | null;
   onElegir: (productoId: string) => void;
   reglas: ReadonlyMap<string, Regla>;
+  /** Para dar la opinión de quienes tienen el mismo tipo de piel. */
+  tipoPiel: TipoPiel;
 }
 
 /** Nombre legible de la fuente de los ingredientes: Open Beauty Facts o la web de la marca. */
@@ -61,7 +65,16 @@ function PasoRepetido({ numero, momento, item, elegido }: Pick<Props, "numero" |
   );
 }
 
-export function PasoCard({ numero, momento, item, elegido, onElegir, reglas, repetido = false }: Props & { repetido?: boolean }) {
+export function PasoCard({
+  numero,
+  momento,
+  item,
+  elegido,
+  onElegir,
+  reglas,
+  tipoPiel,
+  repetido = false,
+}: Props & { repetido?: boolean }) {
   if (repetido) return <PasoRepetido numero={numero} momento={momento} item={item} elegido={elegido} />;
   const { paso } = item;
   const opciones = [item.recomendado, ...item.alternativas].filter((o): o is OpcionProducto => o !== null);
@@ -101,6 +114,7 @@ export function PasoCard({ numero, momento, item, elegido, onElegir, reglas, rep
                 {elegido.producto.sinFragancia && (
                   <span className="rounded-full bg-emerald-100/80 px-2 py-0.5 text-xs font-medium text-emerald-800">Sin perfume</span>
                 )}
+                <ValoracionProducto producto={elegido.producto} />
               </p>
             </div>
           </div>
@@ -199,6 +213,9 @@ export function PasoCard({ numero, momento, item, elegido, onElegir, reglas, rep
                 )}
               </div>
             ))}
+            {elegido && (
+              <OpinionesClientes producto={elegido.producto} ingredientes={elegido.coincidencias} tipoPiel={tipoPiel} />
+            )}
             {elegido && (
               <p className="text-xs text-tinta-suave">
                 Ingredientes comprobados en{" "}
