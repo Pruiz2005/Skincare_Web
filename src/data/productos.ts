@@ -1098,6 +1098,70 @@ export const PRODUCTOS: readonly Producto[] = [
     }
   },
   {
+    "id": "clinique-dramatically-different-gel",
+    "marca": "Clinique",
+    "nombre": "Dramatically Different Hidratante en Gel",
+    "categoria": "hidratante",
+    "descripcion": "Gel ligero sin aceites que hidrata la piel mixta o grasa; sin perfume.",
+    "tiposPiel": [
+      "mixta",
+      "grasa",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 47,
+      "tipo": "estimado",
+      "fecha": "2026-12-21"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.clinique.es/product/dramatically-different-hidratante-en-gel",
+      "codigoBarras": null,
+      "comprobado": "2026-12-22"
+    }
+  },
+  {
+    "id": "clinique-moisture-surge-100h",
+    "marca": "Clinique",
+    "nombre": "Moisture Surge Hidratante 100 horas",
+    "categoria": "hidratante",
+    "descripcion": "Gel-crema muy hidratante con aloe; sin perfume.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "mixta",
+      "grasa",
+      "sensible"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 31,
+      "tipo": "estimado",
+      "fecha": "2026-12-21"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.clinique.es/product/moisture-surge-hidratante-autorrestaurador-de-100-horas",
+      "codigoBarras": null,
+      "comprobado": "2026-12-22"
+    }
+  },
+  {
     "id": "vichy-mineral-89",
     "marca": "Vichy",
     "nombre": "Minéral 89 Sérum",

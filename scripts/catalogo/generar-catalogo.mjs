@@ -39,6 +39,7 @@ const IGNORAR = {
   "bioderma-atoderm-ultra": ["vitamina-c"], // ascorbyl palmitate (antioxidante de la fórmula)
   "isdin-fotoultra-active-unify": ["vitamina-c"], // ascorbic acid / palmitate al final de la lista
   "the-ordinary-glicolico-7": ["urea"], // minoritario dentro del complejo hidratante
+  "clinique-moisture-surge-100h": ["urea", "vitamina-c"], // hydroxyethyl urea (no es urea) y ascorbyl phosphate al final de la lista
 };
 
 const T = ["seca", "normal", "mixta", "grasa", "sensible"];
@@ -80,6 +81,8 @@ const P = [
   ["3701129805329", "bioderma-atoderm-ultra", "Bioderma", "Atoderm Crema Ultra", "hidratante", "Crema nutritiva para piel muy seca, de cara y cuerpo.", ["seca", "sensible"], 17, ["farmacia", "online"]],
   ["8809686383559", "isntree-hialuronico-crema", "Isntree", "Hyaluronic Acid Moist Cream", "hidratante", "Crema coreana muy hidratante con varios tipos de ácido hialurónico.", ["seca", "normal", "mixta"], 20, ["perfumeria", "online"]],
   ["3337875583589", "lrp-hyalu-b5-crema", "La Roche-Posay", "Hyalu B5 Crema", "hidratante", "Crema antiarrugas con ácido hialurónico y pantenol.", ["normal", "seca", "mixta", "sensible"], 35, ["farmacia", "online"]],
+  ["web", "clinique-dramatically-different-gel", "Clinique", "Dramatically Different Hidratante en Gel", "hidratante", "Gel ligero sin aceites que hidrata la piel mixta o grasa; sin perfume.", ["mixta", "grasa", "normal"], 47, ["perfumeria", "online"]],
+  ["web", "clinique-moisture-surge-100h", "Clinique", "Moisture Surge Hidratante 100 horas", "hidratante", "Gel-crema muy hidratante con aloe; sin perfume.", T, 31, ["perfumeria", "online"]],
   // Sérums
   ["3337875543248", "vichy-mineral-89", "Vichy", "Minéral 89 Sérum", "serum", "Sérum hidratante con ácido hialurónico; muy sencillo.", T, 27, ["farmacia", "online"]],
   ["3600542433273", "garnier-vitamina-c", "Garnier", "Skin Active Sérum Vitamina C Antimanchas", "serum", "Sérum de vitamina C y niacinamida para manchas y luminosidad.", ["normal", "mixta", "grasa"], 13, ["supermercado", "perfumeria"]],

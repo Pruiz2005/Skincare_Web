@@ -257,6 +257,29 @@ export const OPINIONES: Opiniones = {
     }
   },
   "productos": {
+    "clinique-dramatically-different-gel": {
+      "resenas": 3978,
+      "notaMedia": 4.4,
+      "recomiendan": 86,
+      "porTipoPiel": {
+        "seca": {
+          "resenas": 62,
+          "recomiendan": 77
+        },
+        "normal": {
+          "resenas": 71,
+          "recomiendan": 90
+        },
+        "mixta": {
+          "resenas": 528,
+          "recomiendan": 84
+        },
+        "grasa": {
+          "resenas": 259,
+          "recomiendan": 90
+        }
+      }
+    },
     "fresh-soja-limpiador": {
       "resenas": 8734,
       "notaMedia": 4.4,
