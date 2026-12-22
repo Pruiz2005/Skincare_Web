@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Sora } from "next/font/google";
 import Link from "next/link";
 import { AvisoPrueba } from "@/components/AvisoPrueba";
 import { FondoAurora } from "@/components/FondoAurora";
+import { VERSION_PRUEBA } from "@/lib/version-prueba";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -25,6 +26,8 @@ export const metadata: Metadata = {
   title: "Tu rutina de skincare con evidencia",
   description:
     "Recomendaciones de rutina de mañana y noche según tu edad, tipo de piel, problemas y presupuesto, con productos que puedes comprar en España.",
+  // Sin robots.txt que bloquee el rastreo: los buscadores tienen que poder leer esta etiqueta.
+  robots: VERSION_PRUEBA ? { index: false, follow: false } : undefined,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
