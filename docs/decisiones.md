@@ -108,6 +108,12 @@ Decisión de Paloma: fondo claro con degradados iridiscentes (rosa, lila, celest
 ### Animaciones sin librería
 CSS y el componente `<ViewTransition>` de React 19.3 (ya incluido) para deslizar las preguntas del cuestionario, cambiar de mañana a noche y pasar de una página a otra; las apariciones al hacer scroll usan animaciones de CSS ligadas al scroll. Alternativa descartada: Motion (antes framer-motion), más cómoda para animaciones complejas pero con unos 35 KB más y una dependencia que no hace falta. En navegadores sin soporte todo funciona igual, sin animar. Con «reducir movimiento» activado en el dispositivo, las animaciones se apagan.
 
+### Envases recortados en la portada y en la rutina
+La portada enseña productos reales del catálogo. Casi todas las fotos de Open Beauty Facts son caseras, así que solo se usan ocho, con el fondo recortado siguiendo un contorno dibujado a mano (`scripts/recortes/`). La licencia CC BY-SA 3.0 lo permite citando la fuente, indicando el cambio y con la misma licencia (`public/recortes/LICENCIA.md`). Descartadas: fotos con marca de agua de una tienda, fotos de una pantalla y las de muy poca resolución. Alternativas: borrar el fondo con IA (otra dependencia y peores bordes), fotos de las marcas (sin licencia) o envases inventados (engañoso). Salir en la portada no es una recomendación ni un patrocinio.
+
+### La noche se abre desde el interruptor
+Al pasar a la rutina de noche, un cielo oscuro se abre en círculo desde el botón y la rutina «amanece» o «se pone». Las tarjetas siguen claras para que se lean bien. Al elegir otro producto, su foto vuela hasta el sitio de la grande. Todo con CSS y `<ViewTransition>`, sin librerías.
+
 ### La rutina se ve por momentos
 Un interruptor mañana/noche muestra un momento cada vez, como una línea de tiempo, en lugar de las dos columnas de antes: en el móvil ya se veían una debajo de otra y así cada rutina se lee como una secuencia.
 

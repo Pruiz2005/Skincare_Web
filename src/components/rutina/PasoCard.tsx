@@ -1,6 +1,8 @@
 "use client";
 
+import { ViewTransition } from "react";
 import { ESTUDIOS } from "@/data/evidencia";
+import { RECORTES } from "@/data/recortes";
 import { INFO_INGREDIENTES } from "@/lib/dominio/ingredientes";
 import { resumirEvidencia, textoEvidencia } from "@/lib/motor/resumen-evidencia";
 import {
@@ -30,6 +32,8 @@ interface Props {
 function nombreFuente(url: string): string {
   return url.startsWith("https://world.openbeautyfacts.org/") ? "Open Beauty Facts" : "la web oficial de la marca";
 }
+
+const FICHA = { producto: "ficha", default: "none" } as const;
 
 /** Nodo numerado de la línea de tiempo, con el color del momento del día. */
 function Nodo({ numero, momento }: { numero: number; momento: Momento }) {
@@ -78,6 +82,8 @@ export function PasoCard({
   if (repetido) return <PasoRepetido numero={numero} momento={momento} item={item} elegido={elegido} />;
   const { paso } = item;
   const opciones = [item.recomendado, ...item.alternativas].filter((o): o is OpcionProducto => o !== null);
+  // La misma foto, en pequeño o en grande, comparte nombre: así una vuela hasta el sitio de la otra.
+  const nombreFoto = (o: OpcionProducto) => `foto-${paso.id}-${o.producto.id}`;
   const reglasDelPaso = paso.reglas.map((id) => reglas.get(id)).filter((r): r is Regla => r !== undefined);
 
   return (
@@ -99,9 +105,12 @@ export function PasoCard({
                 className="absolute -inset-2 rounded-2xl bg-[conic-gradient(from_0deg,var(--color-holo-rosa),var(--color-holo-lila),var(--color-holo-cielo),var(--color-holo-menta),var(--color-holo-rosa))] opacity-40 blur-xl transition-opacity duration-500 group-hover/foto:opacity-80"
               />
               <div className="relative transition-transform duration-500 group-hover/foto:scale-105 group-hover/foto:-rotate-2">
-                <FotoProducto producto={elegido.producto} tamano={112} />
+                <ViewTransition key={elegido.producto.id} name={nombreFoto(elegido)} share="vuelo" default="none">
+                  <FotoProducto producto={elegido.producto} tamano={112} />
+                </ViewTransition>
               </div>
             </div>
+            <ViewTransition key={`ficha-${elegido.producto.id}`} enter={FICHA} exit={FICHA} default="none">
             <div className="min-w-0 flex-1">
               <p className="text-sm font-medium text-acento">{elegido.producto.marca}</p>
               <p className="font-display leading-snug font-semibold text-tinta">{elegido.producto.nombre}</p>
@@ -116,6 +125,7 @@ export function PasoCard({
                 )}
               </p>
             </div>
+            </ViewTransition>
           </div>
         ) : (
           <p className="mt-4 rounded-xl bg-white/60 p-3 text-sm text-tinta-suave">
@@ -147,7 +157,13 @@ export function PasoCard({
                         : "border-2 border-white/80 bg-white/50 hover:-translate-y-1 hover:bg-white"
                     }`}
                   >
-                    <FotoProducto producto={o.producto} tamano={56} />
+                    {activo ? (
+                      <FotoProducto producto={o.producto} tamano={56} />
+                    ) : (
+                      <ViewTransition name={nombreFoto(o)} share="vuelo" default="none">
+                        <FotoProducto producto={o.producto} tamano={56} />
+                      </ViewTransition>
+                    )}
                     <span className="mt-1 line-clamp-2 text-xs text-tinta-suave">{o.producto.marca}</span>
                     <span className="text-xs font-semibold text-tinta">{formatearEuros(o.producto.precio.euros)}</span>
                   </button>
@@ -223,7 +239,7 @@ export function PasoCard({
                 </a>{" "}
                 ({elegido.producto.fuenteIngredientes.comprobado}). Las marcas a veces cambian sus fórmulas: revisa el
                 envase. Precio orientativo.
-                {elegido.producto.imagen && <> Foto: {elegido.producto.imagen.autoria}, {elegido.producto.imagen.licencia}.</>}
+                {elegido.producto.imagen && <> Foto: {elegido.producto.imagen.autoria}, {elegido.producto.imagen.licencia}{RECORTES[elegido.producto.id] && ", con el fondo recortado"}.</>}
               </p>
             )}
           </div>

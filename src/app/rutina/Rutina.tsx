@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { addTransitionType, startTransition, useMemo, useState, useSyncExternalStore, ViewTransition } from "react";
+import { CieloNocturno, type Origen } from "@/components/rutina/CieloNocturno";
 import { GuardarRutina } from "@/components/rutina/GuardarRutina";
 import { PasoCard } from "@/components/rutina/PasoCard";
 import { ETIQUETA_EDAD, ETIQUETA_MOMENTO, INFO_TIPO_PIEL, formatearEuros } from "@/lib/dominio/etiquetas";
@@ -17,10 +18,11 @@ import { OPCIONES_PRESUPUESTO } from "@/lib/presupuestos";
 
 const REGLAS_POR_ID: ReadonlyMap<string, Regla> = new Map(REGLAS.map((r) => [r.id, r]));
 const MOMENTOS: readonly Momento[] = ["manana", "noche"];
+const TRANSICION_MOMENTO = { horizonte: "horizonte", default: "none" } as const;
 const TRANSICION_PAGINA = { adelante: "adelante", atras: "atras", default: "none" } as const;
 
 /** Interruptor mañana/noche: una pastilla que se desliza con un sol o una luna. */
-function SelectorMomento({ momento, onCambiar }: { momento: Momento; onCambiar: (m: Momento) => void }) {
+function SelectorMomento({ momento, onCambiar }: { momento: Momento; onCambiar: (m: Momento, origen: Origen) => void }) {
   const noche = momento === "noche";
   return (
     <div role="tablist" aria-label="Momento del día" className="cristal relative grid w-full max-w-sm grid-cols-2 rounded-full p-1.5">
@@ -42,7 +44,10 @@ function SelectorMomento({ momento, onCambiar }: { momento: Momento; onCambiar: 
             id={`pestana-${m}`}
             aria-selected={activo}
             aria-controls="panel-momento"
-            onClick={() => onCambiar(m)}
+            onClick={(e) => {
+              const caja = e.currentTarget.getBoundingClientRect();
+              onCambiar(m, { x: Math.round(caja.left + caja.width / 2), y: Math.round(caja.top + caja.height / 2) });
+            }}
             className={`relative z-10 flex items-center justify-center gap-2 rounded-full py-2.5 font-display font-semibold transition-colors duration-300 focus-visible:ring-2 focus-visible:ring-acento focus-visible:outline-none ${
               activo ? "text-white" : "text-tinta-suave hover:text-tinta"
             }`}
@@ -91,14 +96,22 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
   const [elecciones, setElecciones] = useState<Record<string, string>>({});
   const [presupuestoLibre, setPresupuestoLibre] = useState("");
   const [momento, setMomento] = useState<Momento>("manana");
+  const [origen, setOrigen] = useState<Origen | null>(null);
 
-  const cambiarMomento = (m: Momento) => {
+  const cambiarMomento = (m: Momento, desde: Origen) => {
     if (m === momento) return;
     startTransition(() => {
-      addTransitionType(m === "noche" ? "adelante" : "atras");
+      addTransitionType("horizonte");
+      setOrigen(desde);
       setMomento(m);
     });
   };
+
+  const elegirProducto = (pasoId: string, productoId: string) =>
+    startTransition(() => {
+      addTransitionType("producto");
+      setElecciones((prev) => ({ ...prev, [pasoId]: productoId }));
+    });
 
   const cambiarPresupuesto = (presupuestoMaximo: number | null) => guardarPerfil({ ...perfil, presupuestoMaximo });
 
@@ -118,6 +131,7 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
   return (
     <ViewTransition enter={TRANSICION_PAGINA} exit={TRANSICION_PAGINA} default="none">
       <div className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
+        <CieloNocturno noche={momento === "noche"} origen={origen} />
         {/* Cabecera */}
         <div className="flex animate-aparecer flex-wrap items-end justify-between gap-4">
           <div>
@@ -267,7 +281,7 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
           <p className="text-sm text-tinta-suave">Toca «¿Por qué?» en cada paso para ver la explicación.</p>
         </div>
 
-        <ViewTransition key={momento} enter={TRANSICION_PAGINA} exit={TRANSICION_PAGINA} default="none">
+        <ViewTransition key={momento} enter={TRANSICION_MOMENTO} exit={TRANSICION_MOMENTO} default="none">
           <section
             id="panel-momento"
             role="tabpanel"
@@ -291,7 +305,7 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
                   momento={momento}
                   item={item}
                   elegido={elegidoPara(item, elecciones)}
-                  onElegir={(productoId) => setElecciones((prev) => ({ ...prev, [item.paso.id]: productoId }))}
+                  onElegir={(productoId) => elegirProducto(item.paso.id, productoId)}
                   reglas={REGLAS_POR_ID}
                   tipoPiel={perfil.tipoPiel}
                   repetido={momento === "noche" && item.paso.momentos.includes("manana")}
@@ -303,7 +317,7 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
 
         {/* Para más adelante */}
         {rutina.pospuestos.length > 0 && (
-          <section className="revelar mx-auto mt-12 max-w-3xl rounded-3xl border-2 border-dashed border-acento/25 bg-white/40 p-6 backdrop-blur">
+          <section className="revelar mx-auto mt-12 max-w-3xl rounded-3xl border-2 border-dashed border-acento/25 superficie-clara bg-white/40 p-6 backdrop-blur">
             <h2 className="font-display font-semibold">🔭 Para más adelante</h2>
             <ul className="mt-3 space-y-2 text-sm">
               {rutina.pospuestos.map(({ paso, motivo }) => (
