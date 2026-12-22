@@ -1,7 +1,8 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { addTransitionType, startTransition, useRef, useState, ViewTransition } from "react";
+import { addTransitionType, startTransition, useLayoutEffect, useRef, useState, ViewTransition } from "react";
+import { EVENTO_REINICIAR_TEST } from "@/components/EnlaceTest";
 import { EsferaPiel } from "@/components/EsferaPiel";
 import { Opcion } from "@/components/Opcion";
 import {
@@ -120,16 +121,48 @@ export function Cuestionario() {
   const [presupuestoLibre, setPresupuestoLibre] = useState("");
 
   const tarjeta = useRef<HTMLDivElement>(null);
+  const gota = useRef<{ x: number; y: number } | null>(null);
+  const avance = useRef(0);
 
-  /** Recuerda el centro del botón pulsado, respecto a la tarjeta: de ahí sale la gota. */
+  // Next conserva esta página al salir de ella. Al irse, o al pulsar «Hacer el test»
+  // estando ya aquí, el test vuelve a la primera pregunta. Las respuestas siguen
+  // marcadas, para poder cambiar solo alguna.
+  useLayoutEffect(() => {
+    const alPrincipio = () => {
+      window.clearTimeout(avance.current);
+      setPaso(0);
+    };
+    const reiniciar = () => {
+      alPrincipio();
+      window.scrollTo({ top: 0, behavior: "instant" });
+    };
+    window.addEventListener(EVENTO_REINICIAR_TEST, reiniciar);
+    return () => {
+      window.removeEventListener(EVENTO_REINICIAR_TEST, reiniciar);
+      alPrincipio();
+    };
+  }, []);
+
+  // Cada pregunta empieza arriba. La gota se coloca después de subir, para que siga
+  // saliendo de donde se pulsó.
+  const pasoVisto = useRef(paso);
+  useLayoutEffect(() => {
+    if (pasoVisto.current === paso) return;
+    pasoVisto.current = paso;
+    window.scrollTo({ top: 0, behavior: "instant" });
+    const marco = tarjeta.current?.getBoundingClientRect();
+    if (!gota.current || !marco) return;
+    const raiz = document.documentElement.style;
+    raiz.setProperty("--gota-x", `${Math.round(gota.current.x - marco.left)}px`);
+    raiz.setProperty("--gota-y", `${Math.round(gota.current.y - marco.top)}px`);
+  }, [paso]);
+
+  /** Recuerda en qué punto de la pantalla está el botón pulsado: de ahí sale la gota. */
   const marcarGota = (e: React.MouseEvent) => {
     const boton = e.target instanceof Element ? e.target.closest("button") : null;
-    const marco = tarjeta.current?.getBoundingClientRect();
-    if (!boton || !marco) return;
+    if (!boton) return;
     const caja = boton.getBoundingClientRect();
-    const raiz = document.documentElement.style;
-    raiz.setProperty("--gota-x", `${Math.round(caja.left + caja.width / 2 - marco.left)}px`);
-    raiz.setProperty("--gota-y", `${Math.round(caja.top + caja.height / 2 - marco.top)}px`);
+    gota.current = { x: caja.left + caja.width / 2, y: caja.top + caja.height / 2 };
   };
 
   const actualizar = (cambios: Partial<Borrador>) => setB((prev) => ({ ...prev, ...cambios }));
@@ -141,7 +174,10 @@ export function Cuestionario() {
       setPaso(destino);
     });
   /** En las preguntas de una sola respuesta, pasa a la siguiente tras elegir. */
-  const avanzarSolo = () => window.setTimeout(() => irA(paso + 1, "adelante"), PAUSA_AVANCE_MS);
+  const avanzarSolo = () => {
+    window.clearTimeout(avance.current);
+    avance.current = window.setTimeout(() => irA(paso + 1, "adelante"), PAUSA_AVANCE_MS);
+  };
 
   const pasos: { titulo: string; completo: boolean; contenido: React.ReactNode }[] = [
     {

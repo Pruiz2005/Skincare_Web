@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Sora } from "next/font/google";
 import Link from "next/link";
 import { AvisoPrueba } from "@/components/AvisoPrueba";
+import { EnlaceTest } from "@/components/EnlaceTest";
 import { FondoAurora } from "@/components/FondoAurora";
 import { VERSION_PRUEBA } from "@/lib/version-prueba";
 import "./globals.css";
@@ -47,13 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 piel<span className="texto-holo">·</span>evidencia
               </span>
             </Link>
-            <Link
-              href="/cuestionario"
-              transitionTypes={["adelante"]}
-              className="boton-holo rounded-full px-4 py-2 text-sm"
-            >
-              Hacer el test
-            </Link>
+            <EnlaceTest />
           </div>
         </header>
         <main className="flex-1">{children}</main>
