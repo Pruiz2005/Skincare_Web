@@ -126,3 +126,17 @@ def test_producto_sephora_inmutable() -> None:
     p = ProductoSephora("P", "n", "m", "", (), "Skincare", "Cleansers", "")
     with pytest.raises(AttributeError):
         p.nombre = "otro"  # type: ignore[misc]
+
+
+def test_productos_que_comparten_resenas_son_el_mismo() -> None:
+    from opiniones.resumen import Familias
+
+    def p(pid: str, nombre: str) -> ProductoSephora:
+        return ProductoSephora(pid, nombre, "Tatcha", "", (), "Skincare", "Cleansers", "")
+
+    f = Familias()
+    f.anadir(p("P1", "The Rice Wash"), huella=1)
+    f.anadir(p("P2", "Mini Rice Wash"), huella=1)  # nombre distinto, misma reseña
+    f.anadir(p("P3", "Mini The Rice Wash"), huella=2)  # mismo nombre sin «Mini»
+    f.anadir(p("P4", "Camellia Oil"), huella=3)
+    assert f.contar(["P1", "P2", "P3", "P4"]) == 2

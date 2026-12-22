@@ -15,7 +15,7 @@ export const OPINIONES: Opiniones = {
   },
   "generado": "2026-12-22",
   "general": {
-    "productos": 436,
+    "productos": 341,
     "resenas": 210952,
     "notaMedia": 4.3,
     "recomiendan": 85,
@@ -40,7 +40,7 @@ export const OPINIONES: Opiniones = {
   },
   "ingredientes": {
     "acido-hialuronico": {
-      "productos": 62,
+      "productos": 42,
       "resenas": 33295,
       "notaMedia": 4.3,
       "recomiendan": 84,
@@ -64,7 +64,7 @@ export const OPINIONES: Opiniones = {
       }
     },
     "acido-salicilico": {
-      "productos": 39,
+      "productos": 30,
       "resenas": 22308,
       "notaMedia": 4.4,
       "recomiendan": 86,
@@ -88,7 +88,7 @@ export const OPINIONES: Opiniones = {
       }
     },
     "aha": {
-      "productos": 39,
+      "productos": 31,
       "resenas": 18564,
       "notaMedia": 4.4,
       "recomiendan": 85,
@@ -136,7 +136,7 @@ export const OPINIONES: Opiniones = {
       }
     },
     "escualano": {
-      "productos": 8,
+      "productos": 7,
       "resenas": 6642,
       "notaMedia": 4.3,
       "recomiendan": 84,
@@ -232,7 +232,7 @@ export const OPINIONES: Opiniones = {
       }
     },
     "vitamina-c": {
-      "productos": 36,
+      "productos": 28,
       "resenas": 10973,
       "notaMedia": 4.4,
       "recomiendan": 86,

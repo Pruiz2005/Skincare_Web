@@ -82,8 +82,38 @@ def ingredientes_de(p: ProductoSephora) -> set[str]:
 
 
 def familia(p: ProductoSephora) -> tuple[str, str]:
-    """El tamaño normal y el «Mini» son el mismo producto."""
+    """Marca y nombre sin «Mini»: el tamaño normal y el «Mini» son el mismo producto."""
     return (p.marca.lower(), _MINI.sub("", p.nombre).lower())
+
+
+class Familias:
+    """Agrupa los ids de Sephora que son el mismo producto: los que comparten nombre (sin «Mini»)
+    o comparten reseñas. Lo segundo pilla los casos en que el nombre cambia («The Rice Wash…» y
+    «Mini Rice Wash…») o hay estuches del mismo producto, porque Sephora les copia las reseñas."""
+
+    def __init__(self) -> None:
+        self._padre: dict[str, str] = {}
+        self._por_nombre: dict[tuple[str, str], str] = {}
+        self._por_resena: dict[int, str] = {}
+
+    def raiz(self, pid: str) -> str:
+        self._padre.setdefault(pid, pid)
+        while self._padre[pid] != pid:
+            self._padre[pid] = self._padre[self._padre[pid]]
+            pid = self._padre[pid]
+        return pid
+
+    def _unir(self, a: str, b: str) -> None:
+        ra, rb = self.raiz(a), self.raiz(b)
+        if ra != rb:
+            self._padre[max(ra, rb)] = min(ra, rb)
+
+    def anadir(self, p: ProductoSephora, huella: int) -> None:
+        self._unir(p.id, self._por_nombre.setdefault(familia(p), p.id))
+        self._unir(p.id, self._por_resena.setdefault(huella, p.id))
+
+    def contar(self, ids: Iterable[str]) -> int:
+        return len({self.raiz(pid) for pid in ids})
 
 
 @dataclass
@@ -151,10 +181,11 @@ def resumir(
             app_de.setdefault(sid, []).append(app_id)
 
     por_ing: dict[str, Recuento] = {}
-    familias: dict[str, set[tuple[str, str]]] = {}
+    ids_por_ing: dict[str, set[str]] = {}
     por_prod: dict[str, Recuento] = {}
     general = Recuento()
-    familias_general: set[tuple[str, str]] = set()
+    familias = Familias()
+    ids_general: set[str] = set()
     fechas: list[str] = []
     leidas = 0
     for r in resenas:
@@ -162,11 +193,12 @@ def resumir(
         usada = False
         if r.producto_id in faciales:
             general.anadir(r)
-            familias_general.add(familia(faciales[r.producto_id]))
+            familias.anadir(faciales[r.producto_id], r.huella)
+            ids_general.add(r.producto_id)
             usada = True
         for ing in ing_de.get(r.producto_id, ()):
             por_ing.setdefault(ing, Recuento()).anadir(r)
-            familias.setdefault(ing, set()).add(familia(faciales[r.producto_id]))
+            ids_por_ing.setdefault(ing, set()).add(r.producto_id)
             usada = True
         for app_id in app_de.get(r.producto_id, ()):
             por_prod.setdefault(app_id, Recuento()).anadir(r)
@@ -176,7 +208,7 @@ def resumir(
 
     ingredientes: dict[str, dict[str, object]] = {}
     for ing, rec in sorted(por_ing.items()):
-        n_familias = len(familias[ing])
+        n_familias = familias.contar(ids_por_ing[ing])
         if n_familias >= MIN_PRODUCTOS_INGREDIENTE and rec.resenas >= MIN_RESENAS:
             ingredientes[ing] = {"productos": n_familias, **rec.cifras()}
     productos_app = {
@@ -185,7 +217,7 @@ def resumir(
         if rec.resenas >= MIN_RESENAS_PRODUCTO
     }
     return Resumen(
-        general={"productos": len(familias_general), **general.cifras()},
+        general={"productos": familias.contar(ids_general), **general.cifras()},
         ingredientes=ingredientes,
         productos=productos_app,
         desde=min(fechas, default=""),
