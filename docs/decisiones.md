@@ -89,6 +89,9 @@ Un comando interactivo en lugar de una página de administración, que exigiría
 ### Ingredientes desde la web oficial de la marca, sin foto
 Decisión de Paloma. Open Beauty Facts no tiene ficha completa de muchos productos baratos que se venden en España (The Ordinary, Garnier, Deliplus…). Si falta, la lista de ingredientes se copia literalmente de la web oficial de la marca en España y se guarda con su dirección y la fecha en `scripts/catalogo/fichas-web.json`; el generador detecta los ingredientes clave igual que con Open Beauty Facts. Esos productos van sin foto, porque las fotos de las marcas no tienen licencia libre: la app muestra un icono de la categoría. Alternativas descartadas: limitarse a Open Beauty Facts (no resolvía el hueco de productos baratos) y copiar listas de webs de terceros como INCIDecoder (no son la fuente original). Más adelante se pueden subir fotos propias a Open Beauty Facts. El código de barras pasa a ser opcional, porque las webs de las marcas no siempre lo muestran.
 
+### Web oficial europea si la marca no tiene web española
+Decisión de Paloma (2026-12-22), al añadir productos de Sephora con muchas opiniones: si una marca vende en España pero no tiene web española (Youth To The People, First Aid Beauty, Dr. Jart+, The INKEY List), vale su web oficial europea, porque la fórmula europea es la que se vende aquí. Nunca la de EE. UU. ni otros países, cuyas fórmulas pueden ser distintas. Como las webs cargan la lista con JavaScript y no se puede descargar automáticamente, Paloma copia la lista y la dirección desde su navegador y Claude la guarda literal.
+
 ## 2026-12-22 · Rediseño visual
 
 ### Estilo holográfico claro
