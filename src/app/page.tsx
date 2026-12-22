@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ViewTransition } from "react";
 import { Contador } from "@/components/Contador";
+import { EscenaProductos } from "@/components/EscenaProductos";
 import { ESTUDIOS } from "@/data/evidencia";
 import { PRODUCTOS } from "@/data/productos";
 import { REGLAS } from "@/lib/motor/reglas";
@@ -47,38 +48,6 @@ const PUNTOS = [
   },
 ];
 
-const ETIQUETAS_FLOTANTES = [
-  { texto: "☀️ Mañana", clase: "top-[6%] left-[2%]", retraso: "0s" },
-  { texto: "Niacinamida", clase: "top-[20%] right-0", retraso: "-2s" },
-  { texto: "SPF 50+", clase: "bottom-[26%] left-0", retraso: "-4s" },
-  { texto: "🌙 Noche", clase: "bottom-[4%] right-[8%]", retraso: "-1s" },
-  { texto: "Ceramidas", clase: "top-[56%] right-0", retraso: "-5s" },
-];
-
-/** Composición decorativa: una esfera de cristal iridiscente con etiquetas que flotan alrededor. */
-function EsferaHolo() {
-  return (
-    <div aria-hidden className="relative mx-auto aspect-square w-full max-w-[26rem]">
-      <div className="absolute inset-[6%] animate-girar-lento rounded-full bg-[conic-gradient(from_0deg,var(--color-holo-rosa),var(--color-holo-lila),var(--color-holo-cielo),var(--color-holo-menta),var(--color-holo-rosa))] opacity-70 blur-2xl" />
-      <div className="absolute inset-[14%] rounded-full border border-white/80 bg-white/30 shadow-[inset_0_-30px_60px_rgb(167_139_250/0.35),inset_0_20px_40px_rgb(255_255_255/0.9),0_30px_80px_-20px_rgb(124_58_237/0.45)] backdrop-blur-md" />
-      <div className="absolute inset-[22%] animate-girar-lento rounded-full border border-dashed border-acento/25 [animation-direction:reverse]" />
-      <div className="absolute top-[22%] left-[28%] h-[18%] w-[26%] rotate-[-25deg] rounded-full bg-white/80 blur-md" />
-      <div className="absolute inset-0 flex items-center justify-center">
-        <span className="font-display text-6xl font-semibold texto-holo sm:text-7xl">AM·PM</span>
-      </div>
-      {ETIQUETAS_FLOTANTES.map((e) => (
-        <span
-          key={e.texto}
-          className={`cristal absolute animate-flotar rounded-full px-3 py-1.5 text-sm font-medium whitespace-nowrap ${e.clase}`}
-          style={{ animationDelay: e.retraso }}
-        >
-          {e.texto}
-        </span>
-      ))}
-    </div>
-  );
-}
-
 export default function Inicio() {
   return (
     <ViewTransition
@@ -86,9 +55,11 @@ export default function Inicio() {
       exit={{ adelante: "adelante", atras: "atras", default: "none" }}
       default="none"
     >
+      {/* El recorte lateral va a todo lo ancho: los envases pueden salirse de la columna. */}
+      <div className="overflow-x-clip">
       <div className="mx-auto max-w-5xl px-4">
         {/* Portada */}
-        <section className="grid items-center gap-12 overflow-x-clip pt-14 pb-20 lg:grid-cols-[1.1fr_1fr] lg:pt-20">
+        <section className="grid items-center gap-12 pt-14 pb-20 lg:grid-cols-[1.1fr_1fr] lg:pt-20">
           <div className="animate-aparecer">
             <p className="cristal inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm font-medium">
               <span className="h-2 w-2 animate-latido rounded-full bg-acento" />
@@ -114,8 +85,8 @@ export default function Inicio() {
               </a>
             </div>
           </div>
-          <div className="animate-aparecer [animation-delay:150ms]">
-            <EsferaHolo />
+          <div>
+            <EscenaProductos />
           </div>
         </section>
 
@@ -193,6 +164,7 @@ export default function Inicio() {
             </Link>
           </div>
         </section>
+      </div>
       </div>
     </ViewTransition>
   );
