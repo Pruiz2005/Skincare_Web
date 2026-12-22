@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { addTransitionType, startTransition, useState, ViewTransition } from "react";
 import { Opcion } from "@/components/Opcion";
 import {
   ETIQUETA_EDAD,
@@ -68,11 +68,35 @@ function alternar<T>(lista: readonly T[], valor: T): T[] {
   return lista.includes(valor) ? lista.filter((v) => v !== valor) : [...lista, valor];
 }
 
+// Iconos decorativos de cada opción (solo interfaz).
+const ICONO_TIPO_PIEL: Record<TipoPiel, string> = { seca: "🏜️", normal: "😌", mixta: "🌗", grasa: "💧", sensible: "🌸" };
+const ICONO_PROBLEMA: Record<Problema, string> = {
+  acne: "🔴",
+  manchas: "🟤",
+  rojeces: "🌡️",
+  arrugas: "〰️",
+  deshidratacion: "🥀",
+  poros: "🔍",
+  textura: "🪨",
+};
+const ICONO_OBJETIVO: Record<Objetivo, string> = {
+  "prevenir-envejecimiento": "🛡️",
+  luminosidad: "✨",
+  "controlar-brillos": "🎯",
+  "calmar-piel": "🍃",
+  "rutina-sencilla": "⚡",
+};
+const ICONO_EXPERIENCIA: Record<ExperienciaActivos, string> = { ninguna: "🌱", algo: "🌿", avanzada: "🌳" };
+const ICONOS_PRESUPUESTO = ["€", "€€", "€€€", "€€€€", "∞"] as const;
+
+/** Pausa antes de pasar solo a la siguiente pregunta, para que se vea la opción elegida. */
+const PAUSA_AVANCE_MS = 380;
+
 function SiNo({ valor, onChange }: { valor: boolean | undefined; onChange: (v: boolean) => void }) {
   return (
     <div className="grid grid-cols-2 gap-3">
-      <Opcion titulo="Sí" seleccionada={valor === true} onClick={() => onChange(true)} />
-      <Opcion titulo="No" seleccionada={valor === false} onClick={() => onChange(false)} />
+      <Opcion titulo="Sí" icono="✓" seleccionada={valor === true} onClick={() => onChange(true)} />
+      <Opcion titulo="No" icono="✕" seleccionada={valor === false} onClick={() => onChange(false)} />
     </div>
   );
 }
@@ -80,9 +104,9 @@ function SiNo({ valor, onChange }: { valor: boolean | undefined; onChange: (v: b
 function Pregunta({ titulo, ayuda, children }: { titulo: string; ayuda?: string; children: React.ReactNode }) {
   return (
     <fieldset className="space-y-3">
-      <legend className="text-lg font-semibold text-stone-900">{titulo}</legend>
-      {ayuda && <p className="-mt-1 text-sm text-stone-500">{ayuda}</p>}
-      {children}
+      <legend className="font-display text-xl font-semibold tracking-tight text-tinta sm:text-2xl">{titulo}</legend>
+      {ayuda && <p className="-mt-1 text-sm text-tinta-suave">{ayuda}</p>}
+      <div className="pt-2">{children}</div>
     </fieldset>
   );
 }
@@ -95,6 +119,15 @@ export function Cuestionario() {
 
   const actualizar = (cambios: Partial<Borrador>) => setB((prev) => ({ ...prev, ...cambios }));
 
+  /** Cambia de pregunta con una transición que se desliza en la dirección del avance. */
+  const irA = (destino: number, direccion: "adelante" | "atras") =>
+    startTransition(() => {
+      addTransitionType(direccion);
+      setPaso(destino);
+    });
+  /** En las preguntas de una sola respuesta, pasa a la siguiente tras elegir. */
+  const avanzarSolo = () => window.setTimeout(() => irA(paso + 1, "adelante"), PAUSA_AVANCE_MS);
+
   const pasos: { titulo: string; completo: boolean; contenido: React.ReactNode }[] = [
     {
       titulo: "Tu edad",
@@ -103,7 +136,15 @@ export function Cuestionario() {
         <Pregunta titulo="¿Cuántos años tienes?" ayuda="Las necesidades de la piel cambian por etapas.">
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             {RANGOS_EDAD.map((e) => (
-              <Opcion key={e} titulo={ETIQUETA_EDAD[e]} seleccionada={b.edad === e} onClick={() => actualizar({ edad: e })} />
+              <Opcion
+                key={e}
+                titulo={ETIQUETA_EDAD[e]}
+                seleccionada={b.edad === e}
+                onClick={() => {
+                  actualizar({ edad: e });
+                  avanzarSolo();
+                }}
+              />
             ))}
           </div>
         </Pregunta>
@@ -123,8 +164,12 @@ export function Cuestionario() {
                 key={t}
                 titulo={INFO_TIPO_PIEL[t].nombre}
                 pista={INFO_TIPO_PIEL[t].pista}
+                icono={ICONO_TIPO_PIEL[t]}
                 seleccionada={b.tipoPiel === t}
-                onClick={() => actualizar({ tipoPiel: t })}
+                onClick={() => {
+                  actualizar({ tipoPiel: t });
+                  avanzarSolo();
+                }}
               />
             ))}
           </div>
@@ -142,6 +187,7 @@ export function Cuestionario() {
                 key={p}
                 modo="checkbox"
                 titulo={ETIQUETA_PROBLEMA[p]}
+                icono={ICONO_PROBLEMA[p]}
                 seleccionada={b.problemas.includes(p)}
                 onClick={() => actualizar({ problemas: alternar(b.problemas, p) })}
               />
@@ -161,6 +207,7 @@ export function Cuestionario() {
                 key={o}
                 modo="checkbox"
                 titulo={ETIQUETA_OBJETIVO[o]}
+                icono={ICONO_OBJETIVO[o]}
                 seleccionada={b.objetivos.includes(o)}
                 onClick={() => actualizar({ objetivos: alternar(b.objetivos, o) })}
               />
@@ -194,6 +241,7 @@ export function Cuestionario() {
                   key={e}
                   titulo={INFO_EXPERIENCIA[e].nombre}
                   pista={INFO_EXPERIENCIA[e].pista}
+                  icono={ICONO_EXPERIENCIA[e]}
                   seleccionada={b.experienciaActivos === e}
                   onClick={() => actualizar({ experienciaActivos: e })}
                 />
@@ -212,11 +260,12 @@ export function Cuestionario() {
           ayuda="Es lo que costaría comprar todos los productos de la rutina. Lo podrás cambiar después."
         >
           <div className="grid gap-3 sm:grid-cols-2">
-            {OPCIONES_PRESUPUESTO.map((o) => (
+            {OPCIONES_PRESUPUESTO.map((o, i) => (
               <Opcion
                 key={o.etiqueta}
                 titulo={o.etiqueta}
                 pista={o.pista}
+                icono={ICONOS_PRESUPUESTO[i]}
                 seleccionada={presupuestoLibre === "" && b.presupuestoMaximo === o.valor}
                 onClick={() => {
                   setPresupuestoLibre("");
@@ -225,7 +274,7 @@ export function Cuestionario() {
               />
             ))}
           </div>
-          <label className="mt-2 flex items-center gap-2 text-sm text-stone-600">
+          <label className="mt-4 flex items-center gap-2 text-sm text-tinta-suave">
             Otra cantidad:
             <input
               type="number"
@@ -237,7 +286,7 @@ export function Cuestionario() {
                 const n = Number(e.target.value);
                 actualizar({ presupuestoMaximo: e.target.value !== "" && n > 0 ? n : undefined });
               }}
-              className="w-24 rounded-lg border border-stone-300 px-3 py-1.5"
+              className="cristal w-28 rounded-full px-4 py-2 text-tinta focus-visible:ring-2 focus-visible:ring-acento focus-visible:outline-none"
               placeholder="€"
             />
             €
@@ -253,49 +302,79 @@ export function Cuestionario() {
 
   const siguiente = () => {
     if (!ultimo) {
-      setPaso(paso + 1);
+      irA(paso + 1, "adelante");
       return;
     }
     const perfil = aPerfil(b);
     if (!perfil) return;
     guardarPerfil(perfil);
-    router.push("/rutina");
+    router.push("/rutina", { transitionTypes: ["adelante"] });
   };
 
   return (
-    <div className="mx-auto max-w-2xl px-4 py-10">
-      <div className="mb-8">
-        <div className="flex justify-between text-sm text-stone-500">
-          <span>{actual.titulo}</span>
-          <span>
-            {paso + 1} de {pasos.length}
-          </span>
+    <ViewTransition
+      enter={{ adelante: "adelante", atras: "atras", default: "none" }}
+      exit={{ adelante: "adelante", atras: "atras", default: "none" }}
+      default="none"
+    >
+      <div className="mx-auto max-w-2xl px-4 py-10 sm:py-14">
+        {/* Progreso: un segmento por pregunta */}
+        <div className="mb-8">
+          <div className="flex items-baseline justify-between text-sm">
+            <span className="font-medium text-tinta">{actual.titulo}</span>
+            <span className="font-mono text-xs text-tinta-suave">
+              {String(paso + 1).padStart(2, "0")} / {String(pasos.length).padStart(2, "0")}
+            </span>
+          </div>
+          <div
+            className="mt-3 flex gap-1.5"
+            role="progressbar"
+            aria-label="Progreso del cuestionario"
+            aria-valuenow={paso + 1}
+            aria-valuemin={1}
+            aria-valuemax={pasos.length}
+          >
+            {pasos.map((p, i) => (
+              <div key={p.titulo} className="h-1.5 flex-1 overflow-hidden rounded-full bg-tinta/10">
+                <div
+                  className={`h-full rounded-full bg-[linear-gradient(90deg,#ec4899,#8b5cf6,#3b82f6)] transition-all duration-500 ease-out ${
+                    i === paso ? "shadow-[0_0_12px_rgb(139_92_246/0.8)]" : ""
+                  }`}
+                  style={{ width: i <= paso ? "100%" : "0%" }}
+                />
+              </div>
+            ))}
+          </div>
         </div>
-        <div className="mt-2 h-1.5 rounded-full bg-stone-200" role="progressbar" aria-valuenow={paso + 1} aria-valuemin={1} aria-valuemax={pasos.length}>
-          <div className="h-full rounded-full bg-rose-500 transition-all" style={{ width: `${((paso + 1) / pasos.length) * 100}%` }} />
+
+        <ViewTransition
+          key={paso}
+          enter={{ adelante: "adelante", atras: "atras", default: "none" }}
+          exit={{ adelante: "adelante", atras: "atras", default: "none" }}
+          default="none"
+        >
+          <div className="cristal rounded-[2rem] p-5 sm:p-8">{actual.contenido}</div>
+        </ViewTransition>
+
+        <div className="mt-8 flex items-center justify-between">
+          <button
+            type="button"
+            onClick={() => irA(paso - 1, "atras")}
+            disabled={paso === 0}
+            className="rounded-full px-5 py-2.5 font-medium text-tinta-suave transition hover:text-acento disabled:invisible"
+          >
+            ← Atrás
+          </button>
+          <button
+            type="button"
+            onClick={siguiente}
+            disabled={!actual.completo}
+            className="boton-holo rounded-full px-7 py-3"
+          >
+            {ultimo ? "✨ Ver mi rutina" : "Siguiente →"}
+          </button>
         </div>
       </div>
-
-      {actual.contenido}
-
-      <div className="mt-10 flex justify-between">
-        <button
-          type="button"
-          onClick={() => setPaso(paso - 1)}
-          disabled={paso === 0}
-          className="rounded-full px-5 py-2.5 text-stone-600 hover:text-stone-900 disabled:invisible"
-        >
-          ← Atrás
-        </button>
-        <button
-          type="button"
-          onClick={siguiente}
-          disabled={!actual.completo}
-          className="rounded-full bg-rose-600 px-6 py-2.5 font-medium text-white hover:bg-rose-700 disabled:cursor-not-allowed disabled:bg-stone-300"
-        >
-          {ultimo ? "Ver mi rutina" : "Siguiente →"}
-        </button>
-      </div>
-    </div>
+    </ViewTransition>
   );
 }
