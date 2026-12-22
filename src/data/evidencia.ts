@@ -21,7 +21,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "9204089",
@@ -36,7 +36,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "12100180",
@@ -54,7 +54,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "12823436",
@@ -70,7 +70,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "vitamina-c"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "14572299",
@@ -90,7 +90,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "14572300",
@@ -105,7 +105,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "16766489",
@@ -126,7 +126,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "16864974",
@@ -142,7 +142,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "17515510",
@@ -158,7 +158,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "18046911",
@@ -176,7 +176,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "18561584",
@@ -193,7 +193,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "18786494",
@@ -209,7 +209,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-salicilico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "21477388",
@@ -231,7 +231,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "21533301",
@@ -247,7 +247,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "21673209",
@@ -261,7 +261,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "22052267",
@@ -277,7 +277,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-hialuronico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "22812593",
@@ -293,7 +293,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "23637225",
@@ -309,7 +309,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "23732711",
@@ -325,7 +325,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "24313385",
@@ -341,7 +341,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "24656778",
@@ -356,7 +356,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "25399625",
@@ -376,7 +376,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "25890456",
@@ -394,7 +394,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "25919144",
@@ -412,7 +412,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "26208767",
@@ -428,7 +428,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "26347269",
@@ -444,7 +444,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-salicilico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "26805416",
@@ -459,7 +459,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "26939643",
@@ -474,7 +474,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "26957383",
@@ -488,7 +488,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "27224897",
@@ -504,7 +504,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "27843919",
@@ -522,7 +522,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "28166390",
@@ -538,7 +538,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "28210389",
@@ -554,7 +554,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-salicilico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "28220628",
@@ -572,7 +572,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "28503966",
@@ -588,7 +588,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "28510141",
@@ -604,7 +604,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "28542914",
@@ -618,7 +618,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "28726212",
@@ -635,7 +635,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "28805671",
@@ -651,7 +651,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "vitamina-c"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "28915283",
@@ -667,7 +667,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-hialuronico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "28917452",
@@ -683,7 +683,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "29104718",
@@ -699,7 +699,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "vitamina-c"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "29127053",
@@ -715,7 +715,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "29193602",
@@ -733,7 +733,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "29229630",
@@ -749,7 +749,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "29231284",
@@ -765,7 +765,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "29460655",
@@ -781,7 +781,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-salicilico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "29499797",
@@ -798,7 +798,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "29642579",
@@ -814,7 +814,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "aha"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "29947134",
@@ -832,7 +832,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30130782",
@@ -848,7 +848,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30173582",
@@ -864,7 +864,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-salicilico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30213422",
@@ -880,7 +880,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-hialuronico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30336483",
@@ -896,7 +896,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30370565",
@@ -911,7 +911,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30378232",
@@ -927,7 +927,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30444533",
@@ -943,7 +943,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30466682",
@@ -959,7 +959,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30585305",
@@ -976,7 +976,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30674002",
@@ -997,7 +997,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30674003",
@@ -1013,7 +1013,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30681816",
@@ -1029,7 +1029,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30731327",
@@ -1045,7 +1045,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "30998081",
@@ -1061,7 +1061,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "31276265",
@@ -1077,7 +1077,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "31313746",
@@ -1092,7 +1092,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "31320184",
@@ -1107,7 +1107,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "31392722",
@@ -1124,7 +1124,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "31433385",
@@ -1139,7 +1139,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "31802394",
@@ -1158,7 +1158,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "31945604",
@@ -1174,7 +1174,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "31975502",
@@ -1190,7 +1190,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "vitamina-c"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "32107726",
@@ -1204,7 +1204,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "32175593",
@@ -1220,7 +1220,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "32217811",
@@ -1236,7 +1236,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "32335182",
@@ -1252,7 +1252,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "32356369",
@@ -1278,7 +1278,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "32730109",
@@ -1295,7 +1295,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "32744074",
@@ -1309,7 +1309,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "33764577",
@@ -1326,7 +1326,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "33825196",
@@ -1342,7 +1342,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "33849384",
@@ -1359,7 +1359,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "33896049",
@@ -1375,7 +1375,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "33998768",
@@ -1394,7 +1394,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "34379039",
@@ -1408,7 +1408,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "34387824",
@@ -1424,7 +1424,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "34439563",
@@ -1441,7 +1441,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "34525885",
@@ -1459,7 +1459,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "34559950",
@@ -1475,7 +1475,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "vitamina-c"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "34596890",
@@ -1491,7 +1491,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "34660626",
@@ -1510,7 +1510,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "34691199",
@@ -1524,7 +1524,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "34698021",
@@ -1540,7 +1540,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "34812859",
@@ -1556,7 +1556,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "34910367",
@@ -1572,7 +1572,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "vitamina-c"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35104917",
@@ -1589,7 +1589,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35158001",
@@ -1605,7 +1605,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35229368",
@@ -1622,7 +1622,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35335373",
@@ -1638,7 +1638,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35642229",
@@ -1661,7 +1661,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "vitamina-c"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35682048",
@@ -1675,7 +1675,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35720053",
@@ -1694,7 +1694,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35789996",
@@ -1713,7 +1713,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "aha"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35841269",
@@ -1729,7 +1729,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35854432",
@@ -1745,7 +1745,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35888607",
@@ -1761,7 +1761,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "35929658",
@@ -1778,7 +1778,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "36200921",
@@ -1794,7 +1794,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-hialuronico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "36220974",
@@ -1812,7 +1812,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "36409588",
@@ -1830,7 +1830,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "36447117",
@@ -1846,7 +1846,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "36606378",
@@ -1863,7 +1863,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "36924935",
@@ -1879,7 +1879,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "37128827",
@@ -1895,7 +1895,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "vitamina-c"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "37169404",
@@ -1913,7 +1913,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "vitamina-c"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "37276158",
@@ -1936,7 +1936,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "37315800",
@@ -1952,7 +1952,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "37457606",
@@ -1968,7 +1968,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "37487721",
@@ -1984,7 +1984,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "37550898",
@@ -2004,7 +2004,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "37717558",
@@ -2022,7 +2022,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "37903073",
@@ -2038,7 +2038,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38002296",
@@ -2054,7 +2054,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38099013",
@@ -2074,7 +2074,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38140732",
@@ -2089,7 +2089,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38154809",
@@ -2104,7 +2104,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38206142",
@@ -2120,7 +2120,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38206152",
@@ -2140,7 +2140,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38282869",
@@ -2157,7 +2157,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38299457",
@@ -2175,7 +2175,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38300170",
@@ -2196,7 +2196,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-salicilico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38453786",
@@ -2219,7 +2219,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38549597",
@@ -2236,7 +2236,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38722460",
@@ -2256,7 +2256,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38725769",
@@ -2276,7 +2276,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38772426",
@@ -2293,7 +2293,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38800358",
@@ -2311,7 +2311,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38807451",
@@ -2328,7 +2328,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38829483",
@@ -2344,7 +2344,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-hialuronico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38853652",
@@ -2359,7 +2359,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38881445",
@@ -2377,7 +2377,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38896402",
@@ -2393,7 +2393,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38905551",
@@ -2411,7 +2411,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38918942",
@@ -2428,7 +2428,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38924160",
@@ -2445,7 +2445,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "38943431",
@@ -2461,7 +2461,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39113291",
@@ -2477,7 +2477,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39128883",
@@ -2493,7 +2493,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39301780",
@@ -2509,7 +2509,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-salicilico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39348007",
@@ -2529,7 +2529,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39350932",
@@ -2546,7 +2546,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39415312",
@@ -2562,7 +2562,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39420562",
@@ -2578,7 +2578,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-salicilico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39440650",
@@ -2594,7 +2594,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39464747",
@@ -2611,7 +2611,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39542559",
@@ -2627,7 +2627,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39551973",
@@ -2650,7 +2650,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-hialuronico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "39913224",
@@ -2666,7 +2666,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "40072791",
@@ -2682,7 +2682,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "40231699",
@@ -2701,7 +2701,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "aha"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "40233838",
@@ -2733,7 +2733,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "zinc"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "40246142",
@@ -2750,7 +2750,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "40265493",
@@ -2768,7 +2768,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-hialuronico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "40408261",
@@ -2784,7 +2784,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "40707570",
@@ -2802,7 +2802,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "40730431",
@@ -2821,7 +2821,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-salicilico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "40776734",
@@ -2837,7 +2837,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "vitamina-c"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "40836652",
@@ -2854,7 +2854,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "40996222",
@@ -2874,7 +2874,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "41011144",
@@ -2893,7 +2893,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "41134517",
@@ -2908,7 +2908,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "41307217",
@@ -2928,7 +2928,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "vitamina-c"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "41315336",
@@ -2945,7 +2945,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "41362125",
@@ -2963,7 +2963,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "41463312",
@@ -2979,7 +2979,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-hialuronico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "41508749",
@@ -2996,7 +2996,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "41846007",
@@ -3016,7 +3016,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "41847987",
@@ -3032,7 +3032,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-salicilico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "41847993",
@@ -3048,7 +3048,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [],
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "42244270",
@@ -3064,7 +3064,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   },
   {
     "pmid": "42515667",
@@ -3081,6 +3081,6 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico"
     ],
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-21"
+    "comprobado": "2026-12-22"
   }
 ];
