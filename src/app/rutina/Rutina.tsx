@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { addTransitionType, startTransition, useEffect, useMemo, useState, useSyncExternalStore, ViewTransition } from "react";
+import { Avisos } from "@/components/rutina/Avisos";
 import { CieloNocturno, type Origen } from "@/components/rutina/CieloNocturno";
 import { CompartirRutina } from "@/components/rutina/CompartirRutina";
 import { GuardarRutina } from "@/components/rutina/GuardarRutina";
@@ -153,8 +154,6 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
   const presupuesto = rutina.coste.presupuesto;
   const pasado = presupuesto !== null && total > presupuesto;
 
-  const avisos = [...rutina.avisos].sort((a, b) => (a.nivel === b.nivel ? 0 : a.nivel === "importante" ? -1 : 1));
-
   const porcentajeGastado = presupuesto ? Math.min(100, (total / presupuesto) * 100) : 100;
   const pasosMomento = pasosDelMomento(rutina, momento);
   const paraCompartir = (m: Momento) =>
@@ -302,24 +301,7 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
           }}
         />
 
-        {/* Avisos */}
-        {avisos.length > 0 && (
-          <ul className="mt-6 space-y-3">
-            {avisos.map((a, i) => (
-              <li
-                key={i}
-                className={`cristal flex gap-3 rounded-2xl border-l-4 p-4 text-sm ${
-                  a.nivel === "importante" ? "border-l-amber-400 text-amber-950" : "border-l-sky-400 text-sky-950"
-                }`}
-              >
-                <span aria-hidden className="text-lg leading-none">
-                  {a.nivel === "importante" ? "⚠️" : "💡"}
-                </span>
-                <span>{a.mensaje}</span>
-              </li>
-            ))}
-          </ul>
-        )}
+        <Avisos avisos={rutina.avisos} />
 
         {/* Mañana y noche */}
         <div className="mt-12 flex flex-col items-center gap-3">
