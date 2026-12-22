@@ -212,7 +212,14 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: niacinamida al 4 % tan eficaz como clindamicina en acné inflamatorio, sin resistencias."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Trata solo de la niacinamida."
+      }
     },
     "7762914": {
       "pmid": "7762914",
@@ -817,7 +824,14 @@
         "fecha": "2026-12-21",
         "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Evalúa la niacinamida; el protector solar era la comparación."
+      }
     },
     "12113650": {
       "pmid": "12113650",
@@ -1027,7 +1041,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: papel de emolientes e hidratantes en la piel seca (R04, R05)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "ceramidas",
+          "urea"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El láctico solo se nombra por el escozor."
+      }
     },
     "14572300": {
       "pmid": "14572300",
@@ -1474,7 +1496,14 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: niacinamida al 2 % reduce la producción de grasa facial (R06)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Trata solo de la niacinamida."
+      }
     },
     "16778460": {
       "pmid": "16778460",
@@ -2275,7 +2304,17 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: cosmética basada en la evidencia: urea y glicerina, entre lo mejor estudiado para la piel seca (R05). En alemán, leído el resumen."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "glicerina",
+          "retinoide",
+          "urea",
+          "vitamina-c"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: También concluye a favor de la glicerina, el retinol y la vitamina C."
+      }
     },
     "19746672": {
       "pmid": "19746672",
@@ -2424,7 +2463,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: ingredientes de los hidratantes habituales: humectantes como la glicerina y oclusivos (R14)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "filtros-solares",
+          "glicerina"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Concluye que el protector solar es el ingrediente antiedad más activo."
+      }
     },
     "20213916": {
       "pmid": "20213916",
@@ -2693,7 +2740,14 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: revisión sistemática (Clinical Evidence 2011) de tratamientos tópicos y orales del acné."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida; el zinc solo va unido a un antibiótico."
+      }
     },
     "21533301": {
       "pmid": "21533301",
@@ -2723,7 +2777,12 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: hidratante sencilla sin receta tan eficaz como cremas barrera con receta y mucho más barata."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: La crema con ceramidas no fue mejor que una de vaselina."
+      }
     },
     "21566547": {
       "pmid": "21566547",
@@ -2930,7 +2989,15 @@
         "fecha": "2026-12-22",
         "nota": "Propuesta de Claude, aprobada por Paloma: hidratantes corporales con niacinamida y glicerina: mejoran la sequedad y la barrera; no separa los dos ingredientes (R05, R14)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "glicerina",
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Las cremas llevan niacinamida y glicerina; atribuye el beneficio a la niacinamida."
+      }
     },
     "22220462": {
       "pmid": "22220462",
@@ -3680,7 +3747,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: niacinamida en la piel: usos y efectos secundarios."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Trata solo de la niacinamida."
+      }
     },
     "25557211": {
       "pmid": "25557211",
@@ -3771,7 +3845,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: tratamientos tópicos de la rosácea, incluido el ácido azelaico (R09)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "filtros-solares"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona el azelaico (el texto completo podría hacerlo); recomienda protección solar."
+      }
     },
     "25900923": {
       "pmid": "25900923",
@@ -3922,7 +4003,15 @@
         "fecha": "2026-12-22",
         "nota": "Propuesta de Claude, aprobada por Paloma: revisión sistemática de hidratantes: urea y glicerina, las mejor documentadas; los estudios de glicerina tienen más riesgo de sesgo (R05)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "glicerina",
+          "urea"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: La urea es la mejor documentada junto con la glicerina."
+      }
     },
     "26347269": {
       "pmid": "26347269",
@@ -3951,7 +4040,12 @@
         "fecha": "2026-12-21",
         "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Trata el salicílico como peeling de consulta, no como cosmético."
+      }
     },
     "26522401": {
       "pmid": "26522401",
@@ -4183,7 +4277,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: tratamiento del acné en el embarazo: evitar retinoides (R18)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Lo recomienda como tratamiento de base del acné en el embarazo."
+      }
     },
     "27051311": {
       "pmid": "27051311",
@@ -4270,7 +4371,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: melasma y manchas posinflamatorias: tratamiento y opinión de expertos (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico",
+          "filtros-solares"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Considera esencial la protección solar."
+      }
     },
     "27373890": {
       "pmid": "27373890",
@@ -4567,7 +4676,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: niacinamida en el tratamiento del acné (R08)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Trata solo de la niacinamida."
+      }
     },
     "28318351": {
       "pmid": "28318351",
@@ -4921,7 +5037,12 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: revisión completa del melasma (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida; el tranexámico es oral y la hidroquinona, de receta."
+      }
     },
     "28789577": {
       "pmid": "28789577",
@@ -4979,7 +5100,12 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: papel de la vitamina C en la salud de la piel (R11)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Dice que la eficacia de la vitamina C tópica se conoce mal."
+      }
     },
     "28915283": {
       "pmid": "28915283",
@@ -5037,7 +5163,12 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: manchas posinflamatorias: tratamiento y prevención (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona los protectores solares (el texto completo podría hacerlo)."
+      }
     },
     "29104718": {
       "pmid": "29104718",
@@ -5125,7 +5256,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: zinc en el tratamiento del acné (R06, R08)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "zinc"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Trata solo del zinc."
+      }
     },
     "29229630": {
       "pmid": "29229630",
@@ -5212,7 +5350,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: 92 ensayos de hidratantes en dermatitis atópica: urea y glicerina, las de mayor respaldo (R05)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "glicerina",
+          "urea"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: La urea, entre las de más evidencia junto con la glicerina."
+      }
     },
     "29387602": {
       "pmid": "29387602",
@@ -5299,7 +5445,12 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: lavado y limpiadores en el acné, incluidos los de ácido salicílico (R02, R15)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: No llega a conclusiones fiables sobre los limpiadores con salicílico."
+      }
     },
     "29499797": {
       "pmid": "29499797",
@@ -5683,7 +5834,12 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: cosmecéuticos tópicos para prevenir y tratar el envejecimiento de la piel."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Solo nombra el ácido hialurónico como componente de la piel."
+      }
     },
     "30287361": {
       "pmid": "30287361",
@@ -6598,7 +6754,12 @@
         "fecha": "2026-12-21",
         "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona el azelaico (el texto completo podría hacerlo)."
+      }
     },
     "31396944": {
       "pmid": "31396944",
@@ -6774,7 +6935,12 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: revisión del melasma: los tópicos son tan eficaces como el láser y más seguros."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida; el tranexámico es oral y la hidroquinona, de receta."
+      }
     },
     "31860208": {
       "pmid": "31860208",
@@ -7229,7 +7395,14 @@
         "fecha": "2026-12-21",
         "nota": "Referencia de las reglas desde la Fase 1 (PMID y DOI comprobados en PubMed el 2026-12-21). Aceptada al migrar, sin revisión de Paloma todavía: revisable con revisar --todos."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Revisión Cochrane: evidencia de calidad baja o muy baja para salicílico, AHA, nicotinamida y zinc, sin beneficio claro; el azelaico rinde parecido a la tretinoína."
+      }
     },
     "32372509": {
       "pmid": "32372509",
@@ -7762,7 +7935,12 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: revisión sistemática del melasma: las combinaciones tópicas dan los mejores resultados (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida; el tranexámico es oral y la hidroquinona, de receta."
+      }
     },
     "33857549": {
       "pmid": "33857549",
@@ -7968,7 +8146,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: tratamiento de la hiperpigmentación: despigmentantes tópicos y fotoprotección (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "aha",
+          "despigmentante"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida."
+      }
     },
     "34077579": {
       "pmid": "34077579",
@@ -8055,7 +8241,15 @@
         "fecha": "2026-12-22",
         "nota": "Propuesta de Claude, aprobada por Paloma: crema con centella en manos secas: mejora la hidratación, sin diferencias con ceramidas; 30 personas (R13)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "centella",
+          "ceramidas"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: La crema con ceramidas mejoró la piel igual que la de centella."
+      }
     },
     "34379039": {
       "pmid": "34379039",
@@ -8142,7 +8336,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: niacinamida contra el envejecimiento y las manchas: mecanismo y evidencia clínica (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Trata solo de la niacinamida."
+      }
     },
     "34525885": {
       "pmid": "34525885",
@@ -8172,7 +8373,18 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: manchas postinflamatorias: retinoides, hidroxiácidos y protector solar son lo mejor estudiado."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "aha",
+          "despigmentante",
+          "filtros-solares",
+          "niacinamida",
+          "retinoide"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: También destaca los retinoides y los hidroxiácidos."
+      }
     },
     "34559950": {
       "pmid": "34559950",
@@ -8319,7 +8531,16 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: metaanálisis en red de 59 ensayos en melasma; ácido azelaico y vitamina C tópicos eficaces."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico",
+          "despigmentante",
+          "vitamina-c"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida; la vitamina C sale bien situada."
+      }
     },
     "34691199": {
       "pmid": "34691199",
@@ -8848,7 +9069,19 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: tratamientos tópicos de las manchas (melasma) y cómo actúan (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico",
+          "acido-salicilico",
+          "aha",
+          "despigmentante",
+          "niacinamida",
+          "vitamina-c"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: También considera eficaz el salicílico como apoyo en el melasma."
+      }
     },
     "35674757": {
       "pmid": "35674757",
@@ -8969,7 +9202,12 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: metaanálisis en red: combinaciones tópicas eficaces en acné leve o moderado."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El mandélico se estudia como peeling de consulta, no como cosmético."
+      }
     },
     "35841269": {
       "pmid": "35841269",
@@ -9293,7 +9531,12 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: retinoides tópicos antiedad: evidencia clínica (R10)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Dice que faltan ensayos que demuestren la eficacia de los retinoides cosméticos."
+      }
     },
     "36409588": {
       "pmid": "36409588",
@@ -9324,7 +9567,14 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: consenso de expertos sobre la rutina en acné, rosácea y piel sensible."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "filtros-solares"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Consenso: la fotoprotección es parte de la rutina."
+      }
     },
     "36447117": {
       "pmid": "36447117",
@@ -9382,7 +9632,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: ácido tranexámico en el melasma según la vía de uso, incluida la tópica (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "despigmentante"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida."
+      }
     },
     "36717288": {
       "pmid": "36717288",
@@ -9531,7 +9788,14 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: consenso Delphi sobre las manchas del acné; apoya ácido azelaico y retinoides."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Lo incluye entre las opciones para las marcas del acné."
+      }
     },
     "36999457": {
       "pmid": "36999457",
@@ -9648,7 +9912,18 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: fotoenvejecimiento y tratamientos tópicos: retinoides, vitamina C y protector (R10, R11)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "aha",
+          "filtros-solares",
+          "niacinamida",
+          "retinoide",
+          "vitamina-c"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Fotoprotección como base; propone añadir niacinamida y AHA, igual que la vitamina C."
+      }
     },
     "37276158": {
       "pmid": "37276158",
@@ -9948,7 +10223,12 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: barrera cutánea e hidratación: cómo repararla (R04, R05)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Solo nombra las ceramidas de la propia piel."
+      }
     },
     "37894698": {
       "pmid": "37894698",
@@ -10155,7 +10435,16 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: tratamientos del melasma, tópicos y fotoprotección (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico",
+          "despigmentante",
+          "filtros-solares"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida."
+      }
     },
     "38140732": {
       "pmid": "38140732",
@@ -10242,7 +10531,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: cuidado de la piel madura seca: limpieza suave e hidratación (R02, R04)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "ceramidas"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Respalda limpiadores e hidratantes con ceramidas en piel madura seca."
+      }
     },
     "38206152": {
       "pmid": "38206152",
@@ -10272,7 +10568,15 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: consenso internacional sobre dermocosmética antiedad (método RAND/UCLA)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "filtros-solares",
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona el zinc; recomienda protector solar en todos los casos."
+      }
     },
     "38282869": {
       "pmid": "38282869",
@@ -10332,7 +10636,15 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: hidratante con ceramidas y niacinamida junto al tratamiento del acné mejora y reduce la irritación."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "ceramidas",
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: La crema lleva ceramidas y niacinamida, no zinc."
+      }
     },
     "38300170": {
       "pmid": "38300170",
@@ -10486,7 +10798,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: acné en el embarazo: qué tratamientos evitar (retinoides) y cuáles se pueden usar (R18)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico",
+          "acido-salicilico"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida; el zinc es un suplemento oral."
+      }
     },
     "38530985": {
       "pmid": "38530985",
@@ -10544,7 +10864,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: ácido tranexámico en dermatología, incluido el uso tópico (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "despigmentante"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida."
+      }
     },
     "38667776": {
       "pmid": "38667776",
@@ -10635,7 +10962,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: niacinamida: cómo llega a la piel y evidencia clínica."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Trata solo de la niacinamida."
+      }
     },
     "38724796": {
       "pmid": "38724796",
@@ -10694,7 +11028,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: eficacia de los tratamientos tópicos en el acné leve o moderado."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico",
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona el zinc."
+      }
     },
     "38772426": {
       "pmid": "38772426",
@@ -10754,7 +11096,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: melasma: tratamiento combinado paso a paso, con despigmentantes y fotoprotección (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "despigmentante",
+          "filtros-solares"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida."
+      }
     },
     "38807451": {
       "pmid": "38807451",
@@ -10872,7 +11222,14 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: consenso sobre la rutina completa: limpieza, tratamiento, hidratación y fotoprotección."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "filtros-solares"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Consenso: la fotoprotección es parte de la rutina."
+      }
     },
     "38881445": {
       "pmid": "38881445",
@@ -10902,7 +11259,17 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: activos tópicos contra el envejecimiento cutáneo, entre ellos retinoides."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-hialuronico",
+          "niacinamida",
+          "retinoide",
+          "vitamina-c"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: También concluye a favor de la niacinamida y la vitamina C."
+      }
     },
     "38896402": {
       "pmid": "38896402",
@@ -10990,7 +11357,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: rosácea: preguntas frecuentes, incluido el cuidado de la piel (R13)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico",
+          "filtros-solares"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Recomienda el protector solar a diario en la rosácea."
+      }
     },
     "38918942": {
       "pmid": "38918942",
@@ -11019,7 +11394,14 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: ácido tranexámico al 3 % tan eficaz como hidroquinona en melasma y más seguro (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "despigmentante"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida."
+      }
     },
     "38924160": {
       "pmid": "38924160",
@@ -11467,7 +11849,14 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: tretinoína frente a otros tópicos en fotoenvejecimiento; respalda precursores como el retinal (R10)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "retinoide"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El AHA va unido a un retinoide en la misma molécula."
+      }
     },
     "39350932": {
       "pmid": "39350932",
@@ -11496,7 +11885,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: ácido tranexámico para manchas distintas del melasma (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "despigmentante"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida."
+      }
     },
     "39415312": {
       "pmid": "39415312",
@@ -11555,7 +11951,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: tratamiento farmacológico del acné: estado actual."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico",
+          "acido-salicilico"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Lo revisa junto con el salicílico."
+      }
     },
     "39440650": {
       "pmid": "39440650",
@@ -11764,7 +12168,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: cuidado de la piel con acné, también sensible: limpieza suave, hidratante y fotoprotección."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "glicerina",
+          "niacinamida"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El ácido hialurónico es de relleno inyectable; recomienda vitamina B3 y glicerina como apoyo."
+      }
     },
     "39606894": {
       "pmid": "39606894",
@@ -11997,7 +12409,12 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: fotoenvejecimiento: prevención con protector solar y tratamiento (R01)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona los protectores solares (el texto completo podría hacerlo)."
+      }
     },
     "40105778": {
       "pmid": "40105778",
@@ -12206,7 +12623,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: emolientes básicos para la piel seca: restauran hidratación y barrera (R04)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "glicerina",
+          "urea"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El láctico se nombra como humectante, no como exfoliante."
+      }
     },
     "40233838": {
       "pmid": "40233838",
@@ -12242,7 +12667,20 @@
         "fecha": "2026-12-21",
         "nota": "Aceptado por Paloma en la terminal; Claude está de acuerdo: consenso Delphi de dermatólogos sobre ingredientes."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico",
+          "acido-salicilico",
+          "aha",
+          "filtros-solares",
+          "niacinamida",
+          "retinoide",
+          "vitamina-c"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona el zinc."
+      }
     },
     "40246142": {
       "pmid": "40246142",
@@ -12305,7 +12743,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: emolientes básicos para la piel seca: mejoran hidratación y barrera (R04, R05)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "glicerina",
+          "urea"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El ácido hialurónico solo aparece en la lista de búsqueda."
+      }
     },
     "40327581": {
       "pmid": "40327581",
@@ -12425,7 +12871,14 @@
         "fecha": "2026-12-21",
         "nota": "Propuesta de Claude, aprobada por Paloma: ensayo: lípidos fisiológicos (ceramidas) tópicos refuerzan la barrera (R05)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "ceramidas"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: La crema con glicerina era la comparación: alivió la sequedad, pero no mejoró la barrera."
+      }
     },
     "40420552": {
       "pmid": "40420552",
@@ -12694,7 +13147,15 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: tratamiento de la rosácea, con y sin fármacos, incluido el cuidado de la piel (R13)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico",
+          "filtros-solares"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Considera esencial la protección solar en la rosácea."
+      }
     },
     "40843925": {
       "pmid": "40843925",
@@ -12813,7 +13274,16 @@
         "fecha": "2026-12-21",
         "nota": "Descartado primero por Paloma en la terminal; cambiado a aceptado a propuesta de Claude, aprobado por Paloma: guía/consenso oficial pertinente."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "acido-azelaico",
+          "despigmentante",
+          "filtros-solares"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida."
+      }
     },
     "41001139": {
       "pmid": "41001139",
@@ -13139,7 +13609,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: consenso mundial sobre el tratamiento de las manchas: despigmentantes y fotoprotección (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "filtros-solares"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida ni un antimanchas tópico concreto."
+      }
     },
     "41386441": {
       "pmid": "41386441",
@@ -13285,7 +13762,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: melasma en dermatología cosmética: pigmento y fotoenvejecimiento (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "despigmentante"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El resumen no menciona la niacinamida."
+      }
     },
     "41516911": {
       "pmid": "41516911",
@@ -13403,7 +13887,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: intervenciones tópicas contra el envejecimiento de la piel y su evidencia (retinoides, ácido hialurónico)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "retinoide"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: Considera no concluyente la evidencia de los hidratantes como el ácido hialurónico."
+      }
     },
     "41847987": {
       "pmid": "41847987",
@@ -13432,7 +13923,14 @@
         "fecha": "2026-12-22",
         "nota": "Decisión de Claude, sin aprobación de Paloma: manchas posinflamatorias: causas y tratamiento (R12)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "filtros-solares"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: El salicílico es un peeling de consulta; la fotoprotección es la base."
+      }
     },
     "41847993": {
       "pmid": "41847993",
@@ -13666,7 +14164,16 @@
         "fecha": "2026-12-22",
         "nota": "Propuesta de Claude, aprobada por Paloma: crema con centella, ceramida y pantenol en rosácea, junto con antibiótico oral: menos rojez; no separa lo que aporta cada ingrediente (R13)."
       },
-      "tipo_manual": null
+      "tipo_manual": null,
+      "correccion": {
+        "ingredientes": [
+          "centella",
+          "ceramidas",
+          "pantenol"
+        ],
+        "fecha": "2026-12-22",
+        "nota": "Propuesta de Claude, aprobada por Paloma: La crema combina centella, ceramida y pantenol; no separa lo que aporta cada uno."
+      }
     },
     "42976840": {
       "pmid": "42976840",

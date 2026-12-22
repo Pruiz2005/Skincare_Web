@@ -46,7 +46,7 @@ Todos los comandos se ejecutan desde `pipeline/` con `.venv/Scripts/python -m ev
 
 Que es un estudio válido y pertinente para las reglas de las búsquedas en que apareció. Cuenta para los ingredientes que esas búsquedas estudian (campo `ingredientes` de `consultas.toml`), salvo que se corrijan a mano (campo `correccion` de `evidencia.json`), y la app lo muestra como "Lo respaldan N estudios que hemos revisado". Aceptar un estudio **no cambia ninguna regla**: eso se hace en el código, a mano.
 
-Un estudio cuenta para un ingrediente si lo evalúa o si llega a una conclusión favorable sobre él. No cuenta si el ingrediente solo aparece en una lista, si es la crema de comparación o si el resultado le es desfavorable. Las fórmulas combinadas cuentan, con una nota que lo diga. Las correcciones no se pierden al repetir una búsqueda y no cambian las reglas que respalda el estudio.
+Un estudio cuenta para un ingrediente si lo evalúa o si llega a una conclusión favorable sobre él. No cuenta si el ingrediente solo aparece en una lista, si es la crema de comparación, si el resultado le es desfavorable o si los autores no ven un beneficio claro. Tampoco cuentan los peelings de consulta (salicílico, AHA) ni los retinoides de receta para el acné. Las fórmulas combinadas cuentan, con una nota que lo diga. Las correcciones no se pierden al repetir una búsqueda y no cambian las reglas que respalda el estudio.
 
 ## Opiniones de clientes (`python -m opiniones`)
 

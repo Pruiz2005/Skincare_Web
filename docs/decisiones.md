@@ -81,6 +81,11 @@ Decisión de Paloma (2026-12-21), al ver que juzgar estudios exige formación ci
 ### Revisiones de nivel moderado: decide Claude
 Decisión de Paloma (2026-12-22): las revisiones narrativas (nivel moderado) que quedan las acepta o descarta Claude con los mismos criterios, sin que Paloma apruebe cada tanda. La nota de cada decisión dice que la tomó Claude sin aprobación. Por eso la revisión de un profesional sanitario antes de publicar la app es aún más necesaria.
 
+### Ingredientes de cada estudio, corregidos a mano
+Decisión de Paloma (2026-12-22). Los ingredientes de un estudio salían solo de las búsquedas en que aparece, y muchas estudian varios a la vez: 9 de los 13 estudios que contaban para el zinc ni lo nombraban en el resumen. Ahora cada estudio puede llevar una corrección con su motivo (campo `correccion` de `evidencia.json`), que manda sobre las búsquedas. Alternativas descartadas: detectar los ingredientes por palabras (nombrar no es demostrar que funciona) y afinar solo las búsquedas (no arregla los casos sueltos).
+
+Criterios: cuenta si el estudio evalúa el ingrediente o concluye a su favor; no cuenta si solo aparece en una lista, si es la crema de comparación, si el resultado es desfavorable o si los autores no ven un beneficio claro. Las fórmulas combinadas cuentan, con una nota. Los peelings de consulta no cuentan para el salicílico ni los AHA, y los retinoides de receta para el acné no cuentan para los retinoides cosméticos. Primera revisión: 69 estudios corregidos (propuesta de Claude, aprobada por Paloma), leyendo solo los resúmenes, no los artículos completos. El zinc pasa de 13 estudios a 1 y la niacinamida, de 33 a 19.
+
 ### Revisión en la terminal
 Un comando interactivo en lugar de una página de administración, que exigiría roles y permisos nuevos.
 
@@ -131,7 +136,8 @@ Las cifras de un producto del catálogo solo aparecen si está en `pipeline/dato
 - Fase 3: revisados todos los candidatos: los de nivel alto el 2026-12-21 (propuesta de Claude, aprobada por Paloma) y las 232 revisiones narrativas de nivel moderado el 2026-12-22 (decididas por Claude sin aprobación: 108 aceptadas, 124 descartadas). Entonces había 181 estudios aceptados. **Antes de publicar la app, un profesional sanitario debe revisar lo aceptado.** Las 15 referencias de la Fase 1 se aceptaron al migrarlas, sin revisión de Paloma.
 - Fase 3: PMID 16243460 aplazado: el retinol en crema apenas pasa a la sangre. Decidir si la explicación de R18 (sin retinoides en el embarazo) menciona este matiz; la regla se mantiene por precaución.
 - Fase 3: que un profesional sanitario revise los estudios aceptados antes de publicar la app.
-- Fase 3: los ingredientes de un estudio salen de las búsquedas en que aparece, no del propio estudio. Si se queda corto, añadir en la revisión la opción de corregir los ingredientes de cada estudio.
+- Fase 3: al aceptar estudios nuevos, comprobar sus ingredientes y corregirlos si hace falta (tecla `i` en `revisar`).
+- Fase 3: mirar en el texto completo si los PMID 31392722 y 25890456 (azelaico) y 40072791 y 28917452 (filtros solares) respaldan el ingrediente que se les quitó porque el resumen no lo menciona.
 - Fase 3: búsquedas de glicerina, urea, escualano, pantenol y centella añadidas el 2026-12-22. Las 26 revisiones narrativas ya están decididas por Claude (6 aceptadas, 20 descartadas). Los 51 de nivel alto, según la propuesta de Claude aprobada por Paloma: 12 aceptados y 39 descartados. En total hay 199 estudios aceptados. Resultado contrario a tener en cuenta: PMID 11737814 (la glicerina no redujo la pérdida de agua más que el placebo); la app solo cuenta estudios a favor, así que no se ve.
 - Fase 3: el escualano sigue sin estudios que lo respalden: PubMed solo da dos resultados y ninguno sirve (el escualeno, más estudiado, es otra molécula).
 - Fase 3: las reglas no cambian de nivel solas. Cuando haya más estudios aceptados, revisar a mano si alguna regla de consenso puede subir a moderada o alta.

@@ -17,8 +17,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R08"
     ],
     "ingredientes": [
-      "niacinamida",
-      "zinc"
+      "niacinamida"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -66,8 +65,6 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [
-      "despigmentante",
-      "filtros-solares",
       "niacinamida"
     ],
     "revisado": "2026-12-21",
@@ -103,7 +100,6 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R16"
     ],
     "ingredientes": [
-      "aha",
       "ceramidas",
       "urea"
     ],
@@ -174,8 +170,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [
-      "niacinamida",
-      "zinc"
+      "niacinamida"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -307,7 +302,10 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R05"
     ],
     "ingredientes": [
-      "urea"
+      "glicerina",
+      "retinoide",
+      "urea",
+      "vitamina-c"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -341,6 +339,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [
+      "filtros-solares",
       "glicerina"
     ],
     "revisado": "2026-12-22",
@@ -361,9 +360,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R20"
     ],
     "ingredientes": [
-      "acido-azelaico",
-      "niacinamida",
-      "zinc"
+      "acido-azelaico"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -378,9 +375,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R05"
     ],
-    "ingredientes": [
-      "ceramidas"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -426,7 +421,8 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [
-      "glicerina"
+      "glicerina",
+      "niacinamida"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -523,9 +519,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [
-      "despigmentante",
-      "niacinamida",
-      "zinc"
+      "niacinamida"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -543,7 +537,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R19"
     ],
     "ingredientes": [
-      "acido-azelaico"
+      "filtros-solares"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -594,7 +588,8 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [
-      "glicerina"
+      "glicerina",
+      "urea"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -609,9 +604,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R15"
     ],
-    "ingredientes": [
-      "acido-salicilico"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -655,7 +648,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R18"
     ],
-    "ingredientes": [],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -670,7 +665,8 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R09"
     ],
     "ingredientes": [
-      "acido-azelaico"
+      "acido-azelaico",
+      "filtros-solares"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -757,8 +753,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R08"
     ],
     "ingredientes": [
-      "niacinamida",
-      "zinc"
+      "niacinamida"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -823,10 +818,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R12"
     ],
-    "ingredientes": [
-      "despigmentante",
-      "niacinamida"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -840,9 +832,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R11"
     ],
-    "ingredientes": [
-      "vitamina-c"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -872,9 +862,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R12"
     ],
-    "ingredientes": [
-      "filtros-solares"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -922,7 +910,6 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R08"
     ],
     "ingredientes": [
-      "niacinamida",
       "zinc"
     ],
     "revisado": "2026-12-22",
@@ -972,7 +959,8 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [
-      "glicerina"
+      "glicerina",
+      "urea"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -987,9 +975,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R15"
     ],
-    "ingredientes": [
-      "acido-salicilico"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -1086,9 +1072,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R14"
     ],
-    "ingredientes": [
-      "acido-hialuronico"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -1332,9 +1316,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R09",
       "R13"
     ],
-    "ingredientes": [
-      "acido-azelaico"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -1365,10 +1347,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R17",
       "R21"
     ],
-    "ingredientes": [
-      "despigmentante",
-      "niacinamida"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -1487,11 +1466,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R20"
     ],
     "ingredientes": [
-      "acido-azelaico",
-      "acido-salicilico",
-      "aha",
-      "niacinamida",
-      "zinc"
+      "acido-azelaico"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -1570,10 +1545,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R12"
     ],
-    "ingredientes": [
-      "despigmentante",
-      "niacinamida"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -1606,8 +1578,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "aha",
-      "despigmentante",
-      "niacinamida"
+      "despigmentante"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -1623,7 +1594,8 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [
-      "centella"
+      "centella",
+      "ceramidas"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -1669,7 +1641,6 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [
-      "despigmentante",
       "niacinamida"
     ],
     "revisado": "2026-12-22",
@@ -1686,9 +1657,11 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [
+      "aha",
       "despigmentante",
       "filtros-solares",
-      "niacinamida"
+      "niacinamida",
+      "retinoide"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -1741,7 +1714,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico",
       "despigmentante",
-      "niacinamida"
+      "vitamina-c"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -1907,6 +1880,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "acido-azelaico",
+      "acido-salicilico",
       "aha",
       "despigmentante",
       "niacinamida",
@@ -1961,9 +1935,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R19",
       "R20"
     ],
-    "ingredientes": [
-      "aha"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -2077,9 +2049,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R17",
       "R21"
     ],
-    "ingredientes": [
-      "retinoide"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -2097,7 +2067,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R07",
       "R13"
     ],
-    "ingredientes": [],
+    "ingredientes": [
+      "filtros-solares"
+    ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -2128,8 +2100,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [
-      "despigmentante",
-      "niacinamida"
+      "despigmentante"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2146,7 +2117,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R19",
       "R20"
     ],
-    "ingredientes": [],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -2178,6 +2151,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R11"
     ],
     "ingredientes": [
+      "aha",
+      "filtros-solares",
+      "niacinamida",
       "retinoide",
       "vitamina-c"
     ],
@@ -2287,9 +2263,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R05",
       "R14"
     ],
-    "ingredientes": [
-      "ceramidas"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -2339,8 +2313,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico",
       "despigmentante",
-      "filtros-solares",
-      "niacinamida"
+      "filtros-solares"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2387,7 +2360,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R03",
       "R06"
     ],
-    "ingredientes": [],
+    "ingredientes": [
+      "ceramidas"
+    ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -2405,8 +2380,8 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [
-      "niacinamida",
-      "zinc"
+      "filtros-solares",
+      "niacinamida"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -2440,8 +2415,8 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R08"
     ],
     "ingredientes": [
-      "niacinamida",
-      "zinc"
+      "ceramidas",
+      "niacinamida"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -2483,9 +2458,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "acido-azelaico",
-      "acido-salicilico",
-      "niacinamida",
-      "zinc"
+      "acido-salicilico"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2501,8 +2474,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [
-      "despigmentante",
-      "niacinamida"
+      "despigmentante"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2521,8 +2493,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R08"
     ],
     "ingredientes": [
-      "niacinamida",
-      "zinc"
+      "niacinamida"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2541,8 +2512,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "acido-azelaico",
-      "niacinamida",
-      "zinc"
+      "niacinamida"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2576,8 +2546,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "despigmentante",
-      "filtros-solares",
-      "niacinamida"
+      "filtros-solares"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2642,7 +2611,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R07",
       "R13"
     ],
-    "ingredientes": [],
+    "ingredientes": [
+      "filtros-solares"
+    ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
   },
@@ -2659,7 +2630,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "acido-hialuronico",
-      "retinoide"
+      "niacinamida",
+      "retinoide",
+      "vitamina-c"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2693,7 +2666,8 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R19"
     ],
     "ingredientes": [
-      "acido-azelaico"
+      "acido-azelaico",
+      "filtros-solares"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2709,8 +2683,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [
-      "despigmentante",
-      "niacinamida"
+      "despigmentante"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -2810,7 +2783,6 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R21"
     ],
     "ingredientes": [
-      "aha",
       "retinoide"
     ],
     "revisado": "2026-12-21",
@@ -2827,8 +2799,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [
-      "despigmentante",
-      "niacinamida"
+      "despigmentante"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2860,6 +2831,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R15"
     ],
     "ingredientes": [
+      "acido-azelaico",
       "acido-salicilico"
     ],
     "revisado": "2026-12-22",
@@ -2932,8 +2904,8 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R21"
     ],
     "ingredientes": [
-      "acido-hialuronico",
-      "glicerina"
+      "glicerina",
+      "niacinamida"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -2964,9 +2936,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "reglas": [
       "R01"
     ],
-    "ingredientes": [
-      "filtros-solares"
-    ],
+    "ingredientes": [],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
   },
@@ -2984,7 +2954,6 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R16"
     ],
     "ingredientes": [
-      "aha",
       "glicerina",
       "urea"
     ],
@@ -3017,8 +2986,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares",
       "niacinamida",
       "retinoide",
-      "vitamina-c",
-      "zinc"
+      "vitamina-c"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -3053,7 +3021,6 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [
-      "acido-hialuronico",
       "glicerina",
       "urea"
     ],
@@ -3072,8 +3039,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [
-      "ceramidas",
-      "glicerina"
+      "ceramidas"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -3161,7 +3127,8 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [
-      "acido-azelaico"
+      "acido-azelaico",
+      "filtros-solares"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -3180,8 +3147,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico",
       "despigmentante",
-      "filtros-solares",
-      "niacinamida"
+      "filtros-solares"
     ],
     "revisado": "2026-12-21",
     "comprobado": "2026-12-22"
@@ -3268,9 +3234,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [
-      "despigmentante",
-      "filtros-solares",
-      "niacinamida"
+      "filtros-solares"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -3302,8 +3266,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [
-      "despigmentante",
-      "niacinamida"
+      "despigmentante"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -3322,7 +3285,6 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R21"
     ],
     "ingredientes": [
-      "acido-hialuronico",
       "retinoide"
     ],
     "revisado": "2026-12-22",
@@ -3339,7 +3301,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R15"
     ],
     "ingredientes": [
-      "acido-salicilico"
+      "filtros-solares"
     ],
     "revisado": "2026-12-22",
     "comprobado": "2026-12-22"
@@ -3406,6 +3368,7 @@ export const ESTUDIOS: readonly Estudio[] = [
     ],
     "ingredientes": [
       "centella",
+      "ceramidas",
       "pantenol"
     ],
     "revisado": "2026-12-22",
