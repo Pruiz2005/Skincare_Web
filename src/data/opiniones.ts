@@ -256,5 +256,75 @@ export const OPINIONES: Opiniones = {
       }
     }
   },
-  "productos": {}
+  "productos": {
+    "fresh-soja-limpiador": {
+      "resenas": 8734,
+      "notaMedia": 4.4,
+      "recomiendan": 83,
+      "porTipoPiel": {
+        "seca": {
+          "resenas": 662,
+          "recomiendan": 84
+        },
+        "normal": {
+          "resenas": 470,
+          "recomiendan": 84
+        },
+        "mixta": {
+          "resenas": 1885,
+          "recomiendan": 84
+        },
+        "grasa": {
+          "resenas": 404,
+          "recomiendan": 80
+        }
+      }
+    },
+    "inkey-salicilico-limpiador": {
+      "resenas": 1552,
+      "notaMedia": 4.4,
+      "recomiendan": 89,
+      "porTipoPiel": {
+        "seca": {
+          "resenas": 194,
+          "recomiendan": 91
+        },
+        "normal": {
+          "resenas": 187,
+          "recomiendan": 92
+        },
+        "mixta": {
+          "resenas": 872,
+          "recomiendan": 88
+        },
+        "grasa": {
+          "resenas": 273,
+          "recomiendan": 87
+        }
+      }
+    },
+    "korres-yogur-griego-limpiador": {
+      "resenas": 4271,
+      "notaMedia": 4.6,
+      "recomiendan": 93,
+      "porTipoPiel": {
+        "seca": {
+          "resenas": 767,
+          "recomiendan": 93
+        },
+        "normal": {
+          "resenas": 483,
+          "recomiendan": 93
+        },
+        "mixta": {
+          "resenas": 2083,
+          "recomiendan": 92
+        },
+        "grasa": {
+          "resenas": 478,
+          "recomiendan": 94
+        }
+      }
+    }
+  }
 };

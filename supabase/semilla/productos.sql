@@ -1,5 +1,5 @@
 -- ARCHIVO GENERADO por scripts/catalogo/generar-catalogo.mjs (2026-12-21). No editar a mano.
--- Carga los 48 productos del catálogo y su precio estimado.
+-- Carga los 51 productos del catálogo y su precio estimado.
 --
 -- Cómo usarlo: panel de Supabase → SQL Editor → New query → pegar este archivo
 -- entero → Run. Antes hay que haber aplicado la migración de productos y precios.
@@ -21,6 +21,9 @@ values
   ('bioderma-sensibio-gel', 'Bioderma', 'Sensibio Gel Moussant', 'limpiador', 'Gel limpiador muy suave para piel sensible.', array['sensible', 'normal', 'seca'], '{}'::text[], false, array['farmacia', 'online'], 'https://images.openbeautyfacts.org/images/products/340/138/150/7565/front_en.16.400.jpg', 'https://world.openbeautyfacts.org/product/3401381507565', 'Colaboradores de Open Beauty Facts', 'CC BY-SA 3.0', 'https://world.openbeautyfacts.org/product/3401381507565', '3401381507565', '2026-12-21'),
   ('avene-cleanance-gel', 'Avène', 'Cleanance Gel Limpiador', 'limpiador', 'Gel limpiador para piel grasa con tendencia a granos.', array['grasa', 'mixta'], array['zinc'], false, array['farmacia', 'online'], 'https://images.openbeautyfacts.org/images/products/328/277/020/7712/front_fr.3.400.jpg', 'https://world.openbeautyfacts.org/product/3282770207712', 'Colaboradores de Open Beauty Facts', 'CC BY-SA 3.0', 'https://world.openbeautyfacts.org/product/3282770207712', '3282770207712', '2026-12-21'),
   ('lrp-effaclar-h-limpiador', 'La Roche-Posay', 'Effaclar H Crema Limpiadora', 'limpiador', 'Limpiador cremoso para piel resecada por tratamientos antiacné.', array['seca', 'sensible', 'mixta', 'grasa'], array['niacinamida', 'zinc'], false, array['farmacia', 'online'], 'https://images.openbeautyfacts.org/images/products/333/787/539/8961/front_fr.4.400.jpg', 'https://world.openbeautyfacts.org/product/3337875398961', 'Colaboradores de Open Beauty Facts', 'CC BY-SA 3.0', 'https://world.openbeautyfacts.org/product/3337875398961', '3337875398961', '2026-12-21'),
+  ('korres-yogur-griego-limpiador', 'KORRES', 'Greek Yoghurt Limpiador Espumoso en Crema', 'limpiador', 'Crema con yogur que hace espuma y limpia sin tirantez.', array['seca', 'normal', 'mixta'], array['pantenol'], false, array['perfumeria', 'online'], null, null, null, null, 'https://global.korres.com/products/greek-yoghurt-probiotic-foaming-cream-cleanser-150ml-1', null, '2026-12-22'),
+  ('fresh-soja-limpiador', 'fresh', 'Soy Face Cleanser', 'limpiador', 'Gel suave con soja que limpia y desmaquilla.', array['seca', 'normal', 'mixta', 'grasa'], '{}'::text[], false, array['perfumeria', 'online'], null, null, null, null, 'https://www.fresh.com/int/es/en/shop/skincare/cleansers/soy-face-cleanser-H00006238.html', null, '2026-12-22'),
+  ('inkey-salicilico-limpiador', 'The INKEY List', 'Salicylic Acid Cleanser', 'limpiador', 'Gel con ácido salicílico para poros, puntos negros y granitos.', array['grasa', 'mixta', 'normal'], array['zinc', 'acido-salicilico'], true, array['perfumeria', 'online'], null, null, null, null, 'https://eu.theinkeylist.com/products/salicylic-acid-cleanser', null, '2026-12-22'),
   ('cerave-gel-espumoso', 'CeraVe', 'Gel Limpiador Espumoso', 'limpiador', 'Gel que hace espuma y quita la grasa sin resecar; sin perfume.', array['grasa', 'mixta', 'normal'], array['ceramidas', 'acido-hialuronico', 'niacinamida'], true, array['farmacia', 'online'], null, null, null, null, 'https://www.cerave.es/todos-los-productos/limpiadores/gel-limpiador-espumoso', '3606000537750', '2026-12-21'),
   ('cerave-control-imperfecciones', 'CeraVe', 'Limpiador Control Imperfecciones', 'limpiador', 'Gel limpiador con ácido salicílico para granitos y puntos negros; sin perfume.', array['grasa', 'mixta'], array['ceramidas', 'acido-hialuronico', 'niacinamida', 'acido-salicilico'], true, array['farmacia', 'online'], null, null, null, null, 'https://www.cerave.es/todos-los-productos/control-de-imperfecciones/limpiador-control-imperfecciones', '3606000575172', '2026-12-21'),
   ('garnier-pure-active-gel-hidratante', 'Garnier', 'Pure Active Gel Limpiador Hidratante', 'limpiador', 'Gel limpiador barato de supermercado para piel grasa con granitos.', array['grasa', 'mixta'], array['acido-hialuronico', 'niacinamida', 'acido-salicilico'], true, array['supermercado', 'perfumeria'], null, null, null, null, 'https://www.garnier.es/marcas/skin-active/pure-active/gel-limpiador-hidratante', '3600542488075', '2026-12-21'),
@@ -89,6 +92,9 @@ values
   ('bioderma-sensibio-gel', 11.5, 'estimado', '2026-12-21'),
   ('avene-cleanance-gel', 13, 'estimado', '2026-12-21'),
   ('lrp-effaclar-h-limpiador', 14, 'estimado', '2026-12-21'),
+  ('korres-yogur-griego-limpiador', 24.9, 'estimado', '2026-12-21'),
+  ('fresh-soja-limpiador', 40, 'estimado', '2026-12-21'),
+  ('inkey-salicilico-limpiador', 14, 'estimado', '2026-12-21'),
   ('cerave-gel-espumoso', 11, 'estimado', '2026-12-21'),
   ('cerave-control-imperfecciones', 13.5, 'estimado', '2026-12-21'),
   ('garnier-pure-active-gel-hidratante', 8, 'estimado', '2026-12-21'),

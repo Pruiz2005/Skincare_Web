@@ -1,3 +1,14 @@
 {
-  "_nota": "Correspondencias revisadas a mano entre productos del catálogo de la app (clave) y productos de Sephora EE. UU. (ids P… de product_info.csv). Solo si es el mismo producto; el tamaño «Mini» cuenta como el mismo. Ver docs/decisiones.md."
+  "_nota": "Correspondencias revisadas a mano entre productos del catálogo de la app (clave) y productos de Sephora EE. UU. (ids P… de product_info.csv). Solo si es el mismo producto; el tamaño «Mini» cuenta como el mismo. Ver docs/decisiones.md.",
+  "korres-yogur-griego-limpiador": [
+    "P456412",
+    "P456413"
+  ],
+  "fresh-soja-limpiador": [
+    "P7880",
+    "P425894"
+  ],
+  "inkey-salicilico-limpiador": [
+    "P443833"
+  ]
 }

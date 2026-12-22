@@ -1,5 +1,5 @@
 {
- "_nota": "Listas de ingredientes copiadas literalmente de la web oficial de cada marca en España, para productos sin ficha completa en Open Beauty Facts. Ver docs/decisiones.md.",
+ "_nota": "Listas de ingredientes copiadas literalmente de la web oficial de cada marca en España (o, si la marca no tiene web española, de su web oficial europea), para productos sin ficha completa en Open Beauty Facts. Ver docs/decisiones.md.",
  "the-ordinary-niacinamida-10": {
   "url": "https://theordinary.com/es-es/niacinamide-10-zinc-1-serum-100436.html",
   "nombreEnLaWeb": "Niacinamide 10% + Zinc 1%",
@@ -34,5 +34,26 @@
   "codigoBarras": "3600542488075",
   "ingredientes": "AQUA / WATER • GLYCERIN • SODIUM METHYL COCOYL TAURATE • COCO-BETAINE • SODIUM COCOYL ISETHIONATE • SODIUM CHLORIDE • NIACINAMIDE • GLYCERYL STEARATE • PEG-100 STEARATE • PPG-5-CETETH-20 • PEG-55 PROPYLENE GLYCOL OLEATE • SODIUM CITRATE • SODIUM HYALURONATE • SODIUM HYDROXIDE • 2-OLEAMIDO-1,3-OCTADECANEDIOL • KAOLIN • COCONUT ACID • PROPYLENE GLYCOL • CAPRYLYL GLYCOL • CITRIC ACID • POLYQUATERNIUM-53 • ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER • SODIUM BENZOATE • SALICYLIC ACID • PHENOXYETHANOL • CHLORPHENESIN",
   "comprobado": "2026-12-21"
+ },
+ "korres-yogur-griego-limpiador": {
+  "url": "https://global.korres.com/products/greek-yoghurt-probiotic-foaming-cream-cleanser-150ml-1",
+  "nombreEnLaWeb": "Greek Yoghurt Probiotic Foaming Cream Cleanser 150ml",
+  "codigoBarras": null,
+  "ingredientes": "AQUA/WATER/EAU, COCO-BETAINE, SODIUM COCOYL ISETHIONATE, CETEARYL ALCOHOL, DISODIUM LAURYL SULFOSUCCINATE, ZEA MAYS (CORN) STARCH, GLYCERIN, SODIUM METHYL COCOYL TAURATE, SODIUM CHLORIDE, HYDROGENATED CASTOR OIL, MAGNESIUM ALUMINUM SILICATE, COCAMIDOPROPYL BETAINE, SCLEROTIUM GUM, ALPHA-GLUCAN OLIGOSACCHARIDE, AVENA SATIVA (OAT) MEAL EXTRACT, CAPRYLIC/CAPRIC TRIGLYCERIDE, CASTORYL MALEATE, CHLORELLA VULGARIS EXTRACT, CITRIC ACID, GLYCERYL LAURATE, GLYCERYL OLEATE CITRATE, HYDROLYZED RICE PROTEIN, LACTIC ACID, LACTOBACILLUS, LAMINARIA DIGITATA EXTRACT, LONICERA CAPRIFOLIUM (HONEYSUCKLE) FLOWER EXTRACT, LONICERA JAPONICA (HONEYSUCKLE) FLOWER EXTRACT, MALTODEXTRIN, MARIS AQUA/SEA WATER/EAU DE MER, PANTHENOL, PENTYLENE GLYCOL, PHENETHYL ALCOHOL, POLYMNIA SONCHIFOLIA ROOT JUICE, SACCHARIDE ISOMERATE, SODIUM COCOYL ALANINATE, SODIUM PHYTATE, YOGURT, YOGURT POWDER, CI 77891/TITANIUM DIOXIDE, BENZYL ALCOHOL, POTASSIUM SORBATE, SODIUM BENZOATE, PARFUM/FRAGRANCE, SODIUM HYDROXIDE.",
+  "comprobado": "2026-12-22"
+ },
+ "fresh-soja-limpiador": {
+  "url": "https://www.fresh.com/int/es/en/shop/skincare/cleansers/soy-face-cleanser-H00006238.html",
+  "nombreEnLaWeb": "Soy Face Cleanser",
+  "codigoBarras": null,
+  "ingredientes": "Aqua (Water), Coco-Glucoside, Butylene Glycol, Glycerin, Propanediol, Xanthan Gum, 1,2-Hexanediol, Polyglyceryl-10 Laurate, Centaurea Cyanus Flower Water, Cucumis Sativus (Cucumber) Fruit Extract, Helianthus Annuus (Sunflower) Seed Oil, Borago Officinalis Seed Oil, Hydrolyzed Soy Protein, Rosa Damascena Extract, Rosa Damascena Flower Water, Aloe Barbadensis Leaf Juice, Panax Ginseng Root Extract, Malva Sylvestris (Mallow) Flower Extract, Rosa Damascena Flower Oil, Tocopherol, Caprylic/Capric Triglyceride, Caprylyl Glycol, Hydrolyzed Jojoba Esters, Silica, Citric Acid, Pentylene Glycol, Caramel, Sodium Hydroxide, Sodium Benzoate, Potassium Sorbate",
+  "comprobado": "2026-12-22"
+ },
+ "inkey-salicilico-limpiador": {
+  "url": "https://eu.theinkeylist.com/products/salicylic-acid-cleanser",
+  "nombreEnLaWeb": "Salicylic Acid Cleanser - 150ml",
+  "codigoBarras": null,
+  "ingredientes": "Water (Aqua/Eau), Propanediol, Glycerin, Sodium Methyl Cocoyl Taurate, Cocamidopropyl Betaine, PEG-120 Methyl Glucose Dioleate, Salicylic Acid, PEG-150 Pentaerythrityl Tetrastearate, PEG-6 Caprylic/Capric Glycerides, Betaine, Zinc PCA, Phenoxyethanol, Sodium Chloride, Allantoin, Sodium Hydroxide, Coco-Glucoside, Glyceryl Oleate, Benzyl Alcohol, Coconut Acid, Ethylhexylglycerin, Sodium Benzoate, Citric Acid, Dehydroacetic Acid, Trisodium Ethylenediamine Disuccinate, Tocopherol, Hydrogenated Palm Glycerides Citrate.",
+  "comprobado": "2026-12-22"
  }
 }

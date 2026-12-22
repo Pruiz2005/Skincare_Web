@@ -401,6 +401,99 @@ export const PRODUCTOS: readonly Producto[] = [
     }
   },
   {
+    "id": "korres-yogur-griego-limpiador",
+    "marca": "KORRES",
+    "nombre": "Greek Yoghurt Limpiador Espumoso en Crema",
+    "categoria": "limpiador",
+    "descripcion": "Crema con yogur que hace espuma y limpia sin tirantez.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "pantenol"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 24.9,
+      "tipo": "estimado",
+      "fecha": "2026-12-21"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://global.korres.com/products/greek-yoghurt-probiotic-foaming-cream-cleanser-150ml-1",
+      "codigoBarras": null,
+      "comprobado": "2026-12-22"
+    }
+  },
+  {
+    "id": "fresh-soja-limpiador",
+    "marca": "fresh",
+    "nombre": "Soy Face Cleanser",
+    "categoria": "limpiador",
+    "descripcion": "Gel suave con soja que limpia y desmaquilla.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "mixta",
+      "grasa"
+    ],
+    "ingredientesClave": [],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 40,
+      "tipo": "estimado",
+      "fecha": "2026-12-21"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.fresh.com/int/es/en/shop/skincare/cleansers/soy-face-cleanser-H00006238.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-22"
+    }
+  },
+  {
+    "id": "inkey-salicilico-limpiador",
+    "marca": "The INKEY List",
+    "nombre": "Salicylic Acid Cleanser",
+    "categoria": "limpiador",
+    "descripcion": "Gel con ácido salicílico para poros, puntos negros y granitos.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "zinc",
+      "acido-salicilico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 14,
+      "tipo": "estimado",
+      "fecha": "2026-12-21"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://eu.theinkeylist.com/products/salicylic-acid-cleanser",
+      "codigoBarras": null,
+      "comprobado": "2026-12-22"
+    }
+  },
+  {
     "id": "cerave-gel-espumoso",
     "marca": "CeraVe",
     "nombre": "Gel Limpiador Espumoso",
