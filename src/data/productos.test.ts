@@ -3,15 +3,42 @@ import { describe, expect, it } from "vitest";
 import { CATEGORIAS_PASO } from "@/lib/dominio/rutina";
 import { PRODUCTOS } from "./productos";
 
+/** Listas de ingredientes copiadas de la web oficial de cada marca (ver docs/decisiones.md). */
+const FICHAS_WEB: unknown = JSON.parse(
+  readFileSync(new URL("../../scripts/catalogo/fichas-web.json", import.meta.url), "utf8"),
+);
+const URL_OBF = /^https:\/\/world\.openbeautyfacts\.org\/product\/(\d+)$/;
+
+function urlFichaWeb(id: string): unknown {
+  if (typeof FICHAS_WEB !== "object" || FICHAS_WEB === null) return undefined;
+  const ficha: unknown = Reflect.get(FICHAS_WEB, id);
+  return typeof ficha === "object" && ficha !== null ? Reflect.get(ficha, "url") : undefined;
+}
+
 describe("catálogo de productos", () => {
   it("ids y códigos de barras únicos", () => {
     expect(new Set(PRODUCTOS.map((p) => p.id)).size).toBe(PRODUCTOS.length);
-    expect(new Set(PRODUCTOS.map((p) => p.fuenteIngredientes.codigoBarras)).size).toBe(PRODUCTOS.length);
+    const codigos = PRODUCTOS.flatMap((p) => p.fuenteIngredientes.codigoBarras ?? []);
+    expect(new Set(codigos).size).toBe(codigos.length);
+  });
+
+  it("los ingredientes vienen de Open Beauty Facts o de la web oficial guardada, y sin ella no hay foto", () => {
+    for (const p of PRODUCTOS) {
+      const { url, codigoBarras } = p.fuenteIngredientes;
+      const obf = URL_OBF.exec(url);
+      if (obf) {
+        expect(codigoBarras, p.id).toBe(obf[1]);
+      } else {
+        expect(url, p.id).toBe(urlFichaWeb(p.id));
+        expect(p.imagen, p.id).toBeNull();
+      }
+    }
   });
 
   it("cada producto tiene fuente de ingredientes, precio positivo y al menos un tipo de piel", () => {
     for (const p of PRODUCTOS) {
-      expect(p.fuenteIngredientes.url).toMatch(/^https:\/\/world\.openbeautyfacts\.org\/product\/\d+$/);
+      expect(p.fuenteIngredientes.url).toMatch(/^https:\/\//);
+      expect(p.fuenteIngredientes.comprobado).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       expect(p.precio.euros).toBeGreaterThan(0);
       expect(p.tiposPiel.length).toBeGreaterThan(0);
     }

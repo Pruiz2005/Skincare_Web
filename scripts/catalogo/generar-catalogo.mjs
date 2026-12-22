@@ -1,11 +1,14 @@
-// Genera src/data/productos.ts a partir de las fichas descargadas de Open Beauty Facts.
+// Genera src/data/productos.ts a partir de las listas de ingredientes (INCI) guardadas.
 // Los ingredientes clave y "sin fragancia" se DETECTAN en el INCI, no se escriben a mano.
-// Datos: fichas-obf.json (descargadas de Open Beauty Facts, licencia ODbL).
+// Datos: fichas-obf.json (Open Beauty Facts, licencia ODbL; se descargan con
+// descargar-fichas-obf.mjs) y fichas-web.json (copiadas literalmente de la web oficial
+// de la marca, solo si Open Beauty Facts no tiene la ficha completa; sin foto).
 // Uso: node scripts/catalogo/generar-catalogo.mjs src/data/productos.ts [supabase/semilla/productos.sql]
 // Con el segundo argumento también genera el SQL que carga el catálogo en Supabase.
 import { readFileSync, writeFileSync } from "node:fs";
 
 const fichas = JSON.parse(readFileSync(new URL("fichas-obf.json", import.meta.url), "utf8"));
+const fichasWeb = JSON.parse(readFileSync(new URL("fichas-web.json", import.meta.url), "utf8"));
 const HOY = "2026-12-21";
 
 const PATRONES = {
@@ -39,6 +42,8 @@ const IGNORAR = {
 
 const T = ["seca", "normal", "mixta", "grasa", "sensible"];
 // [codigo, id, marca, nombre, categoria, descripcion, tiposPiel, precio, canales, extras(ingredientes declarados a mano y verificados)]
+// codigo: código de barras de la ficha de Open Beauty Facts, o "web" si los ingredientes
+// salen de fichas-web.json (con la misma clave que el id).
 const P = [
   // Desmaquillantes
   ["3600541358485", "garnier-micelar-todo-en-1", "Garnier", "Skin Active Agua Micelar Todo en 1", "desmaquillante", "Desmaquilla cara, ojos y labios sin aclarar. Muy económica.", T, 5, ["supermercado", "perfumeria"]],
@@ -93,10 +98,36 @@ const P = [
 
 const productos = [];
 const informe = [];
-for (const [codigo, id, marca, nombre, categoria, descripcion, tiposPiel, euros, canales, declarados = []] of P) {
+/** INCI, foto y fuente de un producto, según venga de Open Beauty Facts o de la web de la marca. */
+function fuenteDe(codigo, id) {
+  if (codigo === "web") {
+    const w = fichasWeb[id];
+    if (!w || !w.ingredientes || !w.url?.startsWith("https://") || !/^\d{4}-\d{2}-\d{2}$/.test(w.comprobado ?? "")) {
+      throw new Error(`Ficha web incompleta: ${id}`);
+    }
+    return {
+      inci: w.ingredientes,
+      imagen: null, // las fotos de las marcas no tienen licencia libre
+      fuenteIngredientes: { url: w.url, codigoBarras: w.codigoBarras ?? null, comprobado: w.comprobado },
+    };
+  }
   const f = fichas[codigo];
   if (!f || f.notFound) throw new Error(`Sin ficha OBF: ${codigo} ${id}`);
-  const inci = (f.ingredients_text_es || f.ingredients_text_en || f.ingredients_text_fr || f.ingredients_text || "").replace(/\s+/g, " ");
+  const fuenteUrl = `https://world.openbeautyfacts.org/product/${codigo}`;
+  return {
+    inci: f.ingredients_text_es || f.ingredients_text_en || f.ingredients_text_fr || f.ingredients_text || "",
+    imagen: f.image_front_url
+      ? { url: f.image_front_url, fuenteUrl, autoria: "Colaboradores de Open Beauty Facts", licencia: "CC BY-SA 3.0" }
+      : null,
+    fuenteIngredientes: { url: fuenteUrl, codigoBarras: codigo, comprobado: HOY },
+  };
+}
+
+const usadasWeb = new Set();
+for (const [codigo, id, marca, nombre, categoria, descripcion, tiposPiel, euros, canales, declarados = []] of P) {
+  const fuente = fuenteDe(codigo, id);
+  if (codigo === "web") usadasWeb.add(id);
+  const inci = fuente.inci.replace(/\s+/g, " ");
   const ignorar = IGNORAR[id] ?? [];
   const detectados = Object.entries(PATRONES)
     .filter(([ing, re]) => re.test(inci) && !SOLO_SI_SE_DECLARA.has(ing) && !ignorar.includes(ing))
@@ -119,26 +150,18 @@ for (const [codigo, id, marca, nombre, categoria, descripcion, tiposPiel, euros,
     sinFragancia,
     precio: { euros, tipo: "estimado", fecha: HOY },
     dondeComprar: canales,
-    imagen: f.image_front_url
-      ? {
-          url: f.image_front_url,
-          fuenteUrl: `https://world.openbeautyfacts.org/product/${codigo}`,
-          autoria: "Colaboradores de Open Beauty Facts",
-          licencia: "CC BY-SA 3.0",
-        }
-      : null,
-    fuenteIngredientes: {
-      url: `https://world.openbeautyfacts.org/product/${codigo}`,
-      codigoBarras: codigo,
-      comprobado: HOY,
-    },
+    imagen: fuente.imagen,
+    fuenteIngredientes: fuente.fuenteIngredientes,
   });
 }
+const sinUsar = Object.keys(fichasWeb).filter((k) => !k.startsWith("_") && !usadasWeb.has(k));
+if (sinUsar.length > 0) throw new Error(`Fichas web sin producto: ${sinUsar.join(", ")}`);
 
-const salida = `// ARCHIVO GENERADO a partir de fichas de Open Beauty Facts (${HOY}).
-// Los ingredientes clave y "sinFragancia" se detectaron automáticamente en la
-// lista INCI de cada ficha. Los precios son ESTIMACIONES pendientes de comprobar.
-// Imágenes: Open Beauty Facts, licencia CC BY-SA 3.0.
+const salida = `// ARCHIVO GENERADO por scripts/catalogo/generar-catalogo.mjs (${HOY}). No editar a mano.
+// Ingredientes: fichas de Open Beauty Facts o, si no hay ficha completa, la web oficial
+// de la marca (ver fuenteIngredientes). Los ingredientes clave y "sinFragancia" se
+// detectaron automáticamente en la lista INCI. Los precios son ESTIMACIONES pendientes
+// de comprobar. Imágenes: Open Beauty Facts, licencia CC BY-SA 3.0.
 import type { Producto } from "@/lib/dominio/producto";
 
 export const PRODUCTOS: readonly Producto[] = ${JSON.stringify(productos, null, 2)};
