@@ -118,7 +118,7 @@ Un producto de Sephora cuenta para un ingrediente si Sephora lo destaca como ing
 En Sephora se recomienda casi todo (el 85 % de media), así que cada cifra se compara con la media del cuidado facial y una diferencia de menos de 3 puntos se presenta como «como la media». Así un 84 % no parece un éxito especial.
 
 ### Por producto: correspondencias a mano
-Las cifras de un producto del catálogo solo aparecen si está en `pipeline/datos/opiniones-catalogo.json`, revisado a mano. De momento ninguno: los datos son de marcas de gama media y alta, y el catálogo de farmacia y supermercado; solo coincide la marca The Ordinary, con productos distintos.
+Las cifras de un producto del catálogo solo aparecen si está en `pipeline/datos/opiniones-catalogo.json`, revisado a mano. De momento hay cinco (de Korres, Fresh, The INKEY List y Clinique), añadidos al catálogo por tener muchas reseñas: los datos son de marcas de gama media y alta, y casi todo el catálogo es de farmacia y supermercado.
 
 ## Pendiente
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
