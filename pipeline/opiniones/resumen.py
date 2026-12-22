@@ -86,15 +86,25 @@ def familia(p: ProductoSephora) -> tuple[str, str]:
     return (p.marca.lower(), _MINI.sub("", p.nombre).lower())
 
 
+# Dos productos con nombres distintos son el mismo si comparten al menos tantas reseñas
+# y al menos esa fracción de las del más pequeño (una copia las comparte todas; una
+# coincidencia casual, una o dos).
+MIN_RESENAS_COMPARTIDAS = 5
+FRACCION_COMPARTIDA = 0.5
+
+
 class Familias:
     """Agrupa los ids de Sephora que son el mismo producto: los que comparten nombre (sin «Mini»)
-    o comparten reseñas. Lo segundo pilla los casos en que el nombre cambia («The Rice Wash…» y
-    «Mini Rice Wash…») o hay estuches del mismo producto, porque Sephora les copia las reseñas."""
+    o casi todas sus reseñas. Lo segundo pilla los casos en que el nombre cambia («The Rice
+    Wash…» y «Mini Rice Wash…») o hay estuches del mismo producto, porque Sephora les copia
+    las reseñas."""
 
     def __init__(self) -> None:
         self._padre: dict[str, str] = {}
         self._por_nombre: dict[tuple[str, str], str] = {}
-        self._por_resena: dict[int, str] = {}
+        self._productos_de_huella: dict[int, set[str]] = {}
+        self._huellas_de: dict[str, set[int]] = {}
+        self._cerrado = False
 
     def raiz(self, pid: str) -> str:
         self._padre.setdefault(pid, pid)
@@ -108,11 +118,30 @@ class Familias:
         if ra != rb:
             self._padre[max(ra, rb)] = min(ra, rb)
 
-    def anadir(self, p: ProductoSephora, huella: int) -> None:
+    def anadir(self, p: ProductoSephora, r: Resena) -> None:
         self._unir(p.id, self._por_nombre.setdefault(familia(p), p.id))
-        self._unir(p.id, self._por_resena.setdefault(huella, p.id))
+        self._huellas_de.setdefault(p.id, set()).add(r.huella)
+        if r.con_texto:
+            self._productos_de_huella.setdefault(r.huella, set()).add(p.id)
+        self._cerrado = False
+
+    def _unir_copias(self) -> None:
+        compartidas: dict[tuple[str, str], int] = {}
+        for pids in self._productos_de_huella.values():
+            if len(pids) > 1:
+                orden = sorted(pids)
+                for i, a in enumerate(orden):
+                    for b in orden[i + 1 :]:
+                        compartidas[(a, b)] = compartidas.get((a, b), 0) + 1
+        for (a, b), n in compartidas.items():
+            menor = min(len(self._huellas_de[a]), len(self._huellas_de[b]))
+            if n >= MIN_RESENAS_COMPARTIDAS and n >= FRACCION_COMPARTIDA * menor:
+                self._unir(a, b)
+        self._cerrado = True
 
     def contar(self, ids: Iterable[str]) -> int:
+        if not self._cerrado:
+            self._unir_copias()
         return len({self.raiz(pid) for pid in ids})
 
 
@@ -193,7 +222,7 @@ def resumir(
         usada = False
         if r.producto_id in faciales:
             general.anadir(r)
-            familias.anadir(faciales[r.producto_id], r.huella)
+            familias.anadir(faciales[r.producto_id], r)
             ids_general.add(r.producto_id)
             usada = True
         for ing in ing_de.get(r.producto_id, ()):

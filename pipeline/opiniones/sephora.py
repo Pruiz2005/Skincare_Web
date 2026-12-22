@@ -32,6 +32,23 @@ COLUMNAS_PRODUCTOS = (
     "tertiary_category",
 )
 COLUMNAS_RESENAS = ("product_id", "rating", "is_recommended", "skin_type", "submission_time", "review_text")
+# Todo lo que describe una reseña (sin el producto). El conjunto no trae un id de reseña: dos filas
+# con todos estos campos iguales son la misma reseña copiada en otro producto (p. ej. el «Mini»).
+CAMPOS_HUELLA = (
+    "rating",
+    "is_recommended",
+    "helpfulness",
+    "total_feedback_count",
+    "total_neg_feedback_count",
+    "total_pos_feedback_count",
+    "submission_time",
+    "review_text",
+    "review_title",
+    "skin_tone",
+    "eye_color",
+    "skin_type",
+    "hair_color",
+)
 
 _FECHA = re.compile(r"^\d{4}-\d{2}-\d{2}")
 
@@ -65,6 +82,8 @@ class Resena:
     huella: int
     """Identifica la reseña para no contarla dos veces: Sephora repite las mismas
     reseñas en el tamaño normal y en el «Mini» de un producto."""
+    con_texto: bool
+    """Sin texto, dos reseñas distintas pueden coincidir en todo: no se toman por copias."""
 
 
 @dataclass
@@ -151,13 +170,14 @@ def leer_resenas(rutas: list[Path], descartes: Descartes) -> Iterator[Resena]:
             ):
                 descartes.resenas += 1
                 continue
+            texto = fila["review_text"].strip()
+            campos = tuple(fila.get(c, "") for c in CAMPOS_HUELLA)
             yield Resena(
                 producto_id=fila["product_id"],
                 nota=nota,
                 recomienda=recomienda,
                 tipo_piel=_tipo_piel(fila["skin_type"]),
                 fecha=fila["submission_time"][:10],
-                huella=hash(
-                    (fila["submission_time"], fila["rating"], fila["skin_type"], fila["review_text"])
-                ),
+                huella=hash(campos if texto else (*campos, fila["product_id"])),
+                con_texto=bool(texto),
             )

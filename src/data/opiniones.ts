@@ -15,62 +15,62 @@ export const OPINIONES: Opiniones = {
   },
   "generado": "2026-12-22",
   "general": {
-    "productos": 341,
-    "resenas": 210952,
+    "productos": 429,
+    "resenas": 211171,
     "notaMedia": 4.3,
     "recomiendan": 85,
     "porTipoPiel": {
       "seca": {
-        "resenas": 29530,
+        "resenas": 29564,
         "recomiendan": 85
       },
       "normal": {
-        "resenas": 20198,
+        "resenas": 20222,
         "recomiendan": 85
       },
       "mixta": {
-        "resenas": 88918,
+        "resenas": 89043,
         "recomiendan": 86
       },
       "grasa": {
-        "resenas": 20394,
+        "resenas": 20414,
         "recomiendan": 85
       }
     }
   },
   "ingredientes": {
     "acido-hialuronico": {
-      "productos": 42,
-      "resenas": 33295,
+      "productos": 59,
+      "resenas": 33343,
       "notaMedia": 4.3,
       "recomiendan": 84,
       "porTipoPiel": {
         "seca": {
-          "resenas": 5900,
+          "resenas": 5912,
           "recomiendan": 83
         },
         "normal": {
-          "resenas": 4033,
+          "resenas": 4040,
           "recomiendan": 84
         },
         "mixta": {
-          "resenas": 16284,
+          "resenas": 16309,
           "recomiendan": 84
         },
         "grasa": {
-          "resenas": 3139,
+          "resenas": 3142,
           "recomiendan": 84
         }
       }
     },
     "acido-salicilico": {
-      "productos": 30,
-      "resenas": 22308,
+      "productos": 38,
+      "resenas": 22328,
       "notaMedia": 4.4,
       "recomiendan": 86,
       "porTipoPiel": {
         "seca": {
-          "resenas": 2317,
+          "resenas": 2318,
           "recomiendan": 88
         },
         "normal": {
@@ -78,18 +78,18 @@ export const OPINIONES: Opiniones = {
           "recomiendan": 86
         },
         "mixta": {
-          "resenas": 9134,
+          "resenas": 9145,
           "recomiendan": 86
         },
         "grasa": {
-          "resenas": 2569,
+          "resenas": 2571,
           "recomiendan": 86
         }
       }
     },
     "aha": {
-      "productos": 31,
-      "resenas": 18564,
+      "productos": 38,
+      "resenas": 18576,
       "notaMedia": 4.4,
       "recomiendan": 85,
       "porTipoPiel": {
@@ -98,15 +98,15 @@ export const OPINIONES: Opiniones = {
           "recomiendan": 85
         },
         "normal": {
-          "resenas": 1626,
+          "resenas": 1628,
           "recomiendan": 85
         },
         "mixta": {
-          "resenas": 7517,
+          "resenas": 7524,
           "recomiendan": 85
         },
         "grasa": {
-          "resenas": 2116,
+          "resenas": 2117,
           "recomiendan": 85
         }
       }
@@ -136,13 +136,13 @@ export const OPINIONES: Opiniones = {
       }
     },
     "escualano": {
-      "productos": 7,
-      "resenas": 6642,
+      "productos": 8,
+      "resenas": 6644,
       "notaMedia": 4.3,
       "recomiendan": 84,
       "porTipoPiel": {
         "seca": {
-          "resenas": 1425,
+          "resenas": 1426,
           "recomiendan": 83
         },
         "normal": {
@@ -150,7 +150,7 @@ export const OPINIONES: Opiniones = {
           "recomiendan": 85
         },
         "mixta": {
-          "resenas": 3490,
+          "resenas": 3491,
           "recomiendan": 84
         },
         "grasa": {
@@ -185,20 +185,20 @@ export const OPINIONES: Opiniones = {
     },
     "niacinamida": {
       "productos": 27,
-      "resenas": 12482,
+      "resenas": 12495,
       "notaMedia": 4.3,
       "recomiendan": 83,
       "porTipoPiel": {
         "seca": {
-          "resenas": 2224,
+          "resenas": 2229,
           "recomiendan": 81
         },
         "normal": {
-          "resenas": 1590,
+          "resenas": 1591,
           "recomiendan": 82
         },
         "mixta": {
-          "resenas": 6924,
+          "resenas": 6931,
           "recomiendan": 84
         },
         "grasa": {
@@ -232,25 +232,25 @@ export const OPINIONES: Opiniones = {
       }
     },
     "vitamina-c": {
-      "productos": 28,
-      "resenas": 10973,
+      "productos": 35,
+      "resenas": 10984,
       "notaMedia": 4.4,
       "recomiendan": 86,
       "porTipoPiel": {
         "seca": {
-          "resenas": 2309,
+          "resenas": 2311,
           "recomiendan": 87
         },
         "normal": {
-          "resenas": 1453,
+          "resenas": 1454,
           "recomiendan": 85
         },
         "mixta": {
-          "resenas": 5580,
+          "resenas": 5587,
           "recomiendan": 86
         },
         "grasa": {
-          "resenas": 1086,
+          "resenas": 1087,
           "recomiendan": 85
         }
       }

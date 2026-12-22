@@ -124,19 +124,29 @@ def test_el_ts_de_la_app_esta_al_dia() -> None:
 
 def test_producto_sephora_inmutable() -> None:
     p = ProductoSephora("P", "n", "m", "", (), "Skincare", "Cleansers", "")
+    assert p.nombre == "n"
     with pytest.raises(AttributeError):
         p.nombre = "otro"  # type: ignore[misc]
 
 
-def test_productos_que_comparten_resenas_son_el_mismo() -> None:
+def test_productos_que_comparten_casi_todas_sus_resenas_son_el_mismo() -> None:
     from opiniones.resumen import Familias
+    from opiniones.sephora import Resena
 
     def p(pid: str, nombre: str) -> ProductoSephora:
         return ProductoSephora(pid, nombre, "Tatcha", "", (), "Skincare", "Cleansers", "")
 
+    def r(huella: int, con_texto: bool = True) -> Resena:
+        return Resena("x", 5, True, None, "2020-01-01", huella, con_texto)
+
     f = Familias()
-    f.anadir(p("P1", "The Rice Wash"), huella=1)
-    f.anadir(p("P2", "Mini Rice Wash"), huella=1)  # nombre distinto, misma reseña
-    f.anadir(p("P3", "Mini The Rice Wash"), huella=2)  # mismo nombre sin «Mini»
-    f.anadir(p("P4", "Camellia Oil"), huella=3)
-    assert f.contar(["P1", "P2", "P3", "P4"]) == 2
+    for h in range(6):  # el Mini tiene copiadas las 6 reseñas del normal
+        f.anadir(p("P1", "The Rice Wash"), r(h))
+        f.anadir(p("P2", "Mini Rice Wash"), r(h))
+    f.anadir(p("P3", "Mini The Rice Wash"), r(100))  # mismo nombre sin «Mini»
+    for h in range(200, 210):
+        f.anadir(p("P4", "Camellia Oil"), r(h))
+    f.anadir(p("P4", "Camellia Oil"), r(0))  # una reseña igual por casualidad: no basta
+    f.anadir(p("P5", "Otro"), r(300, con_texto=False))
+    f.anadir(p("P1", "The Rice Wash"), r(300, con_texto=False))  # sin texto: no se toma por copia
+    assert f.contar(["P1", "P2", "P3", "P4", "P5"]) == 3
