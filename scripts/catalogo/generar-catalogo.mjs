@@ -28,7 +28,8 @@ const PATRONES = {
   glicerina: /glycerin|glycérine/i,
 };
 const FILTROS = /triazine|methoxydibenzoylmethane|octocrylene|titanium dioxide|triazone|benzotriazolyl|methoxycinnamate|hexyl benzoate|bis-benzotriazolyl/i;
-const FRAGANCIA = /parfum|fragrance/i;
+// Perfume declarado, alérgenos de perfume o aceites esenciales (p. ej. «Rosa Damascena Flower Oil»).
+const FRAGANCIA = /parfum|fragrance|linalool|limonene|citral\b|citronellol|geraniol|eugenol|coumarin|flower oil|leaf oil|peel oil/i;
 // Ingredientes que solo cuentan como "clave" si el producto se vende por ellos.
 const SOLO_SI_SE_DECLARA = new Set(["glicerina"]);
 
