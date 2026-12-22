@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { addTransitionType, startTransition, useMemo, useState, useSyncExternalStore, ViewTransition } from "react";
+import { addTransitionType, startTransition, useEffect, useMemo, useState, useSyncExternalStore, ViewTransition } from "react";
 import { CieloNocturno, type Origen } from "@/components/rutina/CieloNocturno";
 import { GuardarRutina } from "@/components/rutina/GuardarRutina";
+import { NeceserAnimado, TiraNeceser, type PiezaNeceser } from "@/components/rutina/Neceser";
 import { PasoCard } from "@/components/rutina/PasoCard";
 import { ETIQUETA_EDAD, ETIQUETA_MOMENTO, INFO_TIPO_PIEL, formatearEuros } from "@/lib/dominio/etiquetas";
 import type { Perfil } from "@/lib/dominio/perfil";
@@ -14,6 +15,7 @@ import { generarRutina } from "@/lib/motor/generar-rutina";
 import { redondear } from "@/lib/motor/seleccionar-productos";
 import { REGLAS } from "@/lib/motor/reglas";
 import { guardarPerfil, leerPerfilGuardado, perfilDesdeTexto, suscribirPerfil } from "@/lib/perfil-guardado";
+import { hayRevelado, olvidarRevelado } from "@/lib/revelar-rutina";
 import { OPCIONES_PRESUPUESTO } from "@/lib/presupuestos";
 
 const REGLAS_POR_ID: ReadonlyMap<string, Regla> = new Map(REGLAS.map((r) => [r.id, r]));
@@ -97,6 +99,9 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
   const [presupuestoLibre, setPresupuestoLibre] = useState("");
   const [momento, setMomento] = useState<Momento>("manana");
   const [origen, setOrigen] = useState<Origen | null>(null);
+  // Este componente solo se monta en el navegador (necesita el perfil guardado).
+  const [revelando, setRevelando] = useState(hayRevelado);
+  useEffect(olvidarRevelado, []);
 
   const cambiarMomento = (m: Momento, desde: Origen) => {
     if (m === momento) return;
@@ -105,6 +110,23 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
       setOrigen(desde);
       setMomento(m);
     });
+  };
+
+  const terminarRevelado = () =>
+    startTransition(() => {
+      addTransitionType("neceser");
+      setRevelando(false);
+    });
+
+  /** Va al paso; si es solo de noche (o de mañana), cambia antes de momento. */
+  const irAlPaso = (pasoId: string) => {
+    const momentos = rutina.pasos.find((p) => p.paso.id === pasoId)?.paso.momentos;
+    const otro = momentos && !momentos.includes(momento) ? momentos[0] : undefined;
+    if (otro) {
+      setOrigen(null);
+      setMomento(otro);
+    }
+    window.setTimeout(() => document.getElementById(`paso-${pasoId}`)?.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
   };
 
   const elegirProducto = (pasoId: string, productoId: string) =>
@@ -117,6 +139,13 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
 
   // Coste real con los productos que ha elegido el usuario (cada producto cuenta una vez).
   const elegidos = rutina.pasos.map((item) => elegidoPara(item, elecciones)).filter((o) => o !== null);
+  // En el orden en que se usan: primero la mañana y después lo que es solo de noche.
+  const enOrden = [...new Set(MOMENTOS.flatMap((m) => pasosDelMomento(rutina, m)))];
+  const piezas = enOrden.flatMap((item): PiezaNeceser[] => {
+    const elegido = elegidoPara(item, elecciones);
+    return elegido ? [{ pasoId: item.paso.id, titulo: item.paso.titulo, producto: elegido.producto }] : [];
+  });
+  const sinProducto = enOrden.filter((i) => !elegidoPara(i, elecciones)).map((i) => i.paso.titulo);
   const total = redondear(
     [...new Map(elegidos.map((o) => [o.producto.id, o.producto.precio.euros])).values()].reduce((s, x) => s + x, 0),
   );
@@ -132,6 +161,11 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
     <ViewTransition enter={TRANSICION_PAGINA} exit={TRANSICION_PAGINA} default="none">
       <div className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
         <CieloNocturno noche={momento === "noche"} origen={origen} />
+        {revelando && (
+          <ViewTransition exit={{ neceser: "telon", default: "none" }} default="none">
+            <NeceserAnimado piezas={piezas} onTerminar={terminarRevelado} />
+          </ViewTransition>
+        )}
         {/* Cabecera */}
         <div className="flex animate-aparecer flex-wrap items-end justify-between gap-4">
           <div>
@@ -153,6 +187,8 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
             ↺ Cambiar mis respuestas
           </Link>
         </div>
+
+        <TiraNeceser piezas={piezas} sinProducto={sinProducto} oculta={revelando} onIr={irAlPaso} />
 
         {/* Filtro de presupuesto */}
         <section

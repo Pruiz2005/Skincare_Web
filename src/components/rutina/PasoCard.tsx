@@ -54,7 +54,7 @@ function Nodo({ numero, momento }: { numero: number; momento: Momento }) {
 /** Versión reducida para un paso que ya se ha mostrado completo por la mañana. */
 function PasoRepetido({ numero, momento, item, elegido }: Pick<Props, "numero" | "momento" | "item" | "elegido">) {
   return (
-    <li className="flex animate-aparecer items-center gap-3 sm:gap-4" style={{ animationDelay: `${numero * 60}ms` }}>
+    <li id={`paso-${item.paso.id}`} className="scroll-mt-24 flex animate-aparecer items-center gap-3 sm:gap-4" style={{ animationDelay: `${numero * 60}ms` }}>
       <Nodo numero={numero} momento={momento} />
       <div className="cristal flex min-w-0 flex-1 items-center gap-3 rounded-2xl p-3 sm:p-4">
         {elegido && <FotoProducto producto={elegido.producto} tamano={48} />}
@@ -87,7 +87,7 @@ export function PasoCard({
   const reglasDelPaso = paso.reglas.map((id) => reglas.get(id)).filter((r): r is Regla => r !== undefined);
 
   return (
-    <li className="flex animate-aparecer gap-3 sm:gap-4" style={{ animationDelay: `${numero * 60}ms` }}>
+    <li id={`paso-${paso.id}`} className="scroll-mt-24 flex animate-aparecer gap-3 sm:gap-4" style={{ animationDelay: `${numero * 60}ms` }}>
       <Nodo numero={numero} momento={momento} />
       <div className="cristal min-w-0 flex-1 rounded-3xl p-4 transition duration-300 hover:shadow-[0_20px_50px_-14px_rgb(124_58_237/0.35)] sm:p-6">
         <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
