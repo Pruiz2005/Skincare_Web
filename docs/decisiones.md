@@ -116,17 +116,16 @@ Un interruptor mañana/noche muestra un momento cada vez, como una línea de tie
 ### Opiniones aparte de la evidencia
 Decisión de Paloma: la app muestra lo que opinan quienes han usado los productos, a partir de su trabajo anterior con reseñas de Sephora ([Pruiz2005/Sephora](https://github.com/Pruiz2005/Sephora)). Las opiniones no son evidencia científica (quien escribe suele estar muy contento o muy enfadado, algunas reseñas vienen de productos regalados, son de EE. UU. y de 2008 a 2023), así que se muestran en un bloque propio, después de los estudios, con ese aviso, y no intervienen en el motor de reglas.
 
-### Solo cifras, nunca textos
-Datos: «Sephora Products and Skincare Reviews» (Nady Inky, Kaggle, CC BY 4.0), en la versión de unas 285 000 reseñas que usó Paloma. Los CSV se guardan fuera de git (`pipeline/datos-externos/`). Solo se guardan cifras agregadas (reseñas, nota media, % que lo recomienda y desglose por tipo de piel): los textos de las reseñas son de quienes las escribieron. Se cita la fuente en cada bloque y en el pie.
+### Una opinión real por producto, no cifras
+Decisión de Paloma, que sustituye a la anterior («solo cifras, nunca textos»): los porcentajes eran casi iguales en todos los productos y decían poco. Ahora cada producto enseña un fragmento corto (25 palabras como mucho) de una reseña real, traducido al español, con el tipo de piel y el año. Si hay varias, sale la de alguien con el mismo tipo de piel. Datos: «Sephora Products and Skincare Reviews» (Nady Inky, Kaggle, CC BY 4.0), con los CSV fuera de git (`pipeline/datos-externos/`).
 
-### Por ingrediente: solo productos que lo destacan
-Un producto de Sephora cuenta para un ingrediente si Sephora lo destaca como ingrediente clave o si va en su nombre, no por aparecer en cualquier punto de la lista INCI (muchos llevan trazas de ácido hialurónico o vitamina C). Solo cuidado facial; los productos que comparten nombre (sin «Mini») o casi todas sus reseñas (al menos 5 y la mitad de las del más pequeño) son el mismo producto, porque Sephora copia las reseñas al tamaño «Mini» y a los estuches, y cada reseña cuenta una vez. Como el conjunto no trae un id de reseña, una reseña se reconoce por todos sus campos; las que no tienen texto nunca se toman por copias. Mínimos: 3 productos y 200 reseñas por ingrediente, 50 por producto o por tipo de piel. Alternativa descartada: clasificar el texto con un modelo (como en el trabajo original), que añade dependencias y no mejora una cifra que ya da cada reseña (si lo recomienda).
+**Riesgo conocido:** los textos son de quienes los escribieron y no es seguro que quien publicó el conjunto pudiera ceder sus derechos. Usar fragmentos cortos y citar la fuente reduce el riesgo, no lo elimina.
 
-### Comparar con la media
-En Sephora se recomienda casi todo (el 85 % de media), así que cada cifra se compara con la media del cuidado facial y una diferencia de menos de 3 puntos se presenta como «como la media». Así un 84 % no parece un éxito especial.
+### Decir siempre de qué producto habla la opinión
+Casi todo el catálogo es de farmacia y supermercado y no está en Sephora EE. UU. Solo cuatro productos (de Korres, Fresh, The INKEY List y Clinique; correspondencias a mano en `pipeline/datos/opiniones-catalogo.json`) tienen opiniones propias. Los demás enseñan una sobre otro producto que destaca el mismo ingrediente, con su nombre encima de la cita y avisando de que no es el recomendado. Las críticas al olor, la textura, el envase o el precio solo se usan en opiniones del propio producto. Si no hay ninguna adecuada, no sale nada.
 
-### Por producto: correspondencias a mano
-Las cifras de un producto del catálogo solo aparecen si está en `pipeline/datos/opiniones-catalogo.json`, revisado a mano. De momento hay cinco (de Korres, Fresh, The INKEY List y Clinique), añadidos al catálogo por tener muchas reseñas: los datos son de marcas de gama media y alta, y casi todo el catálogo es de farmacia y supermercado.
+### Elegidas y traducidas a mano, comprobadas por un script
+La lista (`pipeline/datos/opiniones-elegidas.json`) la propuso Claude y la aprobó Paloma el 2026-12-22, con dos ajustes por los que Claude cambió después diez opiniones. Incluye críticas además de elogios, y no usa reseñas que prometan curar algo, den consejos médicos o digan venir de un producto regalado. `python -m opiniones preparar` comprueba que cada fragmento está tal cual en una sola reseña de ese producto, que no se repite y que el ingrediente coincide. No se puede comprobar que cada persona usara el producto, y la app lo dice.
 
 ## 2026-12-22 · Versión de prueba publicada
 
@@ -147,6 +146,7 @@ Mientras `VERSION_PRUEBA` (`src/lib/version-prueba.ts`) sea `true`, todas las p�
 - Volver a aplicar `supabase/semilla/productos.sql` en el SQL Editor cada vez que cambie el catálogo.
 - Revisar con regularidad las fórmulas, que las marcas cambian.
 - Opiniones: añadir al catálogo productos con muchas reseñas en Sephora que también se vendan en España (con su comprobación de ingredientes) y enlazarlos en `pipeline/datos/opiniones-catalogo.json`.
+- Opiniones: en la revisión legal, consultar si se pueden mostrar fragmentos traducidos de reseñas de terceros.
 - Fase 2: mostrar las rutinas guardadas y cargar el perfil de la cuenta al entrar desde otro dispositivo (volviendo a preguntar embarazo e isotretinoína, que no están en el servidor).
 - Fase 3: revisados todos los candidatos: los de nivel alto el 2026-12-21 (propuesta de Claude, aprobada por Paloma) y las 232 revisiones narrativas de nivel moderado el 2026-12-22 (decididas por Claude sin aprobación: 108 aceptadas, 124 descartadas). Entonces había 181 estudios aceptados. **Antes de publicar la app, un profesional sanitario debe revisar lo aceptado.** Las 15 referencias de la Fase 1 se aceptaron al migrarlas, sin revisión de Paloma.
 - Fase 3: PMID 16243460 aplazado: el retinol en crema apenas pasa a la sangre. Decidir si la explicación de R18 (sin retinoides en el embarazo) menciona este matiz; la regla se mantiene por precaución.

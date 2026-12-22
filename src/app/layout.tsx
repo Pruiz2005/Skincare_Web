@@ -80,7 +80,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               >
                 Sephora Products and Skincare Reviews
               </a>{" "}
-              (Nady Inky, Kaggle, CC BY 4.0), reseñas de Sephora EE. UU. resumidas en cifras. No son evidencia
+              (Nady Inky, Kaggle, CC BY 4.0), fragmentos de reseñas de Sephora EE. UU., traducidos por nosotros. No son evidencia
               científica.
             </p>
             <p>

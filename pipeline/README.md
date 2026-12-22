@@ -50,12 +50,13 @@ Un estudio cuenta para un ingrediente si lo evalúa o si llega a una conclusión
 
 ## Opiniones de clientes (`python -m opiniones`)
 
-Resume en cifras las reseñas de Sephora EE. UU. del conjunto [Sephora Products and Skincare Reviews](https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews) (Nady Inky, Kaggle, CC BY 4.0). No son evidencia científica: la app las muestra aparte y no cambian ninguna regla (ver `docs/decisiones.md`).
+Fragmentos cortos de reseñas reales de Sephora EE. UU., traducidos, del conjunto [Sephora Products and Skincare Reviews](https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews) (Nady Inky, Kaggle, CC BY 4.0). No son evidencia científica: la app los muestra aparte y no cambian ninguna regla (ver `docs/decisiones.md`).
 
 1. Descarga de Kaggle `product_info.csv` y los `reviews_*.csv` y ponlos en `datos-externos/sephora/` (fuera de git: pesan mucho y no son nuestros).
-2. `.venv/Scripts/python -m opiniones resumir`: calcula las cifras por ingrediente (y por producto del catálogo, según `datos/opiniones-catalogo.json`) y las guarda en `datos/opiniones.json`. Solo cifras, nunca textos de reseñas.
-3. `.venv/Scripts/python -m opiniones exportar`: genera `src/data/opiniones.ts`. `--comprobar` solo verifica que está al día.
-4. Commit de `datos/opiniones.json` y `src/data/opiniones.ts`.
+2. Edita a mano `datos/opiniones-elegidas.json`: producto de la app, id de Sephora, ingrediente que comparten (`null` si es el mismo producto), fragmento literal en inglés y su traducción.
+3. `.venv/Scripts/python -m opiniones preparar`: comprueba cada fragmento con las reseñas y genera `datos/opiniones.json`. Si algo no coincide, no guarda nada.
+4. `.venv/Scripts/python -m opiniones exportar`: genera `src/data/opiniones.ts`. `--comprobar` solo verifica que está al día.
+5. Commit de los dos JSON y de `src/data/opiniones.ts`.
 
 Para enlazar un producto del catálogo con Sephora, añade a `datos/opiniones-catalogo.json` su id de la app y los ids de Sephora (`P…`, de `product_info.csv`) del mismo producto, incluido el tamaño «Mini» si lo hay.
 

@@ -5,12 +5,11 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from opiniones.resumen import Resumen
-
 RAIZ_PIPELINE = Path(__file__).resolve().parent.parent
 RAIZ_APP = RAIZ_PIPELINE.parent
 CARPETA_SEPHORA = RAIZ_PIPELINE / "datos-externos" / "sephora"
 ARCHIVO_CATALOGO = RAIZ_PIPELINE / "datos" / "opiniones-catalogo.json"
+ARCHIVO_ELEGIDAS = RAIZ_PIPELINE / "datos" / "opiniones-elegidas.json"
 ARCHIVO_JSON = RAIZ_PIPELINE / "datos" / "opiniones.json"
 ARCHIVO_TS = RAIZ_APP / "src" / "data" / "opiniones.ts"
 
@@ -24,7 +23,7 @@ FUENTE: dict[str, str] = {
 
 CABECERA = """\
 // ARCHIVO GENERADO por `python -m opiniones exportar` (pipeline/). No editar a mano.
-// Cifras de opinión de clientes de Sephora EE. UU. (sin textos de las reseñas).
+// Fragmentos cortos de reseñas reales de Sephora EE. UU., elegidos y traducidos a mano.
 // No son evidencia científica: se muestran aparte y no cambian ninguna recomendación.
 import type { Opiniones } from "@/lib/dominio/opiniones";
 
@@ -53,14 +52,8 @@ def leer_catalogo(ruta: Path = ARCHIVO_CATALOGO) -> dict[str, list[str]]:
     return catalogo
 
 
-def a_json(resumen: Resumen, generado: str) -> dict[str, object]:
-    return {
-        "fuente": {**FUENTE, "desde": resumen.desde[:7], "hasta": resumen.hasta[:7]},
-        "generado": generado,
-        "general": resumen.general,
-        "ingredientes": resumen.ingredientes,
-        "productos": resumen.productos,
-    }
+def a_json(opiniones: list[dict[str, object]]) -> dict[str, object]:
+    return {"fuente": FUENTE, "opiniones": opiniones}
 
 
 def texto_json(datos: dict[str, object]) -> str:
@@ -68,4 +61,20 @@ def texto_json(datos: dict[str, object]) -> str:
 
 
 def generar_ts(datos: object) -> str:
-    return CABECERA + json.dumps(datos, ensure_ascii=False, indent=2) + ";\n"
+    """La app recibe las opiniones agrupadas por producto y solo con lo que enseña."""
+    if not isinstance(datos, dict) or not isinstance(datos.get("opiniones"), list):
+        raise ErrorCatalogo(f"{ARCHIVO_JSON.name}: formato no válido")
+    productos: dict[str, list[dict[str, object]]] = {}
+    for o in datos["opiniones"]:
+        productos.setdefault(o["producto"], []).append(
+            {
+                "texto": o["traduccion"],
+                "sobre": None
+                if o["ingrediente"] is None
+                else {"nombre": o["sobre"], "ingrediente": o["ingrediente"]},
+                "tipoPiel": o["tipoPiel"],
+                "anio": int(o["fecha"][:4]),
+            }
+        )
+    salida = {"fuente": datos["fuente"], "productos": productos}
+    return CABECERA + json.dumps(salida, ensure_ascii=False, indent=2) + ";\n"

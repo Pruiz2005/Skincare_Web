@@ -4,345 +4,558 @@
     "autoria": "Nady Inky (Kaggle)",
     "url": "https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews",
     "licencia": "CC BY 4.0",
-    "tienda": "Sephora (Estados Unidos)",
-    "desde": "2008-08",
-    "hasta": "2023-03"
+    "tienda": "Sephora (Estados Unidos)"
   },
-  "generado": "2026-12-22",
-  "general": {
-    "productos": 429,
-    "resenas": 211171,
-    "notaMedia": 4.3,
-    "recomiendan": 85,
-    "porTipoPiel": {
-      "seca": {
-        "resenas": 29564,
-        "recomiendan": 85
-      },
-      "normal": {
-        "resenas": 20222,
-        "recomiendan": 85
-      },
-      "mixta": {
-        "resenas": 89043,
-        "recomiendan": 86
-      },
-      "grasa": {
-        "resenas": 20414,
-        "recomiendan": 85
-      }
+  "opiniones": [
+    {
+      "producto": "korres-yogur-griego-limpiador",
+      "ingrediente": null,
+      "sobre": "KORRES Greek Yoghurt Foaming Cream Cleanser",
+      "sephora": "P456412",
+      "original": "Super hydrating and gentle, best face wash I’ve ever used by far",
+      "traduccion": "Muy hidratante y suave, con diferencia el mejor limpiador facial que he usado",
+      "estrellas": 5,
+      "tipoPiel": "seca",
+      "fecha": "2018-03-14"
+    },
+    {
+      "producto": "korres-yogur-griego-limpiador",
+      "ingrediente": null,
+      "sobre": "KORRES Greek Yoghurt Foaming Cream Cleanser",
+      "sephora": "P456412",
+      "original": "I have combination skin and this left my skin a little dry. I do LOVE the smell so much!",
+      "traduccion": "Tengo la piel mixta y me la dejó un poco seca. ¡El olor me ENCANTA!",
+      "estrellas": 3,
+      "tipoPiel": "mixta",
+      "fecha": "2015-02-23"
+    },
+    {
+      "producto": "korres-yogur-griego-limpiador",
+      "ingrediente": null,
+      "sobre": "KORRES Greek Yoghurt Foaming Cream Cleanser",
+      "sephora": "P456412",
+      "original": "the smell is incredible; very fresh and luxurious at the same time",
+      "traduccion": "El olor es increíble: muy fresco y lujoso a la vez",
+      "estrellas": 5,
+      "tipoPiel": "grasa",
+      "fecha": "2016-08-09"
+    },
+    {
+      "producto": "fresh-soja-limpiador",
+      "ingrediente": null,
+      "sobre": "fresh Soy Hydrating Gentle Face Cleanser",
+      "sephora": "P7880",
+      "original": "Works good and smells great but it is overpriced! It finishes so quickly",
+      "traduccion": "Funciona bien y huele genial, ¡pero es demasiado caro! Se acaba muy rápido",
+      "estrellas": 4,
+      "tipoPiel": "mixta",
+      "fecha": "2020-06-22"
+    },
+    {
+      "producto": "fresh-soja-limpiador",
+      "ingrediente": null,
+      "sobre": "fresh Soy Hydrating Gentle Face Cleanser",
+      "sephora": "P7880",
+      "original": "Doesn’t dry my skin out, leaves it feeling clean and soft.",
+      "traduccion": "No me reseca la piel, la deja limpia y suave.",
+      "estrellas": 5,
+      "tipoPiel": "grasa",
+      "fecha": "2021-04-02"
+    },
+    {
+      "producto": "fresh-soja-limpiador",
+      "ingrediente": null,
+      "sobre": "fresh Soy Hydrating Gentle Face Cleanser",
+      "sephora": "P7880",
+      "original": "Super weird consistency, doesn’t feel like it’s even cleaning my face.",
+      "traduccion": "Tiene una consistencia rarísima, no da la sensación de que limpie la cara.",
+      "estrellas": 2,
+      "tipoPiel": "seca",
+      "fecha": "2021-05-28"
+    },
+    {
+      "producto": "inkey-salicilico-limpiador",
+      "ingrediente": null,
+      "sobre": "The INKEY List Salicylic Acid Acne + Pore Cleanser",
+      "sephora": "P443833",
+      "original": "This cleanser really dries out my skin after just one use.",
+      "traduccion": "Este limpiador me reseca mucho la piel con un solo uso.",
+      "estrellas": 3,
+      "tipoPiel": "mixta",
+      "fecha": "2020-04-20"
+    },
+    {
+      "producto": "inkey-salicilico-limpiador",
+      "ingrediente": null,
+      "sobre": "The INKEY List Salicylic Acid Acne + Pore Cleanser",
+      "sephora": "P443833",
+      "original": "doesnt strip the skin of moisture at all",
+      "traduccion": "No le quita nada de hidratación a la piel",
+      "estrellas": 5,
+      "tipoPiel": "seca",
+      "fecha": "2020-10-19"
+    },
+    {
+      "producto": "clinique-dramatically-different-gel",
+      "ingrediente": null,
+      "sobre": "CLINIQUE Dramatically Different Moisturizing Gel",
+      "sephora": "P122900",
+      "original": "it provides just the right about of moisture without leaving me feeling greasy",
+      "traduccion": "Aporta la hidratación justa sin dejarme sensación grasa",
+      "estrellas": 5,
+      "tipoPiel": "grasa",
+      "fecha": "2015-07-24"
+    },
+    {
+      "producto": "clinique-dramatically-different-gel",
+      "ingrediente": null,
+      "sobre": "CLINIQUE Dramatically Different Moisturizing Gel",
+      "sephora": "P122900",
+      "original": "It gives me just enough moisture without making me shiny mid day.",
+      "traduccion": "Me da la hidratación justa sin que me salgan brillos a mediodía.",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2020-01-15"
+    },
+    {
+      "producto": "clinique-dramatically-different-gel",
+      "ingrediente": null,
+      "sobre": "CLINIQUE Dramatically Different Moisturizing Gel",
+      "sephora": "P122900",
+      "original": "This product made my skin sticky and the smell of it is horrible.",
+      "traduccion": "Este producto me dejó la piel pegajosa y huele fatal.",
+      "estrellas": 2,
+      "tipoPiel": "seca",
+      "fecha": "2020-02-17"
+    },
+    {
+      "producto": "cerave-limpiador-hidratante",
+      "ingrediente": "ceramidas",
+      "sobre": "Glow Recipe Avocado Ceramide Moisture Barrier Cleanser",
+      "sephora": "P503634",
+      "original": "This cleanser is creamy, sudsy, and leaves my skin feeling so clean and hydrated.",
+      "traduccion": "Es un limpiador cremoso y con espuma, y me deja la piel muy limpia e hidratada.",
+      "estrellas": 5,
+      "tipoPiel": "seca",
+      "fecha": "2022-12-30"
+    },
+    {
+      "producto": "cerave-gel-espumoso",
+      "ingrediente": "ceramidas",
+      "sobre": "iNNBEAUTY PROJECT Keep It Clean Hydrating Gel Cleanser with Ceramides & 10 Amino Acids",
+      "sephora": "P500687",
+      "original": "Leaves my skin feeling clean without drying it out.",
+      "traduccion": "Me deja la piel limpia sin resecarla.",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2022-06-29"
+    },
+    {
+      "producto": "cerave-sa-limpiador",
+      "ingrediente": "acido-salicilico",
+      "sobre": "Murad AHA/BHA Exfoliating Cleanser",
+      "sephora": "P4010",
+      "original": "It helps reduce my pores and make my skin look brighter.",
+      "traduccion": "Ayuda a reducir mis poros y a que la piel se vea más luminosa.",
+      "estrellas": 5,
+      "tipoPiel": "normal",
+      "fecha": "2014-06-06"
+    },
+    {
+      "producto": "cerave-control-imperfecciones",
+      "ingrediente": "acido-salicilico",
+      "sobre": "Murad Acne Control Clarifying Cleanser",
+      "sephora": "P4016",
+      "original": "It does not dry out or strip my skin.",
+      "traduccion": "No reseca ni castiga la piel.",
+      "estrellas": 4,
+      "tipoPiel": "mixta",
+      "fecha": "2013-11-01"
+    },
+    {
+      "producto": "garnier-pure-active-gel-hidratante",
+      "ingrediente": "acido-salicilico",
+      "sobre": "Skinfix Acne+ 2% BHA + Azelaic Acid + Niacinamide + AHA Cleanser",
+      "sephora": "P476415",
+      "original": "My face definitely felt clean after washing it but for me I literally did nothing for my face other than cleaning it.",
+      "traduccion": "Noté la cara limpia después de lavármela, pero a mí no me hizo nada más que limpiarla.",
+      "estrellas": 2,
+      "tipoPiel": "mixta",
+      "fecha": "2022-07-28"
+    },
+    {
+      "producto": "vichy-normaderm-gel",
+      "ingrediente": "acido-salicilico",
+      "sobre": "Murad AHA/BHA Exfoliating Cleanser",
+      "sephora": "P4010",
+      "original": "It is gentle enough to use every day, yet exfoliates and leaves my skin with a clean glow",
+      "traduccion": "Es lo bastante suave para usarlo a diario, pero exfolia y deja la piel limpia y luminosa",
+      "estrellas": 5,
+      "tipoPiel": "seca",
+      "fecha": "2010-12-23"
+    },
+    {
+      "producto": "lrp-effaclar-h-limpiador",
+      "ingrediente": "niacinamida",
+      "sobre": "Skinfix Acne+ 2% BHA + Azelaic Acid + Niacinamide + AHA Cleanser",
+      "sephora": "P476415",
+      "original": "this is gentle enough that it doesn’t irritate my skin",
+      "traduccion": "Es lo bastante suave como para no irritarme la piel",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2023-01-28"
+    },
+    {
+      "producto": "cerave-crema-hidratante",
+      "ingrediente": "ceramidas",
+      "sobre": "Dr. Zenovia Skincare Peptide + Ceramide Repairing Moisturizer",
+      "sephora": "P464238",
+      "original": "This goes on easily and absorbs quickly. My skin felt hydrated",
+      "traduccion": "Se extiende con facilidad y se absorbe rápido. Noté la piel hidratada",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2022-06-20"
+    },
+    {
+      "producto": "cerave-locion-hidratante",
+      "ingrediente": "ceramidas",
+      "sobre": "Dr. Zenovia Skincare Peptide + Ceramide Repairing Moisturizer",
+      "sephora": "P464238",
+      "original": "it does not feel greasy. Face feels plumper and smoother already!",
+      "traduccion": "No se nota grasa. ¡Ya noto la cara más jugosa y más suave!",
+      "estrellas": 5,
+      "tipoPiel": "normal",
+      "fecha": "2022-09-13"
+    },
+    {
+      "producto": "neutrogena-hydro-boost",
+      "ingrediente": "acido-hialuronico",
+      "sobre": "Biossance Squalane + Probiotic Balancing Gel Moisturizer",
+      "sephora": "P416561",
+      "original": "this gel moisturizer hydrates without being oily or greasy at all.",
+      "traduccion": "Esta hidratante en gel hidrata sin ser nada grasa.",
+      "estrellas": 5,
+      "tipoPiel": "grasa",
+      "fecha": "2018-08-29"
+    },
+    {
+      "producto": "deliplus-crema-hialuronico",
+      "ingrediente": "acido-hialuronico",
+      "sobre": "Tatcha Indigo Overnight Repair Serum in Cream Treatment",
+      "sephora": "P474377",
+      "original": "Thick, moisturizing, leaves your skin bouncy and supple",
+      "traduccion": "Densa e hidratante, deja la piel elástica y flexible",
+      "estrellas": 5,
+      "tipoPiel": "seca",
+      "fecha": "2021-08-24"
+    },
+    {
+      "producto": "the-ordinary-nmf",
+      "ingrediente": "acido-hialuronico",
+      "sobre": "Tatcha Indigo Overnight Repair Serum in Cream Treatment",
+      "sephora": "P474377",
+      "original": "it does not leave a sticky residue on your skin.",
+      "traduccion": "No deja restos pegajosos en la piel.",
+      "estrellas": 5,
+      "tipoPiel": "seca",
+      "fecha": "2022-10-05"
+    },
+    {
+      "producto": "isntree-hialuronico-crema",
+      "ingrediente": "acido-hialuronico",
+      "sobre": "Biossance Squalane + Probiotic Balancing Gel Moisturizer",
+      "sephora": "P416561",
+      "original": "I love how it’s lightweight yet deeply hydrates your skin.",
+      "traduccion": "Me encanta que sea ligera y aun así hidrate la piel en profundidad.",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2020-04-23"
+    },
+    {
+      "producto": "lrp-hyalu-b5-crema",
+      "ingrediente": "acido-hialuronico",
+      "sobre": "Tatcha Indigo Overnight Repair Serum in Cream Treatment",
+      "sephora": "P474377",
+      "original": "After using for 3 weeks morning and night nothing has changed.",
+      "traduccion": "Después de usarla 3 semanas, mañana y noche, no ha cambiado nada.",
+      "estrellas": 2,
+      "tipoPiel": "mixta",
+      "fecha": "2022-10-28"
+    },
+    {
+      "producto": "clinique-moisture-surge-100h",
+      "ingrediente": "acido-hialuronico",
+      "sobre": "Biossance Squalane + Probiotic Balancing Gel Moisturizer",
+      "sephora": "P416561",
+      "original": "it doesn’t make me feel oily throughout the day with my makeup",
+      "traduccion": "No me deja la piel grasa durante el día con el maquillaje",
+      "estrellas": 5,
+      "tipoPiel": "grasa",
+      "fecha": "2018-03-09"
+    },
+    {
+      "producto": "lrp-toleriane-sensitive-rica",
+      "ingrediente": "escualano",
+      "sobre": "Biossance Squalane + Omega Repair Deep Hydration Moisturizer",
+      "sephora": "P433887",
+      "original": "this cream calms my skin and reverses any drying effects throughout the winter!",
+      "traduccion": "¡Esta crema me calma la piel y compensa la sequedad durante todo el invierno!",
+      "estrellas": 5,
+      "tipoPiel": "normal",
+      "fecha": "2019-02-23"
+    },
+    {
+      "producto": "bioderma-sensibio-defensive",
+      "ingrediente": "escualano",
+      "sobre": "Biossance Squalane + Omega Repair Deep Hydration Moisturizer",
+      "sephora": "P433887",
+      "original": "Absolutely moisturizing, leaving my face feeling so nice and lasts all day.",
+      "traduccion": "Hidrata muchísimo, me deja la cara muy agradable y dura todo el día.",
+      "estrellas": 5,
+      "tipoPiel": "seca",
+      "fecha": "2020-03-15"
+    },
+    {
+      "producto": "bioderma-sensibio-ar",
+      "ingrediente": "escualano",
+      "sobre": "Biossance Squalane + Omega Repair Deep Hydration Moisturizer",
+      "sephora": "P433887",
+      "original": "Makes my skin super hydrated and soft!!",
+      "traduccion": "¡¡Me deja la piel superhidratada y suave!!",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2020-04-23"
+    },
+    {
+      "producto": "lrp-cicaplast-b5",
+      "ingrediente": "centella",
+      "sobre": "Dior Cica Recover & Repair Multi-Use Balm",
+      "sephora": "P480162",
+      "original": "It’s so soft on the skin and helps prevent cracks in the cold winter.",
+      "traduccion": "Es muy suave en la piel y ayuda a que no se agriete con el frío del invierno.",
+      "estrellas": 5,
+      "tipoPiel": "normal",
+      "fecha": "2022-02-20"
+    },
+    {
+      "producto": "vichy-mineral-89",
+      "ingrediente": "acido-hialuronico",
+      "sobre": "Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex Serum",
+      "sephora": "P461159",
+      "original": "I use this before bed and wake up looking fresh-faced and dewy.",
+      "traduccion": "Me lo pongo antes de dormir y me levanto con la cara fresca y jugosa.",
+      "estrellas": 5,
+      "tipoPiel": "seca",
+      "fecha": "2020-12-26"
+    },
+    {
+      "producto": "garnier-vitamina-c",
+      "ingrediente": "vitamina-c",
+      "sobre": "OLEHENRIKSEN C-Rush Vitamin C Gel Moisturizer",
+      "sephora": "P430337",
+      "original": "Love the glow, the dewy texture. Not heavy and the scent is refreshing",
+      "traduccion": "Me encantan la luminosidad y la textura jugosa. No pesa y el olor es refrescante",
+      "estrellas": 4,
+      "tipoPiel": "mixta",
+      "fecha": "2020-08-05"
+    },
+    {
+      "producto": "babaria-vitamina-c",
+      "ingrediente": "vitamina-c",
+      "sobre": "OLEHENRIKSEN C-Rush Vitamin C Gel Moisturizer",
+      "sephora": "P430337",
+      "original": "I love how it provides such a natural glow",
+      "traduccion": "Me encanta la luminosidad tan natural que da",
+      "estrellas": 5,
+      "tipoPiel": "grasa",
+      "fecha": "2018-04-10"
+    },
+    {
+      "producto": "cerave-serum-retinol",
+      "ingrediente": "retinoide",
+      "sobre": "Paula's Choice RESIST Barrier Repair Moisturizer with Retinol",
+      "sephora": "P469518",
+      "original": "have not noticed any effects, good or bad.It does not irritate my skin.",
+      "traduccion": "No he notado ningún efecto, ni bueno ni malo. No me irrita la piel.",
+      "estrellas": 3,
+      "tipoPiel": "seca",
+      "fecha": "2021-06-24"
+    },
+    {
+      "producto": "deliplus-serum-retinol",
+      "ingrediente": "retinoide",
+      "sobre": "Dr. Zenovia Skincare Advanced Retinol Night Repair Treatment",
+      "sephora": "P464234",
+      "original": "It goes on smooth, not greasy and I think my skin looks better after using foe a few weeks.",
+      "traduccion": "Se extiende bien, no es graso y creo que mi piel tiene mejor aspecto tras usarlo unas semanas.",
+      "estrellas": 4,
+      "tipoPiel": "seca",
+      "fecha": "2022-09-09"
+    },
+    {
+      "producto": "vichy-liftactiv-retinol",
+      "ingrediente": "retinoide",
+      "sobre": "Saint Jane Beauty Sacred Sleep Overnight Repair with Retinol",
+      "sephora": "P482068",
+      "original": "makes my skin so soft and glowy when I wake up",
+      "traduccion": "Me deja la piel muy suave y luminosa al despertarme",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2022-06-28"
+    },
+    {
+      "producto": "the-ordinary-granactive-2",
+      "ingrediente": "retinoide",
+      "sobre": "Dr. Zenovia Skincare Advanced Retinol Night Repair Treatment",
+      "sephora": "P464234",
+      "original": "I have noticed some improvement, but not as much as I had hoped.",
+      "traduccion": "He notado algo de mejora, pero no tanta como esperaba.",
+      "estrellas": 3,
+      "tipoPiel": "normal",
+      "fecha": "2020-10-14"
+    },
+    {
+      "producto": "lrp-effaclar-duo",
+      "ingrediente": "acido-salicilico",
+      "sobre": "CLINIQUE Acne Solutions Clinical Clearing Gel",
+      "sephora": "P385432",
+      "original": "for normal skin, it is just ok. Dries area with blemish but redness and blemish is not removed.",
+      "traduccion": "Para piel normal está bien, sin más. Seca la zona del grano, pero no quita ni la rojez ni el grano.",
+      "estrellas": 3,
+      "tipoPiel": "normal",
+      "fecha": "2019-11-12"
+    },
+    {
+      "producto": "lrp-effaclar-az",
+      "ingrediente": "acido-azelaico",
+      "sobre": "Drunk Elephant Bouncy Brightfacial Brightening Mask with 10% Azelaic Acid + 1% Salicylic Acid",
+      "sephora": "P503693",
+      "original": "Been using for a month and haven’t noticed a difference in skin appearance",
+      "traduccion": "Llevo un mes usándolo y no he notado diferencia en el aspecto de la piel",
+      "estrellas": 2,
+      "tipoPiel": "mixta",
+      "fecha": "2022-12-30"
+    },
+    {
+      "producto": "the-ordinary-azelaico",
+      "ingrediente": "acido-azelaico",
+      "sobre": "Drunk Elephant Bouncy Brightfacial Brightening Mask with 10% Azelaic Acid + 1% Salicylic Acid",
+      "sephora": "P503693",
+      "original": "i find my skin is less oily in the morning when i use it",
+      "traduccion": "Noto la piel menos grasa por la mañana cuando lo uso",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2023-03-02"
+    },
+    {
+      "producto": "the-ordinary-niacinamida-10",
+      "ingrediente": "niacinamida",
+      "sobre": "SOBEL SKIN Rx 15% Niacinamide Gel Serum",
+      "sephora": "P451748",
+      "original": "My skin is a lot softer after I began using it. I dont notice any other changes.",
+      "traduccion": "Tengo la piel mucho más suave desde que empecé a usarlo. No noto ningún otro cambio.",
+      "estrellas": 4,
+      "tipoPiel": "seca",
+      "fecha": "2019-12-23"
+    },
+    {
+      "producto": "the-ordinary-salicilico-2",
+      "ingrediente": "acido-salicilico",
+      "sobre": "First Aid Beauty FAB Pharma BHA Acne Spot Treatment Gel 2% Salicylic Acid",
+      "sephora": "P461161",
+      "original": "Didn’t dry my skin out like other spot treatments, but I also didn’t see a noticeable reduction in my active acne",
+      "traduccion": "No me resecó la piel como otros tratamientos para granos, pero tampoco vi que se redujera claramente mi acné",
+      "estrellas": 3,
+      "tipoPiel": "grasa",
+      "fecha": "2020-11-15"
+    },
+    {
+      "producto": "the-ordinary-lactico-10",
+      "ingrediente": "aha",
+      "sobre": "SEPHORA COLLECTION Resurfacing Peel Mask",
+      "sephora": "P473725",
+      "original": "I definitely have seen an improvement in my skin, but nothing drastic.",
+      "traduccion": "Sin duda he visto una mejora en mi piel, pero nada drástico.",
+      "estrellas": 4,
+      "tipoPiel": "seca",
+      "fecha": "2022-08-06"
+    },
+    {
+      "producto": "the-ordinary-glicolico-7",
+      "ingrediente": "aha",
+      "sobre": "Drunk Elephant T.L.C. Sukari Babyfacial AHA + BHA Mask",
+      "sephora": "P415777",
+      "original": "This peel mask doesn’t do anything to skin except making it a little bit softer on touch",
+      "traduccion": "Esta mascarilla exfoliante no le hace nada a la piel, salvo dejarla un poco más suave al tacto",
+      "estrellas": 2,
+      "tipoPiel": "grasa",
+      "fecha": "2021-01-31"
+    },
+    {
+      "producto": "deliplus-solar-facial-50",
+      "ingrediente": "filtros-solares",
+      "sobre": "TULA Skincare Protect + Glow Daily Sunscreen Gel Broad Spectrum SPF 30",
+      "sephora": "P482753",
+      "original": "I love that there isn’t a white cast on this sunscreen.",
+      "traduccion": "Me encanta que este protector solar no deje rastro blanco.",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2022-12-08"
+    },
+    {
+      "producto": "isdin-fotoultra-active-unify",
+      "ingrediente": "filtros-solares",
+      "sobre": "TULA Skincare Protect + Glow Daily Sunscreen Gel Broad Spectrum SPF 30",
+      "sephora": "P482753",
+      "original": "It’s very hydrating and glowy. Also has no white cast.",
+      "traduccion": "Hidrata mucho y da luminosidad. Además, no deja rastro blanco.",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2022-07-21"
+    },
+    {
+      "producto": "lrp-anthelios-uvmune-antimanchas",
+      "ingrediente": "filtros-solares",
+      "sobre": "Glossier Invisible Shield Water-Gel Transparent Sunscreen SPF 35",
+      "sephora": "P504778",
+      "original": "It does not leave a greasy feel on my skin, and it feels very light.",
+      "traduccion": "No me deja sensación grasa en la piel y se nota muy ligero.",
+      "estrellas": 5,
+      "tipoPiel": "seca",
+      "fecha": "2023-02-27"
+    },
+    {
+      "producto": "bioderma-photoderm-aquafluide",
+      "ingrediente": "filtros-solares",
+      "sobre": "Glossier Invisible Shield Water-Gel Transparent Sunscreen SPF 35",
+      "sephora": "P504778",
+      "original": "This pairs beautifully with my other AM skin products and doesn’t pill under my primer.",
+      "traduccion": "Combina de maravilla con mis otros productos de la mañana y no hace bolitas debajo de la prebase.",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2023-02-27"
+    },
+    {
+      "producto": "cosrx-aloe-sun",
+      "ingrediente": "filtros-solares",
+      "sobre": "Glossier Invisible Shield Water-Gel Transparent Sunscreen SPF 35",
+      "sephora": "P504778",
+      "original": "It goes on so easily and a little goes a long way!",
+      "traduccion": "Se extiende muy fácilmente ¡y cunde mucho!",
+      "estrellas": 5,
+      "tipoPiel": "seca",
+      "fecha": "2023-03-10"
+    },
+    {
+      "producto": "skin1004-sun-serum",
+      "ingrediente": "filtros-solares",
+      "sobre": "TULA Skincare Protect + Glow Daily Sunscreen Gel Broad Spectrum SPF 30",
+      "sephora": "P482753",
+      "original": "doesn’t have a strong smell, gives me a really nice glow without feeling greasy.",
+      "traduccion": "No huele fuerte y me da una luminosidad muy bonita sin sensación grasa.",
+      "estrellas": 5,
+      "tipoPiel": "mixta",
+      "fecha": "2022-07-05"
     }
-  },
-  "ingredientes": {
-    "acido-hialuronico": {
-      "productos": 59,
-      "resenas": 33343,
-      "notaMedia": 4.3,
-      "recomiendan": 84,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 5912,
-          "recomiendan": 83
-        },
-        "normal": {
-          "resenas": 4040,
-          "recomiendan": 84
-        },
-        "mixta": {
-          "resenas": 16309,
-          "recomiendan": 84
-        },
-        "grasa": {
-          "resenas": 3142,
-          "recomiendan": 84
-        }
-      }
-    },
-    "acido-salicilico": {
-      "productos": 38,
-      "resenas": 22328,
-      "notaMedia": 4.4,
-      "recomiendan": 86,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 2318,
-          "recomiendan": 88
-        },
-        "normal": {
-          "resenas": 1893,
-          "recomiendan": 86
-        },
-        "mixta": {
-          "resenas": 9145,
-          "recomiendan": 86
-        },
-        "grasa": {
-          "resenas": 2571,
-          "recomiendan": 86
-        }
-      }
-    },
-    "aha": {
-      "productos": 38,
-      "resenas": 18576,
-      "notaMedia": 4.4,
-      "recomiendan": 85,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 2003,
-          "recomiendan": 85
-        },
-        "normal": {
-          "resenas": 1628,
-          "recomiendan": 85
-        },
-        "mixta": {
-          "resenas": 7524,
-          "recomiendan": 85
-        },
-        "grasa": {
-          "resenas": 2117,
-          "recomiendan": 85
-        }
-      }
-    },
-    "ceramidas": {
-      "productos": 4,
-      "resenas": 1376,
-      "notaMedia": 4.5,
-      "recomiendan": 91,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 279,
-          "recomiendan": 86
-        },
-        "normal": {
-          "resenas": 160,
-          "recomiendan": 88
-        },
-        "mixta": {
-          "resenas": 689,
-          "recomiendan": 93
-        },
-        "grasa": {
-          "resenas": 118,
-          "recomiendan": 91
-        }
-      }
-    },
-    "escualano": {
-      "productos": 8,
-      "resenas": 6644,
-      "notaMedia": 4.3,
-      "recomiendan": 84,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 1426,
-          "recomiendan": 83
-        },
-        "normal": {
-          "resenas": 867,
-          "recomiendan": 85
-        },
-        "mixta": {
-          "resenas": 3491,
-          "recomiendan": 84
-        },
-        "grasa": {
-          "resenas": 709,
-          "recomiendan": 84
-        }
-      }
-    },
-    "filtros-solares": {
-      "productos": 12,
-      "resenas": 949,
-      "notaMedia": 4.3,
-      "recomiendan": 87,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 146,
-          "recomiendan": 87
-        },
-        "normal": {
-          "resenas": 130,
-          "recomiendan": 87
-        },
-        "mixta": {
-          "resenas": 526,
-          "recomiendan": 88
-        },
-        "grasa": {
-          "resenas": 99,
-          "recomiendan": 85
-        }
-      }
-    },
-    "niacinamida": {
-      "productos": 27,
-      "resenas": 12495,
-      "notaMedia": 4.3,
-      "recomiendan": 83,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 2229,
-          "recomiendan": 81
-        },
-        "normal": {
-          "resenas": 1591,
-          "recomiendan": 82
-        },
-        "mixta": {
-          "resenas": 6931,
-          "recomiendan": 84
-        },
-        "grasa": {
-          "resenas": 1471,
-          "recomiendan": 82
-        }
-      }
-    },
-    "retinoide": {
-      "productos": 8,
-      "resenas": 2153,
-      "notaMedia": 4.3,
-      "recomiendan": 90,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 400,
-          "recomiendan": 88
-        },
-        "normal": {
-          "resenas": 313,
-          "recomiendan": 91
-        },
-        "mixta": {
-          "resenas": 1201,
-          "recomiendan": 90
-        },
-        "grasa": {
-          "resenas": 152,
-          "recomiendan": 92
-        }
-      }
-    },
-    "vitamina-c": {
-      "productos": 35,
-      "resenas": 10984,
-      "notaMedia": 4.4,
-      "recomiendan": 86,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 2311,
-          "recomiendan": 87
-        },
-        "normal": {
-          "resenas": 1454,
-          "recomiendan": 85
-        },
-        "mixta": {
-          "resenas": 5587,
-          "recomiendan": 86
-        },
-        "grasa": {
-          "resenas": 1087,
-          "recomiendan": 85
-        }
-      }
-    }
-  },
-  "productos": {
-    "clinique-dramatically-different-gel": {
-      "resenas": 3978,
-      "notaMedia": 4.4,
-      "recomiendan": 86,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 62,
-          "recomiendan": 77
-        },
-        "normal": {
-          "resenas": 71,
-          "recomiendan": 90
-        },
-        "mixta": {
-          "resenas": 528,
-          "recomiendan": 84
-        },
-        "grasa": {
-          "resenas": 259,
-          "recomiendan": 90
-        }
-      }
-    },
-    "fresh-soja-limpiador": {
-      "resenas": 8734,
-      "notaMedia": 4.4,
-      "recomiendan": 83,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 662,
-          "recomiendan": 84
-        },
-        "normal": {
-          "resenas": 470,
-          "recomiendan": 84
-        },
-        "mixta": {
-          "resenas": 1885,
-          "recomiendan": 84
-        },
-        "grasa": {
-          "resenas": 404,
-          "recomiendan": 80
-        }
-      }
-    },
-    "inkey-salicilico-limpiador": {
-      "resenas": 1552,
-      "notaMedia": 4.4,
-      "recomiendan": 89,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 194,
-          "recomiendan": 91
-        },
-        "normal": {
-          "resenas": 187,
-          "recomiendan": 92
-        },
-        "mixta": {
-          "resenas": 872,
-          "recomiendan": 88
-        },
-        "grasa": {
-          "resenas": 273,
-          "recomiendan": 87
-        }
-      }
-    },
-    "korres-yogur-griego-limpiador": {
-      "resenas": 4271,
-      "notaMedia": 4.6,
-      "recomiendan": 93,
-      "porTipoPiel": {
-        "seca": {
-          "resenas": 767,
-          "recomiendan": 93
-        },
-        "normal": {
-          "resenas": 483,
-          "recomiendan": 93
-        },
-        "mixta": {
-          "resenas": 2083,
-          "recomiendan": 92
-        },
-        "grasa": {
-          "resenas": 478,
-          "recomiendan": 94
-        }
-      }
-    }
-  }
+  ]
 }

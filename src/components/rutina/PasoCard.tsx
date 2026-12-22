@@ -13,7 +13,7 @@ import type { Regla } from "@/lib/dominio/regla";
 import type { Momento, OpcionProducto, PasoConProductos } from "@/lib/dominio/rutina";
 import type { TipoPiel } from "@/lib/dominio/perfil";
 import { FotoProducto } from "./FotoProducto";
-import { OpinionesClientes, ValoracionProducto } from "./OpinionesClientes";
+import { OpinionesClientes } from "./OpinionesClientes";
 
 interface Props {
   numero: number;
@@ -22,7 +22,7 @@ interface Props {
   elegido: OpcionProducto | null;
   onElegir: (productoId: string) => void;
   reglas: ReadonlyMap<string, Regla>;
-  /** Para dar la opinión de quienes tienen el mismo tipo de piel. */
+  /** Para enseñar, si la hay, la opinión de alguien con el mismo tipo de piel. */
   tipoPiel: TipoPiel;
 }
 
@@ -114,7 +114,6 @@ export function PasoCard({
                 {elegido.producto.sinFragancia && (
                   <span className="rounded-full bg-emerald-100/80 px-2 py-0.5 text-xs font-medium text-emerald-800">Sin perfume</span>
                 )}
-                <ValoracionProducto producto={elegido.producto} />
               </p>
             </div>
           </div>
@@ -214,7 +213,7 @@ export function PasoCard({
               </div>
             ))}
             {elegido && (
-              <OpinionesClientes producto={elegido.producto} ingredientes={elegido.coincidencias} tipoPiel={tipoPiel} />
+              <OpinionesClientes producto={elegido.producto} tipoPiel={tipoPiel} />
             )}
             {elegido && (
               <p className="text-xs text-tinta-suave">

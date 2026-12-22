@@ -1,73 +1,43 @@
 import { OPINIONES } from "@/data/opiniones";
-import { INFO_INGREDIENTES, type Ingrediente } from "@/lib/dominio/ingredientes";
+import { INFO_INGREDIENTES } from "@/lib/dominio/ingredientes";
 import type { TipoPiel } from "@/lib/dominio/perfil";
 import type { Producto } from "@/lib/dominio/producto";
-import { textoOpinion, type TextoOpinion } from "@/lib/motor/resumen-opiniones";
-
-function Linea({ titulo, texto }: { titulo: string; texto: TextoOpinion }) {
-  return (
-    <li>
-      <span className="font-medium text-tinta">{titulo}:</span> {texto.principal}
-      {texto.comparacion && <>, {texto.comparacion}</>}.
-      {texto.tuPiel && <span className="block text-xs text-tinta-suave">{texto.tuPiel}</span>}
-    </li>
-  );
-}
-
-/** Estrellas y % de recomendación del propio producto, junto al precio. Nada si no hay datos. */
-export function ValoracionProducto({ producto }: { producto: Producto }) {
-  const cifras = OPINIONES.productos[producto.id];
-  if (!cifras || cifras.recomiendan === null) return null;
-  return (
-    <span
-      className="rounded-full bg-amber-100/80 px-2 py-0.5 text-xs font-medium text-amber-900"
-      title={`Opiniones de clientes de ${OPINIONES.fuente.tienda}: no son evidencia científica`}
-    >
-      ★ {cifras.notaMedia.toLocaleString("es-ES")} · {cifras.recomiendan} % lo recomienda
-    </span>
-  );
-}
+import { elegirOpinion, ingredienteEnFrase } from "@/lib/motor/elegir-opinion";
 
 /**
- * Lo que opinan quienes han usado el producto o productos con sus ingredientes.
- * Va aparte de los estudios y dice claramente que no es evidencia científica.
+ * Una opinión real de alguien que dice haber usado el producto u otro con el
+ * mismo ingrediente (y entonces dice cuál, antes de la cita). Va aparte de los
+ * estudios y aclara que no es evidencia científica.
  */
-export function OpinionesClientes({
-  producto,
-  ingredientes,
-  tipoPiel,
-}: {
-  producto: Producto;
-  ingredientes: readonly Ingrediente[];
-  tipoPiel: TipoPiel;
-}) {
-  const media = OPINIONES.general;
-  const delProducto = OPINIONES.productos[producto.id];
-  const textoProducto = delProducto ? textoOpinion({ tipo: "producto" }, delProducto, media, tipoPiel) : null;
-  const porIngrediente = ingredientes.flatMap((i) => {
-    const cifras = OPINIONES.ingredientes[i];
-    const texto = cifras
-      ? textoOpinion({ tipo: "ingrediente", nombre: INFO_INGREDIENTES[i].nombre }, cifras, media, tipoPiel)
-      : null;
-    return texto ? [{ ingrediente: i, texto }] : [];
-  });
-  if (!textoProducto && porIngrediente.length === 0) return null;
+export function OpinionesClientes({ producto, tipoPiel }: { producto: Producto; tipoPiel: TipoPiel }) {
+  const opinion = elegirOpinion(OPINIONES.productos[producto.id], tipoPiel);
+  if (!opinion) return null;
 
   const { fuente } = OPINIONES;
+  const { sobre } = opinion;
   return (
     <div className="rounded-2xl border border-amber-200/70 bg-amber-50/60 p-3">
       <p className="font-medium text-tinta">
-        <span aria-hidden>💬 </span>Lo que opinan quienes los han usado
+        <span aria-hidden>💬 </span>
+        {sobre
+          ? `Opinión sobre otro producto con ${ingredienteEnFrase(INFO_INGREDIENTES[sobre.ingrediente].nombre)}`
+          : "La opinión de alguien que lo ha usado"}
       </p>
-      <ul className="mt-1 space-y-1.5 text-tinta">
-        {textoProducto && <Linea titulo="Este producto" texto={textoProducto} />}
-        {porIngrediente.map(({ ingrediente, texto }) => (
-          <Linea key={ingrediente} titulo={INFO_INGREDIENTES[ingrediente].nombre} texto={texto} />
-        ))}
-      </ul>
+      {sobre && (
+        <p className="text-xs text-tinta-suave">
+          Habla de <span className="font-medium text-tinta">{sobre.nombre}</span>, no del que te recomendamos.
+        </p>
+      )}
+      <figure className="mt-2">
+        <blockquote className="border-l-2 border-amber-300 pl-3 text-tinta italic">«{opinion.texto}»</blockquote>
+        <figcaption className="mt-1 pl-3 text-xs text-tinta-suave">
+          {opinion.tipoPiel && <>Persona con piel {opinion.tipoPiel} · </>}
+          {opinion.anio} · fragmento traducido del inglés
+        </figcaption>
+      </figure>
       <p className="mt-2 text-xs text-tinta-suave">
-        Son opiniones de clientes de {fuente.tienda} ({fuente.desde.slice(0, 4)}–{fuente.hasta.slice(0, 4)}), no evidencia
-        científica: ayudan a saber cómo les fue a otras personas, pero no cambian lo que te recomendamos. Datos:{" "}
+        Es la experiencia de una persona, no evidencia científica, y no cambia lo que te recomendamos. No podemos
+        comprobar que usara el producto. Reseña de {fuente.tienda}:{" "}
         <a className="underline hover:text-acento" href={fuente.url} target="_blank" rel="noreferrer">
           {fuente.nombre}
         </a>
