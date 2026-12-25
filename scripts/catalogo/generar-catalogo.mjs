@@ -1,9 +1,9 @@
-// Genera src/data/productos.ts a partir de las listas de ingredientes (INCI) guardadas.
+// Genera apps/web/src/data/productos.ts a partir de las listas de ingredientes (INCI) guardadas.
 // Los ingredientes clave y "sin fragancia" se DETECTAN en el INCI, no se escriben a mano.
 // Datos: fichas-obf.json (Open Beauty Facts, licencia ODbL; se descargan con
 // descargar-fichas-obf.mjs) y fichas-web.json (copiadas literalmente de la web oficial
 // de la marca, solo si Open Beauty Facts no tiene la ficha completa; sin foto).
-// Uso: node scripts/catalogo/generar-catalogo.mjs src/data/productos.ts [supabase/semilla/productos.sql]
+// Uso: node scripts/catalogo/generar-catalogo.mjs apps/web/src/data/productos.ts [supabase/semilla/productos.sql]
 // Con el segundo argumento también genera el SQL que carga el catálogo en Supabase.
 import { readFileSync, writeFileSync } from "node:fs";
 

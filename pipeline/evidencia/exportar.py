@@ -1,4 +1,4 @@
-"""Comando `exportar`: genera src/data/evidencia.ts con los estudios aceptados."""
+"""Comando `exportar`: genera apps/web/src/data/evidencia.ts con los estudios aceptados."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ from collections.abc import Iterable, Sequence
 from evidencia.almacen import Entrada
 from evidencia.consultas import RAIZ_APP, Consulta
 
-ARCHIVO_TS = RAIZ_APP / "src" / "data" / "evidencia.ts"
+ARCHIVO_TS = RAIZ_APP / "apps/web/src/data" / "evidencia.ts"
 
 CABECERA = """\
 // ARCHIVO GENERADO por `python -m evidencia exportar` (pipeline/). No editar a mano:

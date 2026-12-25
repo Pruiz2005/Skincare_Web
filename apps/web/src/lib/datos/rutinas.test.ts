@@ -87,7 +87,7 @@ describe("guardarRutina", () => {
 describe("migración sin datos de salud", () => {
   it("la base de datos bloquea exactamente los campos de CAMPOS_SALUD", () => {
     const sql = readFileSync(
-      new URL("../../../supabase/migrations/20261221140000_sin_datos_de_salud.sql", import.meta.url),
+      new URL("../../../../../supabase/migrations/20261221140000_sin_datos_de_salud.sql", import.meta.url),
       "utf8",
     );
     const restricciones = [...sql.matchAll(/check \(not \(perfil \?\| array\[([^\]]+)\]\)\)/g)];

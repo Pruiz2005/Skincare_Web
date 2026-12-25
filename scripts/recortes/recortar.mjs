@@ -4,7 +4,7 @@
  * licencia) siguiendo los contornos de contornos.json.
  *
  * Uso: node scripts/recortes/recortar.mjs <carpeta con las fotos originales, id.jpg>
- * Genera public/recortes/<id>.webp, src/data/recortes.ts y assets/tarjeta/<id>.png (en
+ * Genera apps/web/public/recortes/<id>.webp, apps/web/src/data/recortes.ts y apps/web/assets/tarjeta/<id>.png (en
  * PNG porque la tarjeta que se ve al compartir no admite WebP). No descarga nada.
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -20,7 +20,7 @@ const raiz = path.resolve(import.meta.dirname, "../..");
 const contornos = JSON.parse(await readFile(path.join(import.meta.dirname, "contornos.json"), "utf8"));
 
 const recortes = {};
-await mkdir(path.join(raiz, "assets/tarjeta"), { recursive: true });
+await mkdir(path.join(raiz, "apps/web/assets/tarjeta"), { recursive: true });
 for (const [id, { contorno, luz = 1, giro = 0 }] of Object.entries(contornos).filter(([id]) => !id.startsWith("_"))) {
   const original = await sharp(path.join(carpeta, `${id}.jpg`)).rotate().toBuffer({ resolveWithObject: true });
   const { data, info } = await sharp(original.data)
@@ -42,20 +42,20 @@ for (const [id, { contorno, luz = 1, giro = 0 }] of Object.entries(contornos).fi
   const final = await sharp(envase.data)
     .resize({ height: Math.min(ALTO_MAXIMO, altoReal), withoutEnlargement: true })
     .webp({ quality: 84 })
-    .toFile(path.join(raiz, "public/recortes", `${id}.webp`));
+    .toFile(path.join(raiz, "apps/web/public/recortes", `${id}.webp`));
   await sharp(envase.data)
     .resize({ width: 220, height: 260, fit: "inside", withoutEnlargement: true })
     .png({ palette: true, quality: 85 })
-    .toFile(path.join(raiz, "assets/tarjeta", `${id}.png`));
+    .toFile(path.join(raiz, "apps/web/assets/tarjeta", `${id}.png`));
   recortes[id] = { src: `/recortes/${id}.webp`, ancho: final.width, alto: final.height };
   console.log(id, `${final.width}x${final.height}`, `${Math.round(final.size / 1024)} KB`);
 }
 
 await writeFile(
-  path.join(raiz, "src/data/recortes.ts"),
+  path.join(raiz, "apps/web/src/data/recortes.ts"),
   `// ARCHIVO GENERADO por scripts/recortes/recortar.mjs. No editar a mano.
 // Fotos de Open Beauty Facts con el fondo recortado y, en algunas, la luz ajustada.
-// Misma licencia que las originales: CC BY-SA 3.0 (ver public/recortes/LICENCIA.md).
+// Misma licencia que las originales: CC BY-SA 3.0 (ver apps/web/public/recortes/LICENCIA.md).
 export interface Recorte {
   src: string;
   ancho: number;

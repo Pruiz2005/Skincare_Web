@@ -1,5 +1,4 @@
 import { existsSync } from "node:fs";
-import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { PRODUCTOS } from "@/data/productos";
 import { RECORTES } from "@/data/recortes";
@@ -28,6 +27,6 @@ describe("enlace para compartir la rutina", () => {
   });
 
   it.each(Object.keys(RECORTES))("%s tiene su imagen para la tarjeta", (id) => {
-    expect(existsSync(path.join(process.cwd(), "assets/tarjeta", `${id}.png`))).toBe(true);
+    expect(existsSync(new URL(`../../assets/tarjeta/${id}.png`, import.meta.url))).toBe(true);
   });
 });

@@ -87,7 +87,7 @@ def test_clasifica_la_muestra_real() -> None:
 
 
 def test_los_niveles_son_los_de_las_reglas_de_la_app() -> None:
-    regla_ts = (Path(__file__).parents[2] / "src" / "lib" / "dominio" / "regla.ts").read_text(
+    regla_ts = (Path(__file__).parents[2] / "apps/web/src/lib/dominio" / "regla.ts").read_text(
         encoding="utf-8"
     )
     union = regla_ts.split("export type NivelEvidencia =", 1)[1].split(";", 1)[0]

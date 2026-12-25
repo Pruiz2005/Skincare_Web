@@ -5,7 +5,7 @@ import { PRODUCTOS } from "./productos";
 
 /** Listas de ingredientes copiadas de la web oficial de cada marca (ver docs/decisiones.md). */
 const FICHAS_WEB: unknown = JSON.parse(
-  readFileSync(new URL("../../scripts/catalogo/fichas-web.json", import.meta.url), "utf8"),
+  readFileSync(new URL("../../../../scripts/catalogo/fichas-web.json", import.meta.url), "utf8"),
 );
 const URL_OBF = /^https:\/\/world\.openbeautyfacts\.org\/product\/(\d+)$/;
 
@@ -73,7 +73,7 @@ describe("catálogo de productos", () => {
   });
 
   it("el SQL de carga en Supabase tiene los mismos productos y precios que este archivo", () => {
-    const sql = readFileSync(new URL("../../supabase/semilla/productos.sql", import.meta.url), "utf8");
+    const sql = readFileSync(new URL("../../../../supabase/semilla/productos.sql", import.meta.url), "utf8");
     for (const p of PRODUCTOS) {
       expect(sql, p.id).toContain(`('${p.id}', ${p.precio.euros}, '${p.precio.tipo}', '${p.precio.fecha}')`);
     }
