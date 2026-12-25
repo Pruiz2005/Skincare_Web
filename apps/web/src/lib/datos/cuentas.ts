@@ -1,7 +1,7 @@
 import type { Session } from "@supabase/supabase-js";
 import { clienteNavegador } from "@/lib/supabase/cliente-navegador";
 import { leerConfigSupabase } from "@/lib/supabase/config";
-import { guardarRutina, type RutinaParaGuardar } from "./rutinas";
+import { guardarRutina, type RutinaParaGuardar, SESION_CADUCADA } from "./api";
 
 export type { RutinaParaGuardar };
 
@@ -9,12 +9,15 @@ export interface Sesion {
   correo: string | null;
 }
 
-/** Cuentas de usuario, sin que la interfaz sepa qué servicio hay detrás. */
+/**
+ * Cuentas de usuario, sin que la interfaz sepa qué servicio hay detrás. Supabase solo
+ * lleva la sesión: la web no lee ni escribe sus tablas.
+ */
 export interface Cuentas {
   /** Avisa de la sesión actual y de cada cambio. Devuelve cómo dejar de escuchar. */
   observar(alCambiar: (sesion: Sesion | null) => void, alFallarEnlace: () => void): () => void;
   enviarEnlace(correo: string): Promise<void>;
-  /** Guarda la rutina sin datos de salud. */
+  /** Guarda la rutina, a través de la API y sin datos de salud. */
   guardar(rutina: RutinaParaGuardar): Promise<void>;
   salir(): Promise<void>;
 }
@@ -60,8 +63,8 @@ export function abrirCuentas(): Cuentas | null {
     },
     async guardar(rutina) {
       const { data } = await cliente.auth.getSession();
-      if (!data.session) throw new Error("Tu sesión ha caducado. Vuelve a entrar para guardar la rutina.");
-      await guardarRutina(cliente, data.session.user.id, rutina);
+      if (!data.session) throw new Error(SESION_CADUCADA);
+      await guardarRutina(data.session.access_token, rutina);
     },
     async salir() {
       await cliente.auth.signOut();

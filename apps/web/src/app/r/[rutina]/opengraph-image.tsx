@@ -28,8 +28,9 @@ async function foto(p: Producto): Promise<string | null> {
 
 /** Tarjeta que enseñan WhatsApp y otras apps al enviar el enlace: el neceser con los productos. */
 export default async function Tarjeta({ params }: { params: Promise<{ rutina: string }> }) {
-  const { productos } = await obtenerCatalogo();
-  const rutina = descodificarRutina((await params).rutina, productos);
+  // Sin API se dibuja el neceser vacío: mejor que un enlace sin imagen.
+  const catalogo = await obtenerCatalogo().catch(() => null);
+  const rutina = catalogo && descodificarRutina((await params).rutina, catalogo.productos);
   const unicos = [...new Map([...(rutina?.manana ?? []), ...(rutina?.noche ?? [])].map((p) => [p.id, p])).values()];
   const piezas = await Promise.all(unicos.slice(0, MAXIMO).map(async (p) => ({ p, src: await foto(p) })));
   const hueco = Math.min(130, (ANCHO_NECESER - 50) / Math.max(1, piezas.length));

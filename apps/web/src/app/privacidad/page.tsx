@@ -50,8 +50,9 @@ export default function PaginaPrivacidad() {
       <Apartado titulo="Cuentas">
         {hayCuentas ? (
           <p>
-            Puedes usar la web sin cuenta. Si creas una para guardar tu rutina, guardamos en Supabase tu correo, tu rutina
-            y tus respuestas, menos los datos de salud.
+            Puedes usar la web sin cuenta. Si creas una, tu correo se guarda en Supabase, el servicio que usamos para las
+            cuentas. Cuando guardas tu rutina, tu navegador la envía a nuestro servidor con tus respuestas, menos los datos
+            de salud, y el servidor la guarda en tu cuenta de Supabase.
           </p>
         ) : (
           <p>En esta versión no hay cuentas: no te pedimos el nombre ni el correo.</p>
@@ -80,7 +81,7 @@ export default function PaginaPrivacidad() {
         </p>
       </Apartado>
 
-      <p className="text-sm text-tinta-suave">Última actualización: 22 de diciembre de 2026.</p>
+      <p className="text-sm text-tinta-suave">Última actualización: 25 de diciembre de 2026.</p>
     </div>
   );
 }

@@ -1,4 +1,4 @@
-import { type Estudio, type Ingrediente, type ResumenEvidencia, type TipoEstudio, TIPOS_ESTUDIO } from "@skincare/contrato";
+import type { ResumenEvidencia, TipoEstudio } from "@skincare/contrato";
 
 const NOMBRES: Record<TipoEstudio, readonly [singular: string, plural: string]> = {
   guia: ["guía clínica", "guías clínicas"],
@@ -7,15 +7,6 @@ const NOMBRES: Record<TipoEstudio, readonly [singular: string, plural: string]> 
   "ensayo-aleatorizado": ["ensayo clínico", "ensayos clínicos"],
   revision: ["revisión", "revisiones"],
 };
-
-export function resumirEvidencia(ingrediente: Ingrediente, estudios: readonly Estudio[]): ResumenEvidencia {
-  const delIngrediente = estudios.filter((e) => e.ingredientes.includes(ingrediente));
-  const porTipo = TIPOS_ESTUDIO.map((tipo) => ({
-    tipo,
-    cantidad: delIngrediente.filter((e) => e.tipo === tipo).length,
-  })).filter((t) => t.cantidad > 0);
-  return { total: delIngrediente.length, porTipo };
-}
 
 function enumerar(partes: readonly string[]): string {
   if (partes.length <= 1) return partes.join("");

@@ -1,30 +1,44 @@
-import {
-  type EvidenciaPorIngrediente,
-  INGREDIENTES,
-  type Opiniones,
-  type ResumenDatos,
-} from "@skincare/contrato";
-import { ESTUDIOS } from "@/data/evidencia";
-import { OPINIONES } from "@/data/opiniones";
-import { resumirEvidencia } from "@/lib/resumen-evidencia";
-import { obtenerCatalogo } from "./catalogo-servidor";
+import type { EvidenciaPorIngrediente, Opiniones, RespuestaCatalogo, ResumenDatos } from "@skincare/contrato";
+import { cacheLife } from "next/cache";
+import { pedirCatalogo, pedirEvidencia, pedirOpiniones, pedirResumen } from "./api";
 
 /**
- * Única puerta de las páginas a los datos. Ninguna pantalla importa los archivos de
- * datos ni sabe de dónde salen.
+ * Los perfiles "hours" y "minutes" de Next caducan al cabo de un día y de una hora: con
+ * pocas visitas, una API caída dejaría la web sin datos. Se guardan una semana de reserva.
  */
-export { obtenerCatalogo };
+const RESERVA = 7 * 24 * 60 * 60;
+const HORAS = { stale: 5 * 60, revalidate: 60 * 60, expire: RESERVA };
+const MINUTOS = { stale: 5 * 60, revalidate: 60, expire: RESERVA };
+
+/**
+ * Única puerta de las páginas a los datos: los pide a la API y los guarda en caché.
+ *
+ * Si la API falla, el error se lanza a propósito, sin datos de reserva. Al compilar, la
+ * compilación se detiene en vez de publicar una página vacía; con la web ya publicada,
+ * Next sigue sirviendo los últimos datos buenos y lo reintenta en la siguiente visita.
+ */
+export async function obtenerCatalogo(): Promise<RespuestaCatalogo> {
+  "use cache";
+  const catalogo = await pedirCatalogo();
+  // "archivo" es la copia de respaldo de la API: se vuelve a preguntar pronto.
+  cacheLife(catalogo.origen === "archivo" ? MINUTOS : HORAS);
+  return catalogo;
+}
 
 export async function obtenerEvidencia(): Promise<EvidenciaPorIngrediente> {
-  const resumenes = INGREDIENTES.map((i) => [i, resumirEvidencia(i, ESTUDIOS)] as const);
-  return Object.fromEntries(resumenes.filter(([, r]) => r.total > 0));
+  "use cache";
+  cacheLife(HORAS);
+  return pedirEvidencia();
 }
 
 export async function obtenerOpiniones(): Promise<Opiniones> {
-  return OPINIONES;
+  "use cache";
+  cacheLife(HORAS);
+  return pedirOpiniones();
 }
 
 export async function obtenerResumen(): Promise<ResumenDatos> {
-  const { productos } = await obtenerCatalogo();
-  return { productos: productos.length, estudios: ESTUDIOS.length };
+  "use cache";
+  cacheLife(HORAS);
+  return pedirResumen();
 }
