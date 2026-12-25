@@ -6,8 +6,8 @@ Recomienda una rutina de skincare de mañana y noche según la edad, el tipo de 
 
 ```bash
 npm install
-npm run dev        # http://localhost:3000
-npm test           # tests del motor de reglas y del catálogo
+npm run dev        # API en http://localhost:4000 y web en http://localhost:3000
+npm test           # todos los tests
 npm run typecheck
 npm run lint
 ```
@@ -16,7 +16,7 @@ npm run lint
 
 La app usa el plan **gratuito** de Supabase para el catálogo y las cuentas. Si Supabase no está configurado o no responde, la app sigue funcionando con el catálogo del archivo y sin cuentas.
 
-1. Copia `.env.example` como `.env.local` y pon la URL del proyecto y la clave **publicable** (nunca la secret ni la service_role).
+1. Copia `.env.example` como `.env.local` en `apps/web` y en `apps/api`, y pon en los dos la URL del proyecto y la clave **publicable** (nunca la secret ni la service_role). La API lee el catálogo y guarda las rutinas; la web solo inicia sesión.
 2. En el panel de Supabase, **SQL Editor → New query**, pega y ejecuta en este orden:
    1. `supabase/migrations/20261221120000_productos_y_precios.sql`
    2. `supabase/migrations/20261221130000_perfiles_y_rutinas.sql`
@@ -26,27 +26,34 @@ La app usa el plan **gratuito** de Supabase para el catálogo y las cuentas. Si 
 3. En **Authentication → URL Configuration**: *Site URL* `http://localhost:3000` y, en *Redirect URLs*, `http://localhost:3000/rutina`.
 
 Si cambias el catálogo, vuelve a generarlo con
-`node scripts/catalogo/generar-catalogo.mjs src/data/productos.ts supabase/semilla/productos.sql`
+`node scripts/catalogo/generar-catalogo.mjs apps/api/src/datos/productos.ts supabase/semilla/productos.sql`
 y ejecuta otra vez `supabase/semilla/productos.sql` en el SQL Editor. La app relee el catálogo como mucho cada hora.
 
 ## Publicación (versión de prueba)
 
 La versión de prueba está en https://skincare-web-wine.vercel.app (Vercel, plan gratuito). Cada cambio que llega a `main` se publica solo.
 
-- **Sin cuentas:** no se añaden en Vercel las variables de Supabase. La app usa el catálogo del archivo y oculta «Guarda tu rutina».
-- **Probarla igual en el ordenador:** compila con las dos variables `NEXT_PUBLIC_SUPABASE_…` vacías (`npm run build` y `npm start`).
-- **Aviso y buscadores:** `VERSION_PRUEBA`, en `src/lib/version-prueba.ts`, muestra el aviso y pide a los buscadores que no incluyan la web. No ponerla en `false` hasta que un profesional sanitario revise las recomendaciones.
+- **Sin cuentas:** no se añaden en Vercel las variables de Supabase. La API usa el catálogo del archivo y la web oculta «Guarda tu rutina».
+- **Probarla igual en el ordenador:** con la API en marcha (`npm run dev:api`), compila con las dos variables `NEXT_PUBLIC_SUPABASE_…` vacías (`npm run build:web`) y arranca con `npm start -w @skincare/web`.
+- **Aviso y buscadores:** `VERSION_PRUEBA`, en `apps/web/src/lib/version-prueba.ts`, muestra el aviso y pide a los buscadores que no incluyan la web. No ponerla en `false` hasta que un profesional sanitario revise las recomendaciones.
 - **Volver a una versión anterior o retirarla:** en el panel de Vercel, desde *Deployments* o borrando el proyecto en *Settings*.
+
+### Publicar la web y la API por separado
+
+Hacen falta dos proyectos de Vercel conectados a este repositorio. Hazlo en este orden:
+
+1. **Proyecto nuevo para la API:** *Root Directory* `apps/api` y variable `ORIGENES_WEB` con la dirección de la web (`https://skincare-web-wine.vercel.app`). Comprueba que `/v1/resumen` responde.
+2. **Proyecto actual de la web:** cambia *Root Directory* a `apps/web` y añade `NEXT_PUBLIC_API_URL` con la dirección de la API.
+3. Lleva los cambios a `main`. Publica siempre primero la API si cambia el contrato.
 
 ## Estructura
 
-- `src/lib/dominio/`: tipos del dominio (perfil, ingredientes, producto, rutina, regla) y textos de la interfaz.
-- `src/lib/motor/`: reglas, referencias, aplicación de reglas y selección de productos con presupuesto.
-- `src/data/productos.ts`: catálogo generado con `scripts/catalogo/generar-catalogo.mjs` (respaldo si Supabase no responde).
-- `src/lib/datos/`: lectura y validación del catálogo de Supabase (con caché en el servidor) y guardado de rutinas.
-- `src/lib/supabase/`: configuración y cliente de Supabase para el navegador.
+- `apps/web/`: la web (Next.js): portada, cuestionario (`/cuestionario`), resultado (`/rutina`) y cliente de la API (`src/lib/datos/`).
+- `apps/api/`: la API (Hono): catálogo, evidencia, opiniones y guardado de rutinas. En `src/datos/` están los archivos generados (`productos.ts` es el respaldo si Supabase no responde).
+- `packages/contrato/`: tipos y validación de lo que se intercambian la web y la API.
+- `packages/motor/`: reglas, referencias y selección de productos con presupuesto. Se ejecuta en el navegador.
+- `tests/`: tests que cruzan varias partes.
 - `supabase/`: migraciones SQL (tablas y seguridad por filas) y SQL de carga del catálogo.
-- `src/app/`: portada, cuestionario (`/cuestionario`) y resultado (`/rutina`).
 - `docs/decisiones.md`: decisiones importantes y tareas pendientes.
 
 Fotos e ingredientes de productos: [Open Beauty Facts](https://world.openbeautyfacts.org) (imágenes CC BY-SA 3.0, datos ODbL).
@@ -55,4 +62,4 @@ Esta aplicación ofrece información general y no sustituye la consulta con un d
 
 ## Evidencia científica (Fase 3)
 
-Los estudios que respaldan las reglas salen de PubMed mediante los scripts de Python de `pipeline/`, que buscan, clasifican y proponen artículos para revisión humana. Solo los aceptados llegan a la app (`src/data/evidencia.ts`). Instrucciones en [pipeline/README.md](pipeline/README.md).
+Los estudios que respaldan las reglas salen de PubMed mediante los scripts de Python de `pipeline/`, que buscan, clasifican y proponen artículos para revisión humana. Solo los aceptados llegan a la app (`apps/api/src/datos/evidencia.ts`). Instrucciones en [pipeline/README.md](pipeline/README.md).

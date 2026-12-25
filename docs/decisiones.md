@@ -160,7 +160,33 @@ Mientras `VERSION_PRUEBA` (`src/lib/version-prueba.ts`) sea `true`, todas las p�
 ### Página de privacidad
 `/privacidad` explica en lenguaje sencillo qué se guarda y dónde. El apartado de cuentas cambia solo según esté o no configurado Supabase. Es un borrador, no está revisado legalmente. Si se añade analítica (también la de Vercel), hay que cambiarla antes.
 
+## 2026-12-25 · Web y API separadas
+
+Las rutas de archivos de las decisiones anteriores son las de antes de este cambio: `src/lib/dominio` es ahora `packages/contrato`, `src/lib/motor` es `packages/motor`, `src/data` es `apps/api/src/datos` y el resto de `src` está en `apps/web/src`.
+
+### Dos aplicaciones y un contrato, en un solo repositorio
+La web (`apps/web`) y la API (`apps/api`) se publican por separado y solo comparten `packages/contrato`: tipos y validación de lo que se intercambian. ESLint impide que una importe a la otra. Alternativas: solo separar carpetas dentro de Next.js (web y servidor se seguirían publicando juntos) o dos repositorios (obliga a versionar y publicar el contrato aparte; no compensa para una persona).
+
+### El motor sigue en el navegador
+Necesita saber si hay embarazo o isotretinoína, y esos datos no salen del navegador. A cambio, cambiar una regla obliga a publicar la web.
+
+### Quien recibe, valida
+Como cada parte se publica por su cuenta, pueden convivir versiones distintas. La web descarta lo que no entiende: un producto con un ingrediente desconocido no se recomienda, porque el motor no podría excluirlo. La API hace lo contrario y rechaza cualquier campo de más, así que un dato de salud no entra aunque se añada otro en el futuro.
+
+### API con Hono
+Es una librería pequeña que funciona en Node, Vercel y otros alojamientos, así que la API no queda atada a Next.js. Alternativas: rutas de Next.js (otra aplicación Next solo para servir JSON) o Express (más antigua, con peor soporte de tipos). Se empaqueta con esbuild en el formato de Vercel (Build Output API).
+
+### La evidencia viaja resumida
+La API envía el recuento de estudios por ingrediente, que es lo que se enseña, y no la lista completa. Antes, los 199 estudios se descargaban en cada navegador.
+
+### Si la API falla
+La web guarda en caché las respuestas y falla al compilar si la API no responde, en vez de publicar páginas vacías. La API usa su archivo de respaldo si falla Supabase.
+
+### Agentes de frontend y backend
+Los cambios que tocan las dos partes los reparte la sesión principal entre dos subagentes de Claude Code (`.claude/agents/`), cada uno con su carpeta. Alternativa: equipos de agentes, que hablan entre sí pero gastan más. Los límites de carpeta son instrucciones que revisa la coordinadora, no un bloqueo.
+
 ## Pendiente
+- Publicar la separación en Vercel (dos proyectos; pasos en el README) antes de llevarla a `main`.
 - Antes de quitar el modo de prueba: revisión sanitaria, y revisión legal de la página de privacidad (con quién es responsable y un contacto).
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
 - Catálogo: hacer fotos propias de los productos sin foto (ingredientes tomados de la web de la marca) y subirlas a Open Beauty Facts.
