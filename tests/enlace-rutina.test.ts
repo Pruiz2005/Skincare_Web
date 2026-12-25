@@ -1,6 +1,6 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { PRODUCTOS } from "../apps/web/src/data/productos";
+import { PRODUCTOS } from "../apps/api/src/datos/productos.ts";
 import { RECORTES } from "../apps/web/src/data/recortes";
 import { codificarRutina, codigoProducto, descodificarRutina } from "../apps/web/src/lib/enlace-rutina";
 

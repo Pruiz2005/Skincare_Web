@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { CategoriaPaso, Ingrediente, Perfil, Producto, TipoPiel } from "@skincare/contrato";
 import { generarRutina, type Paso, seleccionarProductos } from "@skincare/motor";
-import { PRODUCTOS } from "../apps/web/src/data/productos";
+import { PRODUCTOS } from "../apps/api/src/datos/productos.ts";
 
 function producto(
   id: string,

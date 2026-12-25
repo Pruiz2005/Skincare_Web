@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { PRODUCTOS } from "../apps/web/src/data/productos";
+import { PRODUCTOS } from "../apps/api/src/datos/productos.ts";
 import { OBJETIVOS, type Perfil, PROBLEMAS } from "@skincare/contrato";
 import { generarRutina } from "@skincare/motor";
 

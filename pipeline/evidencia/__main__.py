@@ -222,7 +222,7 @@ def crear_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("comprobar", help="Comprueba en PubMed si algún estudio aceptado se ha retractado")
     p.set_defaults(funcion=comando_comprobar)
 
-    p = sub.add_parser("exportar", help="Genera src/data/evidencia.ts con los estudios aceptados")
+    p = sub.add_parser("exportar", help="Genera apps/api/src/datos/evidencia.ts con los estudios aceptados")
     p.add_argument("--comprobar", action="store_true", help="No escribe: falla si el archivo no está al día")
     p.set_defaults(funcion=comando_exportar)
     return parser

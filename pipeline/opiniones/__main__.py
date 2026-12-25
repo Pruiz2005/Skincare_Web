@@ -65,7 +65,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m opiniones", description=__doc__)
     sub = parser.add_subparsers(dest="comando", required=True)
     sub.add_parser("preparar", help="Comprueba las opiniones elegidas y genera datos/opiniones.json.")
-    p_exp = sub.add_parser("exportar", help="Genera src/data/opiniones.ts a partir de datos/opiniones.json.")
+    p_exp = sub.add_parser("exportar", help="Genera el opiniones.ts de la API con datos/opiniones.json.")
     p_exp.add_argument("--comprobar", action="store_true", help="Solo comprueba que está al día.")
     args = parser.parse_args(argv)
     if args.comando == "preparar":

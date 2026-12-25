@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ESTUDIOS } from "../apps/web/src/data/evidencia";
+import { ESTUDIOS } from "../apps/api/src/datos/evidencia.ts";
 import { REGLAS } from "@skincare/motor";
 
 /**

@@ -31,7 +31,7 @@ Todos los comandos se ejecutan desde `pipeline/` con `.venv/Scripts/python -m ev
 | `revisar` | Muestra los candidatos uno a uno (primero guías, luego metaanálisis, revisiones sistemáticas, ensayos y revisiones) con su resumen. Teclas: `a` aceptar, `d` descartar, `l` luego, `n` nota, `i` corregir los ingredientes, `s` saltar, `q` salir. Se guarda tras cada decisión. Filtros: `--regla R09`, `--consulta ID`, `--solo-alta`, `--aplazados`, `--todos`. |
 | `anadir PMID… --consulta ID` | Añade artículos concretos que las búsquedas no encuentran. `--tipo revision` (u otro) si PubMed no marca bien el tipo; explícalo en la nota al revisar. |
 | `ingredientes PMID… --son LISTA --nota "motivo"` | Corrige los ingredientes que respalda un estudio (`--son urea,glicerina` o `--son ninguno`). `--automatico` quita la corrección. |
-| `exportar` | Genera `src/data/evidencia.ts` con los aceptados no retractados. `--comprobar` solo verifica que está al día. |
+| `exportar` | Genera `apps/api/src/datos/evidencia.ts` con los aceptados no retractados. `--comprobar` solo verifica que está al día. |
 | `comprobar` | Vuelve a mirar en PubMed (sin caché) si algún estudio aceptado se ha retractado. Termina con error si lo hay. |
 
 ### Flujo habitual
@@ -40,7 +40,7 @@ Todos los comandos se ejecutan desde `pipeline/` con `.venv/Scripts/python -m ev
 2. `revisar --solo-alta` y, cuando haya tiempo, `revisar`.
 3. `comprobar` y `exportar`.
 4. Desde la raíz: `npm test`. Si falla un test de `referencias.test.ts`, una regla cita un estudio que ya no está aceptado o se ha retractado: hay que revisar esa regla.
-5. Commit de `pipeline/datos/evidencia.json` y `src/data/evidencia.ts`.
+5. Commit de `pipeline/datos/evidencia.json` y `apps/api/src/datos/evidencia.ts`.
 
 ### Qué significa aceptar un estudio
 
@@ -55,8 +55,8 @@ Fragmentos cortos de reseñas reales de Sephora EE. UU., traducidos, del conjunt
 1. Descarga de Kaggle `product_info.csv` y los `reviews_*.csv` y ponlos en `datos-externos/sephora/` (fuera de git: pesan mucho y no son nuestros).
 2. Edita a mano `datos/opiniones-elegidas.json`: producto de la app, id de Sephora, ingrediente que comparten (`null` si es el mismo producto), fragmento literal en inglés y su traducción.
 3. `.venv/Scripts/python -m opiniones preparar`: comprueba cada fragmento con las reseñas y genera `datos/opiniones.json`. Si algo no coincide, no guarda nada.
-4. `.venv/Scripts/python -m opiniones exportar`: genera `src/data/opiniones.ts`. `--comprobar` solo verifica que está al día.
-5. Commit de los dos JSON y de `src/data/opiniones.ts`.
+4. `.venv/Scripts/python -m opiniones exportar`: genera `apps/api/src/datos/opiniones.ts`. `--comprobar` solo verifica que está al día.
+5. Commit de los dos JSON y de `apps/api/src/datos/opiniones.ts`.
 
 Para enlazar un producto del catálogo con Sephora, añade a `datos/opiniones-catalogo.json` su id de la app y los ids de Sephora (`P…`, de `product_info.csv`) del mismo producto, incluido el tamaño «Mini» si lo hay.
 

@@ -11,7 +11,7 @@ CARPETA_SEPHORA = RAIZ_PIPELINE / "datos-externos" / "sephora"
 ARCHIVO_CATALOGO = RAIZ_PIPELINE / "datos" / "opiniones-catalogo.json"
 ARCHIVO_ELEGIDAS = RAIZ_PIPELINE / "datos" / "opiniones-elegidas.json"
 ARCHIVO_JSON = RAIZ_PIPELINE / "datos" / "opiniones.json"
-ARCHIVO_TS = RAIZ_APP / "apps/web/src/data" / "opiniones.ts"
+ARCHIVO_TS = RAIZ_APP / "apps/api/src/datos" / "opiniones.ts"
 
 FUENTE: dict[str, str] = {
     "nombre": "Sephora Products and Skincare Reviews",

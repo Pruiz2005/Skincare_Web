@@ -1,0 +1,21 @@
+{
+  "name": "@skincare/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env.local src/servidor.ts",
+    "build": "node scripts/compilar.ts",
+    "start": "node --env-file-if-exists=.env.local src/servidor.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.2.0",
+    "@skincare/contrato": "*",
+    "@supabase/supabase-js": "2.120.1",
+    "hono": "5.0.5"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

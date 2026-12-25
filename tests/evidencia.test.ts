@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { INGREDIENTES, TIPOS_ESTUDIO } from "@skincare/contrato";
 import { REGLAS } from "@skincare/motor";
-import { ESTUDIOS } from "../apps/web/src/data/evidencia";
+import { ESTUDIOS } from "../apps/api/src/datos/evidencia.ts";
 
 const FECHA = /^\d{4}-\d{2}-\d{2}$/;
 

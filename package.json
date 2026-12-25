@@ -7,9 +7,11 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "npm run dev -w @skincare/web",
-    "build": "npm run build -w @skincare/web",
-    "start": "npm run start -w @skincare/web",
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "npm run dev -w @skincare/web",
+    "dev:api": "npm run dev -w @skincare/api",
+    "build:web": "npm run build -w @skincare/web",
+    "build:api": "npm run build -w @skincare/api",
     "lint": "eslint",
     "test": "vitest run",
     "test:watch": "vitest",
