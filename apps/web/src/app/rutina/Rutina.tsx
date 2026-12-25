@@ -9,7 +9,7 @@ import { GuardarRutina } from "@/components/rutina/GuardarRutina";
 import { NeceserAnimado, TiraNeceser, type PiezaNeceser } from "@/components/rutina/Neceser";
 import { PasoCard } from "@/components/rutina/PasoCard";
 import { ETIQUETA_EDAD, ETIQUETA_MOMENTO, INFO_TIPO_PIEL, formatearEuros } from "@/lib/etiquetas";
-import type { Momento, Perfil, Producto } from "@skincare/contrato";
+import type { EvidenciaPorIngrediente, Momento, Opiniones, Perfil, Producto } from "@skincare/contrato";
 import {
   generarRutina,
   type OpcionProducto,
@@ -76,7 +76,14 @@ function elegidoPara(item: PasoConProductos, elecciones: Readonly<Record<string,
   return [item.recomendado, ...item.alternativas].find((o) => o?.producto.id === id) ?? item.recomendado;
 }
 
-export function Rutina({ productos }: { productos: readonly Producto[] }) {
+/** Lo que la página pide a la capa de datos. */
+export interface DatosRutina {
+  productos: readonly Producto[];
+  evidencia: EvidenciaPorIngrediente;
+  opiniones: Opiniones;
+}
+
+export function Rutina({ datos }: { datos: DatosRutina }) {
   const texto = useSyncExternalStore(suscribirPerfil, leerPerfilGuardado, () => null);
   const perfil = useMemo(() => perfilDesdeTexto(texto), [texto]);
 
@@ -95,10 +102,11 @@ export function Rutina({ productos }: { productos: readonly Producto[] }) {
     );
   }
   // La key reinicia las elecciones de producto cuando cambia el presupuesto.
-  return <RutinaParaPerfil key={String(perfil.presupuestoMaximo)} perfil={perfil} productos={productos} />;
+  return <RutinaParaPerfil key={String(perfil.presupuestoMaximo)} perfil={perfil} datos={datos} />;
 }
 
-function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: readonly Producto[] }) {
+function RutinaParaPerfil({ perfil, datos }: { perfil: Perfil; datos: DatosRutina }) {
+  const { productos, evidencia, opiniones } = datos;
   const rutina = useMemo(() => generarRutina(perfil, productos), [perfil, productos]);
   const [elecciones, setElecciones] = useState<Record<string, string>>({});
   const [presupuestoLibre, setPresupuestoLibre] = useState("");
@@ -339,6 +347,8 @@ function RutinaParaPerfil({ perfil, productos }: { perfil: Perfil; productos: re
                   elegido={elegidoPara(item, elecciones)}
                   onElegir={(productoId) => elegirProducto(item.paso.id, productoId)}
                   reglas={REGLAS_POR_ID}
+                  evidencia={evidencia}
+                  opiniones={opiniones}
                   tipoPiel={perfil.tipoPiel}
                   repetido={momento === "noche" && item.paso.momentos.includes("manana")}
                 />

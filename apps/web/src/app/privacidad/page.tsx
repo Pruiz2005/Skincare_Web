@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { leerConfigSupabase } from "@/lib/supabase/config";
+import { hayCuentasConfiguradas } from "@/lib/datos/cuentas";
 
 export const metadata: Metadata = {
   title: "Privacidad",
@@ -17,7 +17,7 @@ function Apartado({ titulo, children }: { titulo: string; children: React.ReactN
 }
 
 export default function PaginaPrivacidad() {
-  const hayCuentas = leerConfigSupabase() !== null;
+  const hayCuentas = hayCuentasConfiguradas();
   return (
     <div className="mx-auto max-w-3xl space-y-4 px-4 py-12">
       <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">Privacidad</h1>

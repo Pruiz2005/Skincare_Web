@@ -10,3 +10,17 @@ export function listaDe<T extends string>(valores: readonly T[], x: unknown): T[
   const filtrada = x.filter((v): v is T => esUno(valores, v));
   return filtrada.length === x.length ? filtrada : null;
 }
+
+export function esObjeto(x: unknown): x is Record<string, unknown> {
+  return typeof x === "object" && x !== null && !Array.isArray(x);
+}
+
+/** Texto con algo más que espacios. */
+export function esTexto(x: unknown): x is string {
+  return typeof x === "string" && x.trim() !== "";
+}
+
+/** Fecha AAAA-MM-DD. */
+export function esFecha(x: unknown): x is string {
+  return typeof x === "string" && /^\d{4}-\d{2}-\d{2}$/.test(x);
+}

@@ -1,17 +1,22 @@
-import { OPINIONES } from "@/data/opiniones";
-import { INFO_INGREDIENTES, type Producto, type TipoPiel } from "@skincare/contrato";
+import { INFO_INGREDIENTES, type Opiniones, type Producto, type TipoPiel } from "@skincare/contrato";
 import { elegirOpinion, ingredienteEnFrase } from "@/lib/elegir-opinion";
+
+interface Props {
+  opiniones: Opiniones;
+  producto: Producto;
+  tipoPiel: TipoPiel;
+}
 
 /**
  * Una opinión real de alguien que dice haber usado el producto u otro con el
  * mismo ingrediente (y entonces dice cuál, antes de la cita). Va aparte de los
  * estudios y aclara que no es evidencia científica.
  */
-export function OpinionesClientes({ producto, tipoPiel }: { producto: Producto; tipoPiel: TipoPiel }) {
-  const opinion = elegirOpinion(OPINIONES.productos[producto.id], tipoPiel);
+export function OpinionesClientes({ opiniones, producto, tipoPiel }: Props) {
+  const opinion = elegirOpinion(opiniones.productos[producto.id], tipoPiel);
   if (!opinion) return null;
 
-  const { fuente } = OPINIONES;
+  const { fuente } = opiniones;
   const { sobre } = opinion;
   return (
     <div className="rounded-2xl border border-amber-200/70 bg-amber-50/60 p-3">

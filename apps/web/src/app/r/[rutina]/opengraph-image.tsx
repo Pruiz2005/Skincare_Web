@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ImageResponse } from "next/og";
 import { RECORTES } from "@/data/recortes";
-import { obtenerCatalogo } from "@/lib/datos/catalogo-servidor";
+import { obtenerCatalogo } from "@/lib/datos/servidor";
 import type { Producto } from "@skincare/contrato";
 import { descodificarRutina } from "@/lib/enlace-rutina";
 

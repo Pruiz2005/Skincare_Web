@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { obtenerCatalogo } from "@/lib/datos/catalogo-servidor";
+import { obtenerCatalogo, obtenerEvidencia, obtenerOpiniones } from "@/lib/datos/servidor";
 import { Rutina } from "./Rutina";
 
 export const metadata: Metadata = {
@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 };
 
 export default async function PaginaRutina() {
-  // El catálogo se lee en el servidor (con caché) y se pasa a la parte del navegador.
-  const { productos } = await obtenerCatalogo();
-  return <Rutina productos={productos} />;
+  // Los datos se leen en el servidor (con caché) y se pasan a la parte del navegador.
+  const [{ productos }, evidencia, opiniones] = await Promise.all([obtenerCatalogo(), obtenerEvidencia(), obtenerOpiniones()]);
+  return <Rutina datos={{ productos, evidencia, opiniones }} />;
 }

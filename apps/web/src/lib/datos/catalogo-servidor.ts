@@ -1,15 +1,9 @@
 import { createClient } from "@supabase/supabase-js";
 import { cacheLife, cacheTag } from "next/cache";
 import { PRODUCTOS } from "@/data/productos";
-import type { Producto } from "@skincare/contrato";
+import type { RespuestaCatalogo } from "@skincare/contrato";
 import { leerConfigSupabase } from "@/lib/supabase/config";
 import { leerCatalogo } from "./productos";
-
-export interface CatalogoServidor {
-  productos: readonly Producto[];
-  /** De dónde sale: Supabase o, como respaldo, el archivo src/data/productos.ts. */
-  origen: "supabase" | "archivo";
-}
 
 /** Etiqueta de caché: `revalidateTag(ETIQUETA_CATALOGO)` fuerza a releer el catálogo. */
 export const ETIQUETA_CATALOGO = "catalogo";
@@ -22,7 +16,7 @@ export const ETIQUETA_CATALOGO = "catalogo";
  * archivo del repositorio para que la app siga funcionando, y la caché dura
  * solo unos minutos para volver a intentarlo pronto.
  */
-export async function obtenerCatalogo(): Promise<CatalogoServidor> {
+export async function obtenerCatalogo(): Promise<RespuestaCatalogo> {
   "use cache";
   cacheTag(ETIQUETA_CATALOGO);
 

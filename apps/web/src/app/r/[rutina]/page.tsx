@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { FotoProducto } from "@/components/rutina/FotoProducto";
-import { obtenerCatalogo } from "@/lib/datos/catalogo-servidor";
+import { obtenerCatalogo } from "@/lib/datos/servidor";
 import { ETIQUETA_MOMENTO } from "@/lib/etiquetas";
 import type { CategoriaPaso, Momento } from "@skincare/contrato";
 import { descodificarRutina } from "@/lib/enlace-rutina";

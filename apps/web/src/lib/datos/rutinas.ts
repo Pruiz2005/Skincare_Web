@@ -1,11 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { type Perfil, quitarDatosDeSalud } from "@skincare/contrato";
-
-/** Un paso de la rutina con el producto que ha elegido el usuario (o ninguno). */
-export interface PasoElegido {
-  paso: string;
-  productoId: string | null;
-}
+import { type PasoElegido, type Perfil, quitarDatosDeSalud } from "@skincare/contrato";
 
 export interface RutinaParaGuardar {
   /** Perfil completo del navegador; al servidor solo llega sin datos de salud. */

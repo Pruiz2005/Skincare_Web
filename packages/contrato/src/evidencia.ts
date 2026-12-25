@@ -48,3 +48,9 @@ export interface Estudio {
   /** Última fecha en que se comprobó en PubMed (incluido si está retractado). */
   comprobado: string;
 }
+
+export interface ResumenEvidencia {
+  total: number;
+  /** Recuento por tipo, de más fuerte a más débil, sin los tipos que no aparecen. */
+  porTipo: readonly { tipo: TipoEstudio; cantidad: number }[];
+}

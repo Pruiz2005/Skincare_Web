@@ -1,11 +1,10 @@
 "use client";
 
 import { ViewTransition } from "react";
-import { ESTUDIOS } from "@/data/evidencia";
 import { RECORTES } from "@/data/recortes";
-import { INFO_INGREDIENTES, type Momento, type TipoPiel } from "@skincare/contrato";
+import { type EvidenciaPorIngrediente, INFO_INGREDIENTES, type Momento, type Opiniones, type TipoPiel } from "@skincare/contrato";
 import type { OpcionProducto, PasoConProductos, Regla } from "@skincare/motor";
-import { resumirEvidencia, textoEvidencia } from "@/lib/resumen-evidencia";
+import { textoEvidencia } from "@/lib/resumen-evidencia";
 import {
   ETIQUETA_CANAL,
   ETIQUETA_EVIDENCIA,
@@ -22,6 +21,8 @@ interface Props {
   elegido: OpcionProducto | null;
   onElegir: (productoId: string) => void;
   reglas: ReadonlyMap<string, Regla>;
+  evidencia: EvidenciaPorIngrediente;
+  opiniones: Opiniones;
   /** Para enseñar, si la hay, la opinión de alguien con el mismo tipo de piel. */
   tipoPiel: TipoPiel;
 }
@@ -74,6 +75,8 @@ export function PasoCard({
   elegido,
   onElegir,
   reglas,
+  evidencia,
+  opiniones,
   tipoPiel,
   repetido = false,
 }: Props & { repetido?: boolean }) {
@@ -187,11 +190,11 @@ export function PasoCard({
                 <p className="font-medium text-tinta">Lo que lleva y para qué sirve</p>
                 <ul className="mt-1 space-y-1">
                   {elegido.coincidencias.map((i) => {
-                    const evidencia = textoEvidencia(resumirEvidencia(i, ESTUDIOS));
+                    const respaldo = textoEvidencia(evidencia[i]);
                     return (
                       <li key={i} className="text-tinta">
                         <span className="font-medium">{INFO_INGREDIENTES[i].nombre}:</span> {INFO_INGREDIENTES[i].queHace}
-                        {evidencia && <span className="block text-xs text-tinta-suave">{evidencia}</span>}
+                        {respaldo && <span className="block text-xs text-tinta-suave">{respaldo}</span>}
                       </li>
                     );
                   })}
@@ -227,7 +230,7 @@ export function PasoCard({
               </div>
             ))}
             {elegido && (
-              <OpinionesClientes producto={elegido.producto} tipoPiel={tipoPiel} />
+              <OpinionesClientes opiniones={opiniones} producto={elegido.producto} tipoPiel={tipoPiel} />
             )}
             {elegido && (
               <p className="text-xs text-tinta-suave">

@@ -1,17 +1,17 @@
+import type { ResumenDatos } from "@skincare/contrato";
 import Link from "next/link";
 import { ViewTransition } from "react";
 import { Contador } from "@/components/Contador";
 import { DiaYNoche } from "@/components/DiaYNoche";
 import { MotorScroll } from "@/components/MotorScroll";
 import { EscenaProductos } from "@/components/EscenaProductos";
-import { ESTUDIOS } from "@/data/evidencia";
-import { PRODUCTOS } from "@/data/productos";
+import { obtenerResumen } from "@/lib/datos/servidor";
 import { REGLAS } from "@skincare/motor";
 
-const CIFRAS = [
+const cifras = (datos: ResumenDatos) => [
   { valor: REGLAS.length, texto: "reglas explicadas, cada una con su porqué" },
-  { valor: ESTUDIOS.length, texto: "estudios científicos revisados" },
-  { valor: PRODUCTOS.length, texto: "productos que puedes comprar en España" },
+  { valor: datos.estudios, texto: "estudios científicos revisados" },
+  { valor: datos.productos, texto: "productos que puedes comprar en España" },
 ];
 
 const PASOS = [
@@ -50,7 +50,8 @@ const PUNTOS = [
   },
 ];
 
-export default function Inicio() {
+export default async function Inicio() {
+  const resumen = await obtenerResumen();
   return (
     <ViewTransition
       enter={{ adelante: "adelante", atras: "atras", default: "none" }}
@@ -94,7 +95,7 @@ export default function Inicio() {
 
         {/* Cifras */}
         <section aria-label="La app en cifras" className="revelar grid gap-4 sm:grid-cols-3">
-          {CIFRAS.map((c) => (
+          {cifras(resumen).map((c) => (
             <div key={c.texto} className="cristal rounded-3xl p-6 text-center">
               <p className="font-display text-5xl font-semibold texto-holo">
                 <Contador valor={c.valor} />

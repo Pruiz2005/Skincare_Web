@@ -1,9 +1,7 @@
 "use client";
 
-import type { Session } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
-import { guardarRutina, type RutinaParaGuardar } from "@/lib/datos/rutinas";
-import { clienteNavegador } from "@/lib/supabase/cliente-navegador";
+import { abrirCuentas, type RutinaParaGuardar, type Sesion } from "@/lib/datos/cuentas";
 
 type Estado =
   | { tipo: "inicio" }
@@ -14,70 +12,48 @@ type Estado =
   | { tipo: "guardada" }
   | { tipo: "error"; mensaje: string };
 
-/** Lee el error que Supabase deja en la URL cuando un enlace ha caducado o ya se usó. */
-function errorEnUrl(): string | null {
-  const url = new URL(window.location.href);
-  const hash = new URLSearchParams(url.hash.slice(1));
-  return url.searchParams.get("error_description") ?? hash.get("error_description");
-}
-
 /**
  * Botón "Guardar mi rutina". Para guardar hace falta una cuenta, que se crea
  * o se abre con un enlace mágico por correo (sin contraseña). Sin cuenta, la
- * app funciona igual que antes. Si Supabase no está configurado, no se muestra.
+ * app funciona igual que antes. Si no hay cuentas configuradas, no se muestra.
  */
 export function GuardarRutina({ rutina }: { rutina: RutinaParaGuardar }) {
-  const [cliente] = useState(clienteNavegador);
-  const [sesion, setSesion] = useState<Session | null>(null);
+  const [cuentas] = useState(abrirCuentas);
+  const [sesion, setSesion] = useState<Sesion | null>(null);
   const [estado, setEstado] = useState<Estado>({ tipo: "inicio" });
   const [correo, setCorreo] = useState("");
 
   useEffect(() => {
-    if (!cliente) return;
-    let activo = true;
-    const venimosDelCorreo = new URL(window.location.href).searchParams.has("code");
-    void cliente.auth.getSession().then(({ data }) => {
-      if (!activo) return;
-      setSesion(data.session);
-      const error = errorEnUrl();
-      if (error || (venimosDelCorreo && !data.session)) {
-        setEstado({
-          tipo: "error",
-          mensaje:
-            "El enlace no ha funcionado. Puede que haya caducado o que lo hayas abierto en otro navegador. Pide uno nuevo desde este navegador.",
-        });
-      }
-    });
-    const { data } = cliente.auth.onAuthStateChange((_evento, nueva) => setSesion(nueva));
-    return () => {
-      activo = false;
-      data.subscription.unsubscribe();
-    };
-  }, [cliente]);
+    if (!cuentas) return;
+    return cuentas.observar(setSesion, () =>
+      setEstado({
+        tipo: "error",
+        mensaje:
+          "El enlace no ha funcionado. Puede que haya caducado o que lo hayas abierto en otro navegador. Pide uno nuevo desde este navegador.",
+      }),
+    );
+  }, [cuentas]);
 
-  if (!cliente) return null;
+  if (!cuentas) return null;
 
   async function enviarEnlace(e: React.FormEvent) {
     e.preventDefault();
-    if (!cliente) return;
+    if (!cuentas) return;
     const limpio = correo.trim();
     setEstado({ tipo: "enviando" });
-    const { error } = await cliente.auth.signInWithOtp({
-      email: limpio,
-      options: { emailRedirectTo: `${window.location.origin}/rutina` },
-    });
-    setEstado(
-      error
-        ? { tipo: "error", mensaje: `No se pudo enviar el correo: ${error.message}` }
-        : { tipo: "correo-enviado", correo: limpio },
-    );
+    try {
+      await cuentas.enviarEnlace(limpio);
+      setEstado({ tipo: "correo-enviado", correo: limpio });
+    } catch (e) {
+      setEstado({ tipo: "error", mensaje: e instanceof Error ? e.message : "No se pudo enviar el correo." });
+    }
   }
 
   async function guardar() {
-    if (!cliente || !sesion) return;
+    if (!cuentas || !sesion) return;
     setEstado({ tipo: "guardando" });
     try {
-      await guardarRutina(cliente, sesion.user.id, rutina);
+      await cuentas.guardar(rutina);
       setEstado({ tipo: "guardada" });
     } catch (e) {
       setEstado({ tipo: "error", mensaje: e instanceof Error ? e.message : "No se pudo guardar la rutina." });
@@ -95,7 +71,7 @@ export function GuardarRutina({ rutina }: { rutina: RutinaParaGuardar }) {
           </h2>
           <p className="text-sm text-tinta-suave">
             {sesion
-              ? `Has entrado como ${sesion.user.email ?? "usuario"}.`
+              ? `Has entrado como ${sesion.correo ?? "usuario"}.`
               : "Para guardarla necesitas una cuenta. Te enviamos un enlace al correo, sin contraseña."}
           </p>
         </div>
@@ -109,7 +85,7 @@ export function GuardarRutina({ rutina }: { rutina: RutinaParaGuardar }) {
                 type="button"
                 className="text-sm text-tinta-suave underline hover:text-acento"
                 onClick={() => {
-                  void cliente.auth.signOut();
+                  void cuentas.salir();
                   setEstado({ tipo: "inicio" });
                 }}
               >
