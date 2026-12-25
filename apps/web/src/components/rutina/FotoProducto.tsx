@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { RECORTES } from "@/data/recortes";
-import type { Producto } from "@/lib/dominio/producto";
-import type { CategoriaPaso } from "@/lib/dominio/rutina";
+import type { CategoriaPaso, Producto } from "@skincare/contrato";
 
 const ICONO_CATEGORIA: Record<CategoriaPaso, string> = {
   desmaquillante: "💧",

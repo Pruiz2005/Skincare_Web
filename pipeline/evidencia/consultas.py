@@ -49,12 +49,12 @@ class Consulta:
 
 
 def reglas_de_la_app(raiz: Path = RAIZ_APP) -> set[str]:
-    texto = (raiz / "apps/web/src/lib/motor" / "reglas.ts").read_text(encoding="utf-8")
+    texto = (raiz / "packages/motor/src" / "reglas.ts").read_text(encoding="utf-8")
     return set(re.findall(r'\bid: "(R\d+)"', texto))
 
 
 def ingredientes_de_la_app(raiz: Path = RAIZ_APP) -> set[str]:
-    texto = (raiz / "apps/web/src/lib/dominio" / "ingredientes.ts").read_text(encoding="utf-8")
+    texto = (raiz / "packages/contrato/src" / "ingredientes.ts").read_text(encoding="utf-8")
     lista = texto.split("export const INGREDIENTES = [", 1)[1].split("]", 1)[0]
     return set(re.findall(r'"([a-z-]+)"', lista))
 

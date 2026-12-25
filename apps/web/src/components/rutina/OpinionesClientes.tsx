@@ -1,8 +1,6 @@
 import { OPINIONES } from "@/data/opiniones";
-import { INFO_INGREDIENTES } from "@/lib/dominio/ingredientes";
-import type { TipoPiel } from "@/lib/dominio/perfil";
-import type { Producto } from "@/lib/dominio/producto";
-import { elegirOpinion, ingredienteEnFrase } from "@/lib/motor/elegir-opinion";
+import { INFO_INGREDIENTES, type Producto, type TipoPiel } from "@skincare/contrato";
+import { elegirOpinion, ingredienteEnFrase } from "@/lib/elegir-opinion";
 
 /**
  * Una opinión real de alguien que dice haber usado el producto u otro con el

@@ -1,9 +1,8 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { describe, expect, it } from "vitest";
 import { PRODUCTOS } from "@/data/productos";
-import { PROBLEMAS, RANGOS_EDAD, TIPOS_PIEL, type Perfil } from "@/lib/dominio/perfil";
-import type { Producto } from "@/lib/dominio/producto";
-import { generarRutina } from "@/lib/motor/generar-rutina";
+import { type Perfil, PROBLEMAS, type Producto, RANGOS_EDAD, TIPOS_PIEL } from "@skincare/contrato";
+import { generarRutina } from "@skincare/motor";
 import { catalogoDesdeFilas, leerCatalogo, precioMasReciente, productoDesdeFila } from "./productos";
 
 /** Fila tal como la devolvería Supabase (mismo formato que el SQL de carga). */

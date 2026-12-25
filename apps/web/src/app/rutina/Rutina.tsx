@@ -8,14 +8,17 @@ import { CompartirRutina } from "@/components/rutina/CompartirRutina";
 import { GuardarRutina } from "@/components/rutina/GuardarRutina";
 import { NeceserAnimado, TiraNeceser, type PiezaNeceser } from "@/components/rutina/Neceser";
 import { PasoCard } from "@/components/rutina/PasoCard";
-import { ETIQUETA_EDAD, ETIQUETA_MOMENTO, INFO_TIPO_PIEL, formatearEuros } from "@/lib/dominio/etiquetas";
-import type { Perfil } from "@/lib/dominio/perfil";
-import type { Producto } from "@/lib/dominio/producto";
-import type { Regla } from "@/lib/dominio/regla";
-import { pasosDelMomento, type Momento, type OpcionProducto, type PasoConProductos } from "@/lib/dominio/rutina";
-import { generarRutina } from "@/lib/motor/generar-rutina";
-import { redondear } from "@/lib/motor/seleccionar-productos";
-import { REGLAS } from "@/lib/motor/reglas";
+import { ETIQUETA_EDAD, ETIQUETA_MOMENTO, INFO_TIPO_PIEL, formatearEuros } from "@/lib/etiquetas";
+import type { Momento, Perfil, Producto } from "@skincare/contrato";
+import {
+  generarRutina,
+  type OpcionProducto,
+  type PasoConProductos,
+  pasosDelMomento,
+  redondear,
+  type Regla,
+  REGLAS,
+} from "@skincare/motor";
 import { guardarPerfil, leerPerfilGuardado, perfilDesdeTexto, suscribirPerfil } from "@/lib/perfil-guardado";
 import { hayRevelado, olvidarRevelado } from "@/lib/revelar-rutina";
 import { OPCIONES_PRESUPUESTO } from "@/lib/presupuestos";

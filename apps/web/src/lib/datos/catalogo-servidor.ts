@@ -1,7 +1,7 @@
 import { createClient } from "@supabase/supabase-js";
 import { cacheLife, cacheTag } from "next/cache";
 import { PRODUCTOS } from "@/data/productos";
-import type { Producto } from "@/lib/dominio/producto";
+import type { Producto } from "@skincare/contrato";
 import { leerConfigSupabase } from "@/lib/supabase/config";
 import { leerCatalogo } from "./productos";
 

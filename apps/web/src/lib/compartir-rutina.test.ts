@@ -1,8 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { PRODUCTOS } from "@/data/productos";
-import type { Perfil } from "@/lib/dominio/perfil";
-import { pasosDelMomento, type Momento } from "@/lib/dominio/rutina";
-import { generarRutina } from "@/lib/motor/generar-rutina";
+import type { Momento, Perfil } from "@skincare/contrato";
+import { generarRutina, pasosDelMomento } from "@skincare/motor";
 import { codificarRutina } from "./enlace-rutina";
 import { enlaceCorreo, enlaceWhatsApp, textoRutina } from "./compartir-rutina";
 

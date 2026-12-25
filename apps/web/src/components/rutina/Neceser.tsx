@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, ViewTransition } from "react";
-import type { Producto } from "@/lib/dominio/producto";
+import type { Producto } from "@skincare/contrato";
 import { FotoProducto } from "./FotoProducto";
 
 export interface PiezaNeceser {

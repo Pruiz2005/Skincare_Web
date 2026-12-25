@@ -11,20 +11,20 @@ import {
   ETIQUETA_PROBLEMA,
   INFO_EXPERIENCIA,
   INFO_TIPO_PIEL,
-} from "@/lib/dominio/etiquetas";
+} from "@/lib/etiquetas";
 import {
-  EXPERIENCIAS_ACTIVOS,
-  OBJETIVOS,
-  PROBLEMAS,
-  RANGOS_EDAD,
-  TIPOS_PIEL,
   type ExperienciaActivos,
+  EXPERIENCIAS_ACTIVOS,
   type Objetivo,
+  OBJETIVOS,
   type Perfil,
   type Problema,
+  PROBLEMAS,
   type RangoEdad,
+  RANGOS_EDAD,
   type TipoPiel,
-} from "@/lib/dominio/perfil";
+  TIPOS_PIEL,
+} from "@skincare/contrato";
 import { guardarPerfil } from "@/lib/perfil-guardado";
 import { pedirRevelado } from "@/lib/revelar-rutina";
 import { OPCIONES_PRESUPUESTO } from "@/lib/presupuestos";

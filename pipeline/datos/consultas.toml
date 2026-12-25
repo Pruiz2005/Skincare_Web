@@ -1,8 +1,8 @@
 # Búsquedas en PubMed que alimentan la base de evidencia.
 #
-# Cada búsqueda respalda una o varias reglas (src/lib/motor/reglas.ts).
+# Cada búsqueda respalda una o varias reglas (packages/motor/src/reglas.ts).
 # `ingredientes` son SOLO aquellos cuya eficacia estudia la búsqueda
-# (src/lib/dominio/ingredientes.ts): la app dice "lo respaldan N estudios"
+# (packages/contrato/src/ingredientes.ts): la app dice "lo respaldan N estudios"
 # por ingrediente. Búsquedas sobre seguridad, tolerancia o temas generales
 # llevan la lista vacía, aunque mencionen un ingrediente. El código añade a
 # todas los mismos filtros (ver evidencia/consultas.py):

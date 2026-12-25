@@ -1,4 +1,4 @@
-import type { Aviso } from "@/lib/dominio/rutina";
+import type { Aviso } from "@skincare/motor";
 
 /**
  * Los avisos importantes (seguridad) están siempre a la vista. Los consejos se

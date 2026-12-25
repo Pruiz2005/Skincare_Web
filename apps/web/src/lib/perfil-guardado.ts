@@ -1,23 +1,15 @@
 import {
+  esUno,
   EXPERIENCIAS_ACTIVOS,
+  listaDe,
   OBJETIVOS,
+  type Perfil,
   PROBLEMAS,
   RANGOS_EDAD,
   TIPOS_PIEL,
-  type Perfil,
-} from "@/lib/dominio/perfil";
+} from "@skincare/contrato";
 
 const CLAVE = "skincare-app:perfil:v1";
-
-function esUno<T extends string>(valores: readonly T[], x: unknown): x is T {
-  return typeof x === "string" && (valores as readonly string[]).includes(x);
-}
-
-function listaDe<T extends string>(valores: readonly T[], x: unknown): T[] | null {
-  if (!Array.isArray(x)) return null;
-  const filtrada = x.filter((v): v is T => esUno(valores, v));
-  return filtrada.length === x.length ? filtrada : null;
-}
 
 /** Valida datos desconocidos (p. ej. de localStorage). Devuelve null si no son un perfil válido. */
 export function validarPerfil(datos: unknown): Perfil | null {

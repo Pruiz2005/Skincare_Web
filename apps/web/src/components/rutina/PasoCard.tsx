@@ -3,17 +3,15 @@
 import { ViewTransition } from "react";
 import { ESTUDIOS } from "@/data/evidencia";
 import { RECORTES } from "@/data/recortes";
-import { INFO_INGREDIENTES } from "@/lib/dominio/ingredientes";
-import { resumirEvidencia, textoEvidencia } from "@/lib/motor/resumen-evidencia";
+import { INFO_INGREDIENTES, type Momento, type TipoPiel } from "@skincare/contrato";
+import type { OpcionProducto, PasoConProductos, Regla } from "@skincare/motor";
+import { resumirEvidencia, textoEvidencia } from "@/lib/resumen-evidencia";
 import {
   ETIQUETA_CANAL,
   ETIQUETA_EVIDENCIA,
   formatearEuros,
   textoFrecuencia,
-} from "@/lib/dominio/etiquetas";
-import type { Regla } from "@/lib/dominio/regla";
-import type { Momento, OpcionProducto, PasoConProductos } from "@/lib/dominio/rutina";
-import type { TipoPiel } from "@/lib/dominio/perfil";
+} from "@/lib/etiquetas";
 import { FotoProducto } from "./FotoProducto";
 import { OpinionesClientes } from "./OpinionesClientes";
 

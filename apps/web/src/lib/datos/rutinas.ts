@@ -1,5 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { quitarDatosDeSalud, type Perfil } from "@/lib/dominio/perfil";
+import { type Perfil, quitarDatosDeSalud } from "@skincare/contrato";
 
 /** Un paso de la rutina con el producto que ha elegido el usuario (o ninguno). */
 export interface PasoElegido {

@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { describe, expect, it } from "vitest";
-import { CAMPOS_SALUD, quitarDatosDeSalud, type Perfil } from "@/lib/dominio/perfil";
+import { CAMPOS_SALUD, type Perfil, quitarDatosDeSalud } from "@skincare/contrato";
 import { filaRutina, guardarRutina } from "./rutinas";
 
 const PERFIL: Perfil = {

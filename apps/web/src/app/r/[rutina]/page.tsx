@@ -3,8 +3,8 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { FotoProducto } from "@/components/rutina/FotoProducto";
 import { obtenerCatalogo } from "@/lib/datos/catalogo-servidor";
-import { ETIQUETA_MOMENTO } from "@/lib/dominio/etiquetas";
-import type { CategoriaPaso, Momento } from "@/lib/dominio/rutina";
+import { ETIQUETA_MOMENTO } from "@/lib/etiquetas";
+import type { CategoriaPaso, Momento } from "@skincare/contrato";
 import { descodificarRutina } from "@/lib/enlace-rutina";
 
 const TITULO = "Mi rutina de skincare";

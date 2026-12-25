@@ -3,7 +3,7 @@
 // de la marca (ver fuenteIngredientes). Los ingredientes clave y "sinFragancia" se
 // detectaron automáticamente en la lista INCI. Los precios son ESTIMACIONES pendientes
 // de comprobar. Imágenes: Open Beauty Facts, licencia CC BY-SA 3.0.
-import type { Producto } from "@/lib/dominio/producto";
+import type { Producto } from "@skincare/contrato";
 
 export const PRODUCTOS: readonly Producto[] = [
   {

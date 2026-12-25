@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { CATEGORIAS_PASO } from "@/lib/dominio/rutina";
+import { CATEGORIAS_PASO } from "@skincare/contrato";
 import { PRODUCTOS } from "./productos";
 
 /** Listas de ingredientes copiadas de la web oficial de cada marca (ver docs/decisiones.md). */

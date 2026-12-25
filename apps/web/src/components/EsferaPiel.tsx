@@ -1,4 +1,4 @@
-import type { Objetivo, Problema, TipoPiel } from "@/lib/dominio/perfil";
+import type { Objetivo, Problema, TipoPiel } from "@skincare/contrato";
 
 interface Props {
   tipoPiel: TipoPiel | undefined;

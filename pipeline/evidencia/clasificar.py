@@ -1,7 +1,7 @@
 """Nivel de evidencia de un artículo según los tipos de publicación de PubMed.
 
 Se usa la misma escala que las reglas de la app (`NivelEvidencia` en
-src/lib/dominio/regla.ts): guías, metaanálisis, revisiones sistemáticas y
+packages/contrato/src/evidencia.ts): guías, metaanálisis, revisiones sistemáticas y
 ensayos aleatorizados → "alta"; revisiones narrativas → "moderada". El nivel
 "consenso" es solo para reglas sin estudios y aquí no se usa.
 

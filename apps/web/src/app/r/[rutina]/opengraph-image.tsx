@@ -3,7 +3,7 @@ import path from "node:path";
 import { ImageResponse } from "next/og";
 import { RECORTES } from "@/data/recortes";
 import { obtenerCatalogo } from "@/lib/datos/catalogo-servidor";
-import type { Producto } from "@/lib/dominio/producto";
+import type { Producto } from "@skincare/contrato";
 import { descodificarRutina } from "@/lib/enlace-rutina";
 
 export const alt = "Un neceser con los productos de la rutina";

@@ -6,7 +6,7 @@ import { MotorScroll } from "@/components/MotorScroll";
 import { EscenaProductos } from "@/components/EscenaProductos";
 import { ESTUDIOS } from "@/data/evidencia";
 import { PRODUCTOS } from "@/data/productos";
-import { REGLAS } from "@/lib/motor/reglas";
+import { REGLAS } from "@skincare/motor";
 
 const CIFRAS = [
   { valor: REGLAS.length, texto: "reglas explicadas, cada una con su porqué" },

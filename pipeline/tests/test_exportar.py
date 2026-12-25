@@ -94,6 +94,6 @@ def test_el_archivo_de_la_app_esta_al_dia() -> None:
 
 
 def test_los_tipos_de_estudio_coinciden_con_typescript() -> None:
-    ts = (RAIZ_APP / "apps/web/src/lib/dominio" / "evidencia.ts").read_text(encoding="utf-8")
+    ts = (RAIZ_APP / "packages/contrato/src" / "evidencia.ts").read_text(encoding="utf-8")
     lista = ts.split("export const TIPOS_ESTUDIO = [", 1)[1].split("]", 1)[0]
     assert tuple(re.findall(r'"([a-z-]+)"', lista)) == get_args(TipoEstudio)

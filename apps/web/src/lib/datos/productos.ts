@@ -1,8 +1,13 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { INGREDIENTES } from "@/lib/dominio/ingredientes";
-import { TIPOS_PIEL } from "@/lib/dominio/perfil";
-import { CANALES_VENTA, type Producto } from "@/lib/dominio/producto";
-import { CATEGORIAS_PASO } from "@/lib/dominio/rutina";
+import {
+  CANALES_VENTA,
+  CATEGORIAS_PASO,
+  esUno,
+  INGREDIENTES,
+  listaDe,
+  type Producto,
+  TIPOS_PIEL,
+} from "@skincare/contrato";
 
 /**
  * Capa de datos del catálogo: lee las tablas `productos` y `precios` de
@@ -18,16 +23,6 @@ export const COLUMNAS_PRODUCTO =
   "ingredientes_comprobados, precios (euros, tipo, fecha)";
 
 const FECHA = /^\d{4}-\d{2}-\d{2}$/;
-
-function esUno<T extends string>(valores: readonly T[], x: unknown): x is T {
-  return typeof x === "string" && (valores as readonly string[]).includes(x);
-}
-
-function listaDe<T extends string>(valores: readonly T[], x: unknown): T[] | null {
-  if (!Array.isArray(x)) return null;
-  const filtrada = x.filter((v): v is T => esUno(valores, v));
-  return filtrada.length === x.length ? filtrada : null;
-}
 
 function textoNoVacio(x: unknown): x is string {
   return typeof x === "string" && x.trim() !== "";

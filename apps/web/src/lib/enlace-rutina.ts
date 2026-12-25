@@ -1,4 +1,4 @@
-import type { Momento } from "./dominio/rutina";
+import type { Momento } from "@skincare/contrato";
 
 /** Ids de los productos de cada momento, en orden de uso. */
 export type ProductosPorMomento = Readonly<Record<Momento, readonly string[]>>;

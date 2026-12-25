@@ -1,5 +1,5 @@
-import { textoFrecuencia } from "./dominio/etiquetas";
-import type { Momento } from "./dominio/rutina";
+import { textoFrecuencia } from "./etiquetas";
+import type { Momento } from "@skincare/contrato";
 import { codificarRutina } from "./enlace-rutina";
 
 export interface PasoCompartido {

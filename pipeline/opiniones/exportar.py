@@ -25,7 +25,7 @@ CABECERA = """\
 // ARCHIVO GENERADO por `python -m opiniones exportar` (pipeline/). No editar a mano.
 // Fragmentos cortos de reseñas reales de Sephora EE. UU., elegidos y traducidos a mano.
 // No son evidencia científica: se muestran aparte y no cambian ninguna recomendación.
-import type { Opiniones } from "@/lib/dominio/opiniones";
+import type { Opiniones } from "@skincare/contrato";
 
 export const OPINIONES: Opiniones = """
 
