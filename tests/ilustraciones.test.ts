@@ -8,4 +8,8 @@ describe("ilustraciones de envases", () => {
     expect(producto).toBeDefined();
     expect(producto?.imagen).toBeNull();
   });
+
+  it("todos los productos sin foto tienen dibujo", () => {
+    expect(PRODUCTOS.filter((p) => !p.imagen && !ILUSTRACIONES[p.id]).map((p) => p.id)).toEqual([]);
+  });
 });

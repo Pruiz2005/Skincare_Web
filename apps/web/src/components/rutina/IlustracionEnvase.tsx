@@ -26,6 +26,30 @@ const FORMAS: Record<FormaEnvase, { cuerpo: string; tapon: string; franja: strin
     franja: "M26 104H74V126H26Z",
     brillo: "M32 92Q32 85 37 81V146H32Z",
   },
+  bomba: {
+    cuerpo: "M40 58H60Q75 61 75 76V144Q75 152 67 152H33Q25 152 25 144V76Q25 61 40 58Z",
+    tapon: "M40 14Q41 7 48 7L64 10V16L59 18V28Q64 28 64 33V55H36V33Q36 28 41 28Z",
+    franja: "M25 98H75V120H25Z",
+    brillo: "M31 80Q31 71 36 68V146H31Z",
+  },
+  botella: {
+    cuerpo: "M40 38H60Q76 42 76 58V142Q76 152 66 152H34Q24 152 24 142V58Q24 42 40 38Z",
+    tapon: "M38 10Q38 7 41 7H59Q62 7 62 10V35H38Z",
+    franja: "M24 104H76V126H24Z",
+    brillo: "M31 62Q31 53 36 50V145H31Z",
+  },
+  cilindro: {
+    cuerpo: "M34 48H66V147Q66 152 61 152H39Q34 152 34 147Z",
+    tapon: "M34 14Q34 8 40 8H60Q66 8 66 14V45H34Z",
+    franja: "M34 90H66V110H34Z",
+    brillo: "M39 54H43V146H39Z",
+  },
+  tarro: {
+    cuerpo: "M10 78H90L95 124Q95 134 84 134H16Q5 134 5 124Z",
+    tapon: "M11 52Q11 46 17 46H83Q89 46 89 52V75H11Z",
+    franja: "M7.8 98H92.2L94.3 117H5.7Z",
+    brillo: "M17 83H24L21 128H14Z",
+  },
 };
 
 /** Dibujo propio de un envase; no reproduce ninguna foto, etiqueta ni logo. */
