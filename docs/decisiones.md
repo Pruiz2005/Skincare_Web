@@ -222,12 +222,17 @@ R06 y R21 pasan de consenso a moderada, con ensayos pequeños citados. R03 y R17
 ### Ingredientes estudiados que no se añaden
 Bakuchiol (12 de 15 ensayos sin grupo de control), péptidos en crema (el beneficio demostrado viene sobre todo de los orales) y ectoína (prometedora, pero con pocos estudios y casi todos en dermatitis atópica). El ácido tranexámico ya entraba como activo antimanchas y ahora tiene más respaldo.
 
+### Catálogo de 53 a 98 productos
+- **Ingredientes:** casi todos de la web oficial de la marca en España, porque Open Beauty Facts no tiene la lista completa o está mal leída. Las fotos siguen siendo solo de colaboradores de Open Beauty Facts; las que parecen de estudio se descartan y sale el icono.
+- **Precios:** `comprobado` si se vio ese producto en una tienda española o en la web de la marca en España; `estimado` si el tamaño, la versión o el código de barras no coincidían. De las tiendas solo se toma si se vende y a qué precio. Cada producto lleva su fecha: los 53 anteriores conservan la suya.
+- **Ácidos exfoliantes:** el generador falla si un AHA está entre los primeros ingredientes y no se declara, porque de eso depende a quién se le excluye. Los restos de salicílico o retinol no se ocultan, aunque no sean el motivo de compra: por seguridad cuentan.
+- **Descartados:** los dos protectores fluidos de CeraVe y Cetaphil Crema Espuma (su web repite la lista de otro producto), Toleriane Sensitive Crema (la lista parece de un jabón), Azelac de Sesderma (casi todo es un derivado del azelaico), C-VIT de Sesderma (lleva un resto de retinol: saldría como tratamiento con retinol), el peeling al 30 % de The Ordinary (demasiado fuerte) y los de Eucerin (no se pudo leer la lista completa).
+
 ## Pendiente
-- Asistente: comprobar y añadir la web oficial de los 43 productos que no la tienen.
+- Asistente: comprobar y añadir la web oficial de los productos que no la tienen.
 - Antes de quitar el modo de prueba: revisión sanitaria, y revisión legal de la página de privacidad (con quién es responsable y un contacto).
-- Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
+- Comprobar en tiendas españolas los precios que siguen como `estimado` y pasarlos a `tipo: "comprobado"`.
 - Catálogo: hacer fotos propias de los productos sin foto (ingredientes tomados de la web de la marca) y subirlas a Open Beauty Facts.
-- Catálogo: Open Beauty Facts tiene una ficha de La Roche-Posay Effaclar Gel Limpiador con datos contradictorios (otra marca, dos listas INCI distintas). No se usa hasta que esté corregida.
 - Volver a aplicar `supabase/semilla/productos.sql` en el SQL Editor cada vez que cambie el catálogo.
 - Revisar con regularidad las fórmulas, que las marcas cambian.
 - Opiniones: añadir al catálogo productos con muchas reseñas en Sephora que también se vendan en España (con su comprobación de ingredientes) y enlazarlos en `pipeline/datos/opiniones-catalogo.json`.

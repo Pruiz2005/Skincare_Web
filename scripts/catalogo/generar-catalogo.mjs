@@ -46,6 +46,8 @@ const IGNORAR = {
   "bioderma-atoderm-ultra": ["vitamina-c"], // ascorbyl palmitate (antioxidante de la fórmula)
   "isdin-fotoultra-active-unify": ["vitamina-c"], // ascorbic acid / palmitate al final de la lista
   "the-ordinary-glicolico-7": ["urea"], // minoritario dentro del complejo hidratante
+  "sesderma-acglicolic": ["vitamina-c"], // ascorbyl glucoside, minoritario
+  "neutrogena-ultra-sheer-grasa": ["vitamina-c"], // sodium ascorbyl phosphate, casi al final de la lista
   "vichy-normaderm-serum": ["vitamina-c"], // ascorbyl glucoside, minoritario
   "cetaphil-crema-dia": ["urea"], // hydroxyethyl urea (no es urea)
   "the-ordinary-beta-glucano": ["urea"], // minoritaria dentro del complejo hidratante
@@ -74,6 +76,7 @@ const FOTOS_OBF = {
   "vichy-normaderm-serum": ["3337875791984", "333/787/579/1984/front_en.3"],
   "lrp-anthelios-uvmune-fluido": ["3337875797597", "333/787/579/7597/front_fr.10"],
   "vichy-mineral-89-crema": ["3337875831888", "333/787/583/1888/front_fr.3"],
+  "avene-cicalfate": ["3282770204667", "328/277/020/4667/front_en.5"],
   "nivea-micelar-seca": ["4005900351258", "400/590/035/1258/front_es.3"],
   "nivea-uv-sensitive": ["4006000220277", "400/600/022/0277/front_es.3"],
 };
@@ -121,6 +124,8 @@ const P = [
   ["web", "cetaphil-sa-limpiador", "Cetaphil", "SA Limpiador Exfoliante Suave", "limpiador", "Limpiador con ácidos suaves para piel áspera o con granitos; sin perfume.", ["normal", "mixta", "grasa"], visto(12), ["farmacia", "online"], ["aha"]],
   ["web", "the-ordinary-glucoside-limpiador", "The Ordinary", "Glucoside Foaming Cleanser", "limpiador", "Gel espumoso sencillo y económico, sin perfume.", ["normal", "mixta", "grasa"], visto(7.1), ["perfumeria", "online"]],
   ["web", "the-ordinary-glicolipidos-limpiador", "The Ordinary", "Glycolipid Cream Cleanser", "limpiador", "Limpiador en crema económico y sin perfume para piel seca.", ["seca", "normal", "sensible"], visto(7.1), ["perfumeria", "online"]],
+  ["web", "loreal-derma-control-gel", "L'Oréal Paris", "Men Expert Derma Control Gel Limpiador", "limpiador", "Gel barato con ácido salicílico para piel grasa. Se vende para hombre, pero sirve para cualquiera.", ["grasa", "mixta"], visto(7.7), ["supermercado", "perfumeria"]],
+  ["web", "lrp-effaclar-gel", "La Roche-Posay", "Effaclar Gel Limpiador Purificante +M", "limpiador", "Gel que hace espuma y limpia el exceso de grasa.", ["grasa", "mixta"], visto(19.1), ["farmacia", "online"]],
   // Hidratantes
   ["3337875597470", "cerave-crema-hidratante", "CeraVe", "Crema Hidratante", "hidratante", "Crema rica con ceramidas para piel seca; vale para cara y cuerpo.", ["seca", "normal", "sensible"], 15, ["farmacia", "online"]],
   ["3337875597210", "cerave-locion-hidratante", "CeraVe", "Loción Hidratante", "hidratante", "Loción ligera con ceramidas que se absorbe rápido.", T, 12, ["farmacia", "online"]],
@@ -142,6 +147,8 @@ const P = [
   ["web", "cetaphil-crema-dia", "Cetaphil", "Hidratante Facial de Día", "hidratante", "Loción ligera de día para piel seca o sensible, sin perfume.", ["seca", "normal", "sensible"], visto(18.99), ["farmacia", "online"]],
   ["web", "the-ordinary-beta-glucano", "The Ordinary", "Natural Moisturizing Factors + Beta Glucan", "hidratante", "Gel hidratante ligero, económico y sin perfume.", ["grasa", "mixta", "normal"], visto(7), ["perfumeria", "online"]],
   ["web", "the-ordinary-fitoceramidas", "The Ordinary", "Natural Moisturizing Factors + PhytoCeramides", "hidratante", "Crema nutritiva con lípidos vegetales para piel seca.", ["seca", "normal", "sensible"], visto(11.6), ["perfumeria", "online"]],
+  ["web", "avene-cicalfate", "Avène", "Cicalfate+ Crema Reparadora Protectora", "hidratante", "Crema espesa y sin perfume para zonas irritadas o muy secas.", ["sensible", "seca", "normal"], visto(9.4), ["farmacia", "online"]],
+  ["web", "avene-tolerance-hydra-10", "Avène", "Tolerance Hydra-10 Crema Hidratante", "hidratante", "Crema de solo diez ingredientes, sin perfume, para piel sensible.", ["sensible", "seca", "normal"], visto(20.6), ["farmacia", "online"]],
   // Sérums
   ["3337875543248", "vichy-mineral-89", "Vichy", "Minéral 89 Sérum", "serum", "Sérum hidratante con ácido hialurónico; muy sencillo.", T, 27, ["farmacia", "online"]],
   ["3600542433273", "garnier-vitamina-c", "Garnier", "Skin Active Sérum Vitamina C Antimanchas", "serum", "Sérum de vitamina C y niacinamida para manchas y luminosidad.", ["normal", "mixta", "grasa"], 13, ["supermercado", "perfumeria"]],
@@ -155,6 +162,8 @@ const P = [
   ["web", "the-ordinary-ascorbyl-12", "The Ordinary", "Ascorbyl Glucoside Solution 12%", "serum", "Derivado suave de la vitamina C para luminosidad; sin perfume.", T, visto(17), ["perfumeria", "online"]],
   ["web", "lrp-retinol-b3", "La Roche-Posay", "Retinol B3 Sérum", "serum", "Retinol con niacinamida para arrugas y tono desigual.", ["normal", "seca", "mixta", "grasa"], visto(39.99), ["farmacia", "online"]],
   ["web", "the-ordinary-retinol-03", "The Ordinary", "Retinol 0.3% Emulsion", "serum", "Retinol en emulsión económico y sin perfume.", ["normal", "seca", "mixta", "grasa"], visto(10.1), ["perfumeria", "online"]],
+  ["web", "lrp-cicaplast-b5-serum", "La Roche-Posay", "Cicaplast B5 Sérum", "serum", "Sérum calmante e hidratante con pantenol y ácido hialurónico; sin perfume.", T, visto(26.99), ["farmacia", "online"]],
+  ["web", "lrp-hyalu-b5-serum", "La Roche-Posay", "Hyalu B5 Suractivated Sérum", "serum", "Sérum hidratante con varios tipos de ácido hialurónico.", ["normal", "seca", "mixta"], visto(38.6), ["farmacia", "online"]],
   // Tratamientos
   ["3337875863377", "lrp-effaclar-duo", "La Roche-Posay", "Effaclar Duo+", "tratamiento", "Crema antiimperfecciones con niacinamida y ácido salicílico.", ["grasa", "mixta", "normal"], 19, ["farmacia", "online"]],
   ["3337875920742", "lrp-effaclar-az", "La Roche-Posay", "Effaclar A.Z. Gel-Crema", "tratamiento", "Gel-crema con ácido azelaico y salicílico para granos y marcas rojas.", ["grasa", "mixta", "normal", "sensible"], 23, ["farmacia", "online"]],
@@ -165,10 +174,13 @@ const P = [
   ["web", "lrp-effaclar-serum", "La Roche-Posay", "Effaclar Sérum Ultra Concentrado", "tratamiento", "Sérum de noche con ácidos y niacinamida para granitos y marcas.", ["grasa", "mixta"], visto(29.95), ["farmacia", "online"], ["aha"]],
   ["web", "vichy-normaderm-serum", "Vichy", "Normaderm Sérum Probio-BHA", "tratamiento", "Sérum con ácidos salicílico y glicólico para piel grasa con granitos.", ["grasa", "mixta"], visto(23), ["farmacia", "online"], ["aha"]],
   ["web", "the-ordinary-salicilico-2-agua", "The Ordinary", "Salicylic Acid 2% Solution", "tratamiento", "Sérum acuoso de ácido salicílico para granitos y puntos negros.", ["grasa", "mixta", "normal"], visto(7.5), ["perfumeria", "online"]],
+  ["web", "loreal-derma-control-serum", "L'Oréal Paris", "Men Expert Derma Control Sérum", "tratamiento", "Sérum económico con niacinamida para granitos. Se vende para hombre, pero sirve para cualquiera.", ["grasa", "mixta"], visto(8.25), ["supermercado", "perfumeria"], ["aha"]],
   // Exfoliantes
   ["0769915190373", "the-ordinary-lactico-10", "The Ordinary", "Lactic Acid 10% + HA", "exfoliante", "Exfoliante suave de ácido láctico para alisar y dar luz.", ["normal", "seca", "mixta"], 9, ["perfumeria", "online"], ["aha"]],
   ["0769915190977", "the-ordinary-glicolico-7", "The Ordinary", "Glycolic Acid 7% Solución Tonificante", "exfoliante", "Tónico exfoliante de ácido glicólico; se aplica con algodón.", ["normal", "mixta", "grasa"], 12, ["perfumeria", "online"], ["aha"]],
   ["web", "the-ordinary-lactico-5", "The Ordinary", "Lactic Acid 5% + HA", "exfoliante", "La versión más suave del ácido láctico, para empezar a exfoliar.", ["sensible", "normal", "seca", "mixta"], visto(9.3), ["perfumeria", "online"], ["aha"]],
+  ["web", "avene-cleanance-aha", "Avène", "Cleanance Sérum Exfoliante AHA", "exfoliante", "Sérum de fórmula corta con ácido láctico para alisar la piel; sin perfume.", ["grasa", "mixta", "normal"], visto(29.99), ["farmacia", "online"], ["aha"]],
+  ["web", "sesderma-acglicolic", "Sesderma", "ACGLICOLIC Liposomal Serum", "exfoliante", "Sérum de ácido glicólico con ceramidas para textura irregular.", ["normal", "mixta", "grasa"], visto(52.95), ["farmacia", "online"], ["aha"]],
   // Fotoprotectores
   ["8402001017926", "deliplus-solar-facial-50", "Deliplus (Mercadona)", "Crema Protección Solar Facial SPF 50+", "fotoprotector", "Protector facial muy económico de Mercadona.", ["normal", "mixta", "seca"], 6, ["supermercado"]],
   ["8470001710529", "isdin-fotoultra-active-unify", "ISDIN", "FotoUltra 100 Active Unify Fusion Fluid SPF 50+", "fotoprotector", "Protector fluido con activos antimanchas, pensado para melasma.", T, 33, ["farmacia", "online"]],
@@ -182,6 +194,9 @@ const P = [
   ["web", "nivea-uv-sensitive", "Nivea", "Protección Facial UV Sensitive SPF 50+", "fotoprotector", "Protector económico y sin perfume para piel sensible.", ["sensible", "seca", "normal"], aprox(12.7), ["supermercado", "perfumeria"]],
   ["web", "nivea-uv-brillos", "Nivea", "Protección Facial UV Control de Brillos SPF 50+", "fotoprotector", "Protector económico con acabado mate para piel grasa.", ["grasa", "mixta", "normal"], aprox(11), ["supermercado", "perfumeria"]],
   ["web", "the-ordinary-uv-45", "The Ordinary", "UV Filters SPF 45 Serum", "fotoprotector", "Protector ligero tipo sérum, sin perfume.", ["normal", "seca", "mixta"], visto(19.9), ["perfumeria", "online"]],
+  ["web", "avene-solar-sin-perfume", "Avène", "Crema SPF 50+ Sin Perfume", "fotoprotector", "Protector muy alto en crema para piel sensible y seca.", ["sensible", "seca", "normal"], visto(18.99), ["farmacia", "online"]],
+  ["web", "neutrogena-ultra-sheer-grasa", "Neutrogena", "Ultra Sheer Fluido Control de Grasa SPF 50+", "fotoprotector", "Protector fluido con niacinamida que controla los brillos; sin perfume.", ["grasa", "mixta", "normal"], visto(14.3), ["supermercado", "perfumeria"]],
+  ["web", "sesderma-repaskin-sensibles", "Sesderma", "Repaskin Urban 365 Pieles Sensibles SPF 50+", "fotoprotector", "Protector diario con pantenol y centella para piel sensible.", ["sensible", "normal", "seca"], visto(30.95), ["farmacia", "online"]],
 ];
 
 const productos = [];
@@ -227,7 +242,7 @@ for (const [codigo, id, marca, nombre, categoria, descripcion, tiposPiel, import
     detectados.unshift("filtros-solares");
   }
   const clave = [...new Set([...detectados, ...declarados])];
-  const primeros = inci.split(/,|[●•]| - /).slice(0, PRIMEROS).join(",");
+  const primeros = inci.split(/,|[●•]| - |\. /).slice(0, PRIMEROS).join(",");
   if (AHA.test(primeros) && !clave.includes("aha")) throw new Error(`Lleva un AHA y no lo declara: ${id}`);
   const sinFragancia = !FRAGANCIA.test(inci);
   informe.push(`${id.padEnd(36)} ${sinFragancia ? "sin perfume " : "con perfume "} ${clave.join(", ")}`);

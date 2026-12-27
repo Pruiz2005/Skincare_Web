@@ -48,7 +48,7 @@ const PIDE_CUAL = /^(y )?(que (?!es\b|son\b|hace|hago|diferencia|pasa|orden|tal\
 const QUE_ES = /\b(que (es|son|hace|hacen)|para que (es|sirve|sirven)|sirve|explica|beneficios|funciona)\b/;
 const COMBINAR = /\b(junt[oa]s|combin|mezcl|a la vez|mism[oa] (noche|dia|rutina)|compatible|(puedo|se puede|podria)( \w+)* (y|con))\b|\b(combin|mezcl)/;
 const FUERA_DEL_CATALOGO = /\b(contorno|ojeras|mascarillas?|champu|pelo|cabello|corporal|cuerpo|labios|unas|manos|pies|espalda|pecho|colonia|autobronceador|tonico(?! exfol))\b/;
-const MARCAS_SIN_CATALOGO = /\b(nivea|eucerin|sesderma|uriage|kiehls?|skinceuticals|mixa|dior|chanel|lancome|loreal|olay|drunk elephant|beauty of joseon)\b/;
+const MARCAS_SIN_CATALOGO = /\b(eucerin|uriage|kiehls?|skinceuticals|mixa|dior|chanel|lancome|olay|drunk elephant|beauty of joseon)\b/;
 
 function respuesta(tipo: TipoRespuesta, parrafos: readonly string[], extra: Partial<Respuesta> = {}): Respuesta {
   return { tipo, parrafos, productos: [], reglas: [], sugerencias: [], enlace: null, ...extra };

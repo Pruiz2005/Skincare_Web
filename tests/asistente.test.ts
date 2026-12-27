@@ -145,7 +145,8 @@ describe("búsqueda de productos", () => {
 
   it("reconoce marcas y productos por su nombre", () => {
     expect(hablar("productos de la roche posay").productos.every((p) => p.marca === "La Roche-Posay")).toBe(true);
-    expect(hablar("¿tienes cicaplast?").productos.map((p) => p.id)).toEqual(["lrp-cicaplast-b5"]);
+    expect(hablar("productos de loreal").productos.map((p) => p.marca)).toContain("L'Oréal Paris");
+    expect(hablar("¿tienes cicaplast?").productos.map((p) => p.id).sort()).toEqual(["lrp-cicaplast-b5", "lrp-cicaplast-b5-serum"]);
     expect(hablar("cuánto cuesta el effaclar duo").productos.map((p) => p.id)).toEqual(["lrp-effaclar-duo"]);
   });
 

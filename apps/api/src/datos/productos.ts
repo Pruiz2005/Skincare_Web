@@ -1036,6 +1036,67 @@ export const PRODUCTOS: readonly Producto[] = [
     }
   },
   {
+    "id": "loreal-derma-control-gel",
+    "marca": "L'Oréal Paris",
+    "nombre": "Men Expert Derma Control Gel Limpiador",
+    "categoria": "limpiador",
+    "descripcion": "Gel barato con ácido salicílico para piel grasa. Se vende para hombre, pero sirve para cualquiera.",
+    "tiposPiel": [
+      "grasa",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "niacinamida",
+      "acido-salicilico"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 7.7,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "supermercado",
+      "perfumeria"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.loreal-paris.es/derma-control/gel-limpiador-purificante",
+      "codigoBarras": "3600524190453",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "lrp-effaclar-gel",
+    "marca": "La Roche-Posay",
+    "nombre": "Effaclar Gel Limpiador Purificante +M",
+    "categoria": "limpiador",
+    "descripcion": "Gel que hace espuma y limpia el exceso de grasa.",
+    "tiposPiel": [
+      "grasa",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "zinc"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 19.1,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.laroche-posay.es/effaclar/effaclar-gel-limpiador-purificante-plus-m",
+      "codigoBarras": "3337872411991",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
     "id": "cerave-crema-hidratante",
     "marca": "CeraVe",
     "nombre": "Crema Hidratante",
@@ -1737,6 +1798,73 @@ export const PRODUCTOS: readonly Producto[] = [
     }
   },
   {
+    "id": "avene-cicalfate",
+    "marca": "Avène",
+    "nombre": "Cicalfate+ Crema Reparadora Protectora",
+    "categoria": "hidratante",
+    "descripcion": "Crema espesa y sin perfume para zonas irritadas o muy secas.",
+    "tiposPiel": [
+      "sensible",
+      "seca",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "zinc"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 9.4,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/328/277/020/4667/front_en.5.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3282770204667",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://www.eau-thermale-avene.es/p/cicalfate-crema-protectora-reparadora-3282770204667-cdb6f609",
+      "codigoBarras": "3282770204667",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "avene-tolerance-hydra-10",
+    "marca": "Avène",
+    "nombre": "Tolerance Hydra-10 Crema Hidratante",
+    "categoria": "hidratante",
+    "descripcion": "Crema de solo diez ingredientes, sin perfume, para piel sensible.",
+    "tiposPiel": [
+      "sensible",
+      "seca",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 20.6,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.eau-thermale-avene.es/p/crema-hidratante-tolerance-hydra-10-3282770388336-cdb6f609",
+      "codigoBarras": "3282770388336",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
     "id": "vichy-mineral-89",
     "marca": "Vichy",
     "nombre": "Minéral 89 Sérum",
@@ -2176,6 +2304,73 @@ export const PRODUCTOS: readonly Producto[] = [
     }
   },
   {
+    "id": "lrp-cicaplast-b5-serum",
+    "marca": "La Roche-Posay",
+    "nombre": "Cicaplast B5 Sérum",
+    "categoria": "serum",
+    "descripcion": "Sérum calmante e hidratante con pantenol y ácido hialurónico; sin perfume.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "mixta",
+      "grasa",
+      "sensible"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico",
+      "pantenol"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 26.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.laroche-posay.es/cicaplast/cicaplast-b5-serum",
+      "codigoBarras": "3337875837804",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "lrp-hyalu-b5-serum",
+    "marca": "La Roche-Posay",
+    "nombre": "Hyalu B5 Suractivated Sérum",
+    "categoria": "serum",
+    "descripcion": "Sérum hidratante con varios tipos de ácido hialurónico.",
+    "tiposPiel": [
+      "normal",
+      "seca",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico",
+      "pantenol",
+      "centella"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 38.6,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.laroche-posay.es/hyalu-b5/hyalu-b5-suractivated-serum",
+      "codigoBarras": "3337875920582",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
     "id": "lrp-effaclar-duo",
     "marca": "La Roche-Posay",
     "nombre": "Effaclar Duo+",
@@ -2497,6 +2692,39 @@ export const PRODUCTOS: readonly Producto[] = [
     }
   },
   {
+    "id": "loreal-derma-control-serum",
+    "marca": "L'Oréal Paris",
+    "nombre": "Men Expert Derma Control Sérum",
+    "categoria": "tratamiento",
+    "descripcion": "Sérum económico con niacinamida para granitos. Se vende para hombre, pero sirve para cualquiera.",
+    "tiposPiel": [
+      "grasa",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "niacinamida",
+      "acido-salicilico",
+      "vitamina-c",
+      "aha"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 8.25,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "supermercado",
+      "perfumeria"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.loreal-paris.es/derma-control/serum-anti-imperfecciones",
+      "codigoBarras": "3600524195649",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
     "id": "the-ordinary-lactico-10",
     "marca": "The Ordinary",
     "nombre": "Lactic Acid 10% + HA",
@@ -2598,6 +2826,70 @@ export const PRODUCTOS: readonly Producto[] = [
     "imagen": null,
     "fuenteIngredientes": {
       "url": "https://theordinary.com/es-es/lactic-acid-5-ha-exfoliator-100427.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "avene-cleanance-aha",
+    "marca": "Avène",
+    "nombre": "Cleanance Sérum Exfoliante AHA",
+    "categoria": "exfoliante",
+    "descripcion": "Sérum de fórmula corta con ácido láctico para alisar la piel; sin perfume.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "aha"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 29.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.eau-thermale-avene.es/p/cleanance-serum-exfoliante-aha-3282770390469-cdb6f609",
+      "codigoBarras": "3282770390469",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "sesderma-acglicolic",
+    "marca": "Sesderma",
+    "nombre": "ACGLICOLIC Liposomal Serum",
+    "categoria": "exfoliante",
+    "descripcion": "Sérum de ácido glicólico con ceramidas para textura irregular.",
+    "tiposPiel": [
+      "normal",
+      "mixta",
+      "grasa"
+    ],
+    "ingredientesClave": [
+      "ceramidas",
+      "acido-hialuronico",
+      "aha"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 52.95,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.sesderma.com/es_es/acglicolic-liposomal-serum-40001087.html",
       "codigoBarras": null,
       "comprobado": "2026-12-27"
     }
@@ -3030,6 +3322,102 @@ export const PRODUCTOS: readonly Producto[] = [
     "imagen": null,
     "fuenteIngredientes": {
       "url": "https://theordinary.com/es-es/uv-filters-spf-45-serum-100720.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "avene-solar-sin-perfume",
+    "marca": "Avène",
+    "nombre": "Crema SPF 50+ Sin Perfume",
+    "categoria": "fotoprotector",
+    "descripcion": "Protector muy alto en crema para piel sensible y seca.",
+    "tiposPiel": [
+      "sensible",
+      "seca",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "filtros-solares"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 18.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.eau-thermale-avene.es/p/crema-spf-50-sin-perfume-3282770149494-cdb6f609",
+      "codigoBarras": "3282770149494",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "neutrogena-ultra-sheer-grasa",
+    "marca": "Neutrogena",
+    "nombre": "Ultra Sheer Fluido Control de Grasa SPF 50+",
+    "categoria": "fotoprotector",
+    "descripcion": "Protector fluido con niacinamida que controla los brillos; sin perfume.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "filtros-solares",
+      "niacinamida"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 14.3,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "supermercado",
+      "perfumeria"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.neutrogena.es/proteccion-solar/ultra-sheer-fluido-control-de-grasa-proteccion-facial-spf-50",
+      "codigoBarras": "3574661875231",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "sesderma-repaskin-sensibles",
+    "marca": "Sesderma",
+    "nombre": "Repaskin Urban 365 Pieles Sensibles SPF 50+",
+    "categoria": "fotoprotector",
+    "descripcion": "Protector diario con pantenol y centella para piel sensible.",
+    "tiposPiel": [
+      "sensible",
+      "normal",
+      "seca"
+    ],
+    "ingredientesClave": [
+      "filtros-solares",
+      "pantenol",
+      "centella"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 30.95,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.sesderma.com/es_es/repaskin-urban-365-pieles-sensibles-spf50-plus-40008224.html",
       "codigoBarras": null,
       "comprobado": "2026-12-27"
     }

@@ -129,7 +129,7 @@ function leerEvitados(texto: string): Ingrediente[] {
 }
 
 function leerMarca(texto: string, productos: readonly Producto[]): string | null {
-  const conAlias = ` ${texto} `.replace(/ (?:la )?roche(?: posay)? /, " la roche posay ").replace(" cera ve ", " cerave ");
+  const conAlias = ` ${texto} `.replace(/ (?:la )?roche(?: posay)? /, " la roche posay ").replace(" cera ve ", " cerave ").replace(/ l ?oreal(?: paris)? /, " l oreal paris ");
   return [...new Set(productos.map((p) => p.marca))].find((m) => conAlias.includes(` ${normalizar(m)} `)) ?? null;
 }
 
