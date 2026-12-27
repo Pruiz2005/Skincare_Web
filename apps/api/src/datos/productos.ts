@@ -3228,43 +3228,6 @@ export const PRODUCTOS: readonly Producto[] = [
     }
   },
   {
-    "id": "nivea-uv-sensitive",
-    "marca": "Nivea",
-    "nombre": "Protección Facial UV Sensitive SPF 50+",
-    "categoria": "fotoprotector",
-    "descripcion": "Protector económico y sin perfume para piel sensible.",
-    "tiposPiel": [
-      "sensible",
-      "seca",
-      "normal"
-    ],
-    "ingredientesClave": [
-      "filtros-solares",
-      "pantenol"
-    ],
-    "sinFragancia": true,
-    "precio": {
-      "euros": 12.7,
-      "tipo": "estimado",
-      "fecha": "2026-12-27"
-    },
-    "dondeComprar": [
-      "supermercado",
-      "perfumeria"
-    ],
-    "imagen": {
-      "url": "https://images.openbeautyfacts.org/images/products/400/600/022/0277/front_es.3.400.jpg",
-      "fuenteUrl": "https://world.openbeautyfacts.org/product/4006000220277",
-      "autoria": "Colaboradores de Open Beauty Facts",
-      "licencia": "CC BY-SA 3.0"
-    },
-    "fuenteIngredientes": {
-      "url": "https://www.nivea.es/productos/proteccion-facial-uv-sensitive-40060002202770244.html",
-      "codigoBarras": "4006000220277",
-      "comprobado": "2026-12-27"
-    }
-  },
-  {
     "id": "nivea-uv-brillos",
     "marca": "Nivea",
     "nombre": "Protección Facial UV Control de Brillos SPF 50+",

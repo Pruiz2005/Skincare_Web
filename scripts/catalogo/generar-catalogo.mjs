@@ -78,7 +78,6 @@ const FOTOS_OBF = {
   "vichy-mineral-89-crema": ["3337875831888", "333/787/583/1888/front_fr.3"],
   "avene-cicalfate": ["3282770204667", "328/277/020/4667/front_en.5"],
   "nivea-micelar-seca": ["4005900351258", "400/590/035/1258/front_es.3"],
-  "nivea-uv-sensitive": ["4006000220277", "400/600/022/0277/front_es.3"],
 };
 const imagenObf = (url, codigo) => ({
   url,
@@ -191,7 +190,6 @@ const P = [
   ["web", "lrp-anthelios-uvmune-fluido", "La Roche-Posay", "Anthelios UVMune 400 Fluido Invisible SPF 50+", "fotoprotector", "Protector muy alto, fluido e invisible, sin perfume.", T, visto(17.1), ["farmacia", "online"]],
   ["web", "lrp-anthelios-oil-control", "La Roche-Posay", "Anthelios UVMune 400 Oil Control Gel-Crema SPF 50+", "fotoprotector", "Protector muy alto con acabado mate para piel grasa.", ["grasa", "mixta", "sensible"], visto(17.9), ["farmacia", "online"]],
   ["web", "vichy-uv-clear", "Vichy", "Capital Soleil UV-Clear SPF 50+", "fotoprotector", "Protector fluido con niacinamida y ácido salicílico para piel con granitos.", ["grasa", "mixta"], visto(22.95), ["farmacia", "online"]],
-  ["web", "nivea-uv-sensitive", "Nivea", "Protección Facial UV Sensitive SPF 50+", "fotoprotector", "Protector económico y sin perfume para piel sensible.", ["sensible", "seca", "normal"], aprox(12.7), ["supermercado", "perfumeria"]],
   ["web", "nivea-uv-brillos", "Nivea", "Protección Facial UV Control de Brillos SPF 50+", "fotoprotector", "Protector económico con acabado mate para piel grasa.", ["grasa", "mixta", "normal"], aprox(11), ["supermercado", "perfumeria"]],
   ["web", "the-ordinary-uv-45", "The Ordinary", "UV Filters SPF 45 Serum", "fotoprotector", "Protector ligero tipo sérum, sin perfume.", ["normal", "seca", "mixta"], visto(19.9), ["perfumeria", "online"]],
   ["web", "avene-solar-sin-perfume", "Avène", "Crema SPF 50+ Sin Perfume", "fotoprotector", "Protector muy alto en crema para piel sensible y seca.", ["sensible", "seca", "normal"], visto(18.99), ["farmacia", "online"]],

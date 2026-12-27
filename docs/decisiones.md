@@ -222,13 +222,19 @@ R06 y R21 pasan de consenso a moderada, con ensayos pequeños citados. R03 y R17
 ### Ingredientes estudiados que no se añaden
 Bakuchiol (12 de 15 ensayos sin grupo de control), péptidos en crema (el beneficio demostrado viene sobre todo de los orales) y ectoína (prometedora, pero con pocos estudios y casi todos en dermatitis atópica). El ácido tranexámico ya entraba como activo antimanchas y ahora tiene más respaldo.
 
-### Catálogo de 53 a 98 productos
+### Catálogo de 53 a 97 productos
 - **Ingredientes:** casi todos de la web oficial de la marca en España, porque Open Beauty Facts no tiene la lista completa o está mal leída. Las fotos siguen siendo solo de colaboradores de Open Beauty Facts; las que parecen de estudio se descartan y sale el icono.
 - **Precios:** `comprobado` si se vio ese producto en una tienda española o en la web de la marca en España; `estimado` si el tamaño, la versión o el código de barras no coincidían. De las tiendas solo se toma si se vende y a qué precio. Cada producto lleva su fecha: los 53 anteriores conservan la suya.
 - **Ácidos exfoliantes:** el generador falla si un AHA está entre los primeros ingredientes y no se declara, porque de eso depende a quién se le excluye. Los restos de salicílico o retinol no se ocultan, aunque no sean el motivo de compra: por seguridad cuentan.
-- **Descartados:** los dos protectores fluidos de CeraVe y Cetaphil Crema Espuma (su web repite la lista de otro producto), Toleriane Sensitive Crema (la lista parece de un jabón), Azelac de Sesderma (casi todo es un derivado del azelaico), C-VIT de Sesderma (lleva un resto de retinol: saldría como tratamiento con retinol), el peeling al 30 % de The Ordinary (demasiado fuerte) y los de Eucerin (no se pudo leer la lista completa).
+- **Descartados:** los dos protectores fluidos de CeraVe y Cetaphil Crema Espuma (su web repite la lista de otro producto), Toleriane Sensitive Crema (la lista parece de un jabón), Azelac de Sesderma (casi todo es un derivado del azelaico), C-VIT de Sesderma (lleva un resto de retinol: saldría como tratamiento con retinol), el peeling al 30 % de The Ordinary (demasiado fuerte) los de Eucerin (no se pudo leer la lista completa) y Nivea Sun Facial Sensitive (ver abajo).
+
+### Informes oficiales de seguridad
+- **AEMPS, protectores solares (notas COS 05/2024 y 09/2024):** se miraron los nombres del catálogo en las dos notas. Nivea Sun Protección Facial Sensitive SPF 50 tuvo un lote retirado (32032276). El que se vende ahora parece otra fórmula, pero no se pudo confirmar su venta con el código de barras: no se añade. De Vichy e ISDIN salen otros protectores, no los nuestros.
+- **Retinol:** el Reglamento (UE) 2024/996 restringe el retinol, el acetato y el palmitato de retinilo, tras la opinión del comité europeo SCCS de octubre de 2022. Según los resúmenes consultados, el máximo es del 0,3 % en la cara; no se pudo abrir el texto oficial. Por eso no se añaden los retinoles de más del 0,3 %. El ensayo que cita la regla R10 usó un 0,4 %.
 
 ## Pendiente
+- Leer en el texto oficial del Reglamento (UE) 2024/996 el límite del retinol y sus fechas, y decidir si la app lo explica.
+- Repetir de vez en cuando la búsqueda del catálogo en las alertas de cosméticos de la AEMPS.
 - Asistente: comprobar y añadir la web oficial de los productos que no la tienen.
 - Antes de quitar el modo de prueba: revisión sanitaria, y revisión legal de la página de privacidad (con quién es responsable y un contacto).
 - Comprobar en tiendas españolas los precios que siguen como `estimado` y pasarlos a `tipo: "comprobado"`.

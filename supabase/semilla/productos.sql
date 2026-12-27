@@ -1,5 +1,5 @@
 -- ARCHIVO GENERADO por scripts/catalogo/generar-catalogo.mjs (2026-12-27). No editar a mano.
--- Carga los 98 productos del catálogo y su precio orientativo.
+-- Carga los 97 productos del catálogo y su precio orientativo.
 --
 -- Cómo usarlo: panel de Supabase → SQL Editor → New query → pegar este archivo
 -- entero → Run. Antes hay que haber aplicado la migración de productos y precios.
@@ -102,7 +102,6 @@ values
   ('lrp-anthelios-uvmune-fluido', 'La Roche-Posay', 'Anthelios UVMune 400 Fluido Invisible SPF 50+', 'fotoprotector', 'Protector muy alto, fluido e invisible, sin perfume.', array['seca', 'normal', 'mixta', 'grasa', 'sensible'], array['filtros-solares'], true, array['farmacia', 'online'], 'https://images.openbeautyfacts.org/images/products/333/787/579/7597/front_fr.10.400.jpg', 'https://world.openbeautyfacts.org/product/3337875797597', 'Colaboradores de Open Beauty Facts', 'CC BY-SA 3.0', 'https://www.laroche-posay.es/anthelios/anthelios-uvmune-400-fluido-invisible-spf-50-plus-sin-perfume', '3337875797597', '2026-12-27'),
   ('lrp-anthelios-oil-control', 'La Roche-Posay', 'Anthelios UVMune 400 Oil Control Gel-Crema SPF 50+', 'fotoprotector', 'Protector muy alto con acabado mate para piel grasa.', array['grasa', 'mixta', 'sensible'], array['filtros-solares', 'zinc'], true, array['farmacia', 'online'], null, null, null, null, 'https://www.laroche-posay.es/anthelios/anthelios-uvmune-400-oil-control-gel-crema-spf-50-plus-sin-perfume', '3337875546430', '2026-12-27'),
   ('vichy-uv-clear', 'Vichy', 'Capital Soleil UV-Clear SPF 50+', 'fotoprotector', 'Protector fluido con niacinamida y ácido salicílico para piel con granitos.', array['grasa', 'mixta'], array['filtros-solares', 'niacinamida', 'zinc', 'acido-salicilico'], false, array['farmacia', 'online'], null, null, null, null, 'https://www.vichy.es/todos-los-productos/proteccion-solar/protectores-solares/proteccion-uv/capital-soleil-uv-clear', '3337875837149', '2026-12-27'),
-  ('nivea-uv-sensitive', 'Nivea', 'Protección Facial UV Sensitive SPF 50+', 'fotoprotector', 'Protector económico y sin perfume para piel sensible.', array['sensible', 'seca', 'normal'], array['filtros-solares', 'pantenol'], true, array['supermercado', 'perfumeria'], 'https://images.openbeautyfacts.org/images/products/400/600/022/0277/front_es.3.400.jpg', 'https://world.openbeautyfacts.org/product/4006000220277', 'Colaboradores de Open Beauty Facts', 'CC BY-SA 3.0', 'https://www.nivea.es/productos/proteccion-facial-uv-sensitive-40060002202770244.html', '4006000220277', '2026-12-27'),
   ('nivea-uv-brillos', 'Nivea', 'Protección Facial UV Control de Brillos SPF 50+', 'fotoprotector', 'Protector económico con acabado mate para piel grasa.', array['grasa', 'mixta', 'normal'], array['filtros-solares'], false, array['supermercado', 'perfumeria'], null, null, null, null, 'https://www.nivea.es/productos/proteccion-facial-uv-control-de-brillos-40060002203450244.html', '4006000220345', '2026-12-27'),
   ('the-ordinary-uv-45', 'The Ordinary', 'UV Filters SPF 45 Serum', 'fotoprotector', 'Protector ligero tipo sérum, sin perfume.', array['normal', 'seca', 'mixta'], array['filtros-solares'], true, array['perfumeria', 'online'], null, null, null, null, 'https://theordinary.com/es-es/uv-filters-spf-45-serum-100720.html', null, '2026-12-27'),
   ('avene-solar-sin-perfume', 'Avène', 'Crema SPF 50+ Sin Perfume', 'fotoprotector', 'Protector muy alto en crema para piel sensible y seca.', array['sensible', 'seca', 'normal'], array['filtros-solares'], true, array['farmacia', 'online'], null, null, null, null, 'https://www.eau-thermale-avene.es/p/crema-spf-50-sin-perfume-3282770149494-cdb6f609', '3282770149494', '2026-12-27'),
@@ -220,7 +219,6 @@ values
   ('lrp-anthelios-uvmune-fluido', 17.1, 'comprobado', '2026-12-27'),
   ('lrp-anthelios-oil-control', 17.9, 'comprobado', '2026-12-27'),
   ('vichy-uv-clear', 22.95, 'comprobado', '2026-12-27'),
-  ('nivea-uv-sensitive', 12.7, 'estimado', '2026-12-27'),
   ('nivea-uv-brillos', 11, 'estimado', '2026-12-27'),
   ('the-ordinary-uv-45', 19.9, 'comprobado', '2026-12-27'),
   ('avene-solar-sin-perfume', 18.99, 'comprobado', '2026-12-27'),
