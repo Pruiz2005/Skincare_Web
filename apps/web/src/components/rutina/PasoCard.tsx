@@ -1,6 +1,7 @@
 "use client";
 
 import { ViewTransition } from "react";
+import { ILUSTRACIONES } from "@/data/ilustraciones";
 import { RECORTES } from "@/data/recortes";
 import { type EvidenciaPorIngrediente, INFO_INGREDIENTES, type Momento, type Opiniones, type TipoPiel } from "@skincare/contrato";
 import type { OpcionProducto, PasoConProductos, Regla } from "@skincare/motor";
@@ -229,6 +230,7 @@ export function PasoCard({
                 ({elegido.producto.fuenteIngredientes.comprobado}). Las marcas a veces cambian sus fórmulas: revisa el
                 envase. Precio orientativo.
                 {elegido.producto.imagen && <> Foto: {elegido.producto.imagen.autoria}, {elegido.producto.imagen.licencia}{RECORTES[elegido.producto.id] && ", con el fondo recortado"}.</>}
+                {!elegido.producto.imagen && ILUSTRACIONES[elegido.producto.id] && " Imagen: ilustración propia, no es una foto del producto."}
               </p>
             )}
           </div>

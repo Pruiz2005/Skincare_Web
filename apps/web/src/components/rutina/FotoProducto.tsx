@@ -1,6 +1,8 @@
 import Image from "next/image";
+import { ILUSTRACIONES } from "@/data/ilustraciones";
 import { RECORTES } from "@/data/recortes";
 import type { CategoriaPaso, Producto } from "@skincare/contrato";
+import { IlustracionEnvase } from "./IlustracionEnvase";
 
 const ICONO_CATEGORIA: Record<CategoriaPaso, string> = {
   desmaquillante: "💧",
@@ -12,27 +14,33 @@ const ICONO_CATEGORIA: Record<CategoriaPaso, string> = {
   fotoprotector: "☀️",
 };
 
-/** Tamaño a partir del cual cabe el texto "Foto no disponible" bajo el icono. */
+/** Tamaño a partir del cual cabe el texto bajo el dibujo o el icono. */
 const TAMANO_CON_TEXTO = 96;
 
-/** Foto del producto, o un icono genérico de su categoría si no hay foto con licencia. */
+/** Foto del producto; si no hay foto con licencia, un dibujo propio del envase o un icono de su categoría. */
 export function FotoProducto({ producto, tamano }: { producto: Producto; tamano: number }) {
   if (!producto.imagen) {
     const conTexto = tamano >= TAMANO_CON_TEXTO;
+    const ilustracion = ILUSTRACIONES[producto.id];
+    const texto = ilustracion ? "Ilustración" : "Foto no disponible";
     return (
       <div
         role="img"
-        aria-label="Foto no disponible"
-        title="Foto no disponible"
+        aria-label={ilustracion ? `Ilustración de ${producto.marca} ${producto.nombre}, no es una foto` : texto}
+        title={texto}
         className="flex shrink-0 flex-col items-center justify-center gap-1 rounded-2xl bg-[linear-gradient(135deg,rgb(255_126_182/0.18),rgb(167_139_250/0.18),rgb(103_212_255/0.18))] text-center ring-1 ring-white/80"
         style={{ width: tamano, height: tamano }}
       >
-        <span aria-hidden style={{ fontSize: conTexto ? tamano / 3.5 : tamano / 2.5 }}>
-          {ICONO_CATEGORIA[producto.categoria]}
-        </span>
+        {ilustracion ? (
+          <IlustracionEnvase ilustracion={ilustracion} alto={tamano * (conTexto ? 0.72 : 0.84)} />
+        ) : (
+          <span aria-hidden style={{ fontSize: conTexto ? tamano / 3.5 : tamano / 2.5 }}>
+            {ICONO_CATEGORIA[producto.categoria]}
+          </span>
+        )}
         {conTexto && (
           <span aria-hidden className="px-1 text-[11px] leading-tight text-tinta-suave">
-            Foto no disponible
+            {texto}
           </span>
         )}
       </div>

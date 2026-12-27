@@ -234,6 +234,11 @@ Bakuchiol (12 de 15 ensayos sin grupo de control), péptidos en crema (el benefi
 - **Descartadas:** las que parecen de estudio (Clinique, fresh, KORRES, Nivea Derma, Neutrogena en tubo, Effaclar Micro-Exfoliante), Anthelios Oil Control (envase antiguo) e Hyalu B5 (otra versión).
 - **Al regenerar:** los recortes antiguos salieron de originales más pequeños; con los de tamaño completo cambian. Se han dejado como estaban.
 
+### Ilustraciones propias para productos sin foto
+- **Qué son:** dibujos hechos en código (`IlustracionEnvase`), con el tipo de envase y uno o dos colores. Sin logos ni texto y sin copiar la etiqueta. La app los marca como «Ilustración».
+- **Por qué:** las capturas de fotos de marcas o tiendas no se pueden publicar, y el icono decía poco. De momento son 8 productos, los que se pudieron ver; el resto sigue con el icono.
+- **Si llega una foto con licencia,** sale la foto y no el dibujo.
+
 ### Informes oficiales de seguridad
 - **AEMPS, protectores solares (notas COS 05/2024 y 09/2024):** se miraron los nombres del catálogo en las dos notas. Nivea Sun Protección Facial Sensitive SPF 50 tuvo un lote retirado (32032276). El que se vende ahora parece otra fórmula, pero no se pudo confirmar su venta con el código de barras: no se añade. De Vichy e ISDIN salen otros protectores, no los nuestros.
 - **Retinol:** el Reglamento (UE) 2024/996 restringe el retinol, el acetato y el palmitato de retinilo, tras la opinión del comité europeo SCCS de octubre de 2022. Según los resúmenes consultados, el máximo es del 0,3 % en la cara; no se pudo abrir el texto oficial. Por eso no se añaden los retinoles de más del 0,3 %. El ensayo que cita la regla R10 usó un 0,4 %.
