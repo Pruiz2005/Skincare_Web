@@ -228,6 +228,12 @@ Bakuchiol (12 de 15 ensayos sin grupo de control), péptidos en crema (el benefi
 - **Ácidos exfoliantes:** el generador falla si un AHA está entre los primeros ingredientes y no se declara, porque de eso depende a quién se le excluye. Los restos de salicílico o retinol no se ocultan, aunque no sean el motivo de compra: por seguridad cuentan.
 - **Descartados:** los dos protectores fluidos de CeraVe y Cetaphil Crema Espuma (su web repite la lista de otro producto), Toleriane Sensitive Crema (la lista parece de un jabón), Azelac de Sesderma (casi todo es un derivado del azelaico), C-VIT de Sesderma (lleva un resto de retinol: saldría como tratamiento con retinol), el peeling al 30 % de The Ordinary (demasiado fuerte) los de Eucerin (no se pudo leer la lista completa) y Nivea Sun Facial Sensitive (ver abajo).
 
+### Fotos que faltaban
+- **Fuente:** solo Open Beauty Facts (CC BY-SA 3.0). No se cogen de Google Imágenes: salir en el buscador no da permiso, y casi todas son de las marcas o de las tiendas. En Wikimedia Commons se hizo una búsqueda por marcas y no salió ninguna.
+- **Añadidas y recortadas:** 10. Cinco tienen el mismo código de barras que el producto; las otras cinco (tres de Cetaphil, Rosaliac AR y Neutrogena) son el mismo producto por nombre, con el envase de otro país o tamaño.
+- **Descartadas:** las que parecen de estudio (Clinique, fresh, KORRES, Nivea Derma, Neutrogena en tubo, Effaclar Micro-Exfoliante), Anthelios Oil Control (envase antiguo) e Hyalu B5 (otra versión).
+- **Al regenerar:** los recortes antiguos salieron de originales más pequeños; con los de tamaño completo cambian. Se han dejado como estaban.
+
 ### Informes oficiales de seguridad
 - **AEMPS, protectores solares (notas COS 05/2024 y 09/2024):** se miraron los nombres del catálogo en las dos notas. Nivea Sun Protección Facial Sensitive SPF 50 tuvo un lote retirado (32032276). El que se vende ahora parece otra fórmula, pero no se pudo confirmar su venta con el código de barras: no se añade. De Vichy e ISDIN salen otros protectores, no los nuestros.
 - **Retinol:** el Reglamento (UE) 2024/996 restringe el retinol, el acetato y el palmitato de retinilo, tras la opinión del comité europeo SCCS de octubre de 2022. Según los resúmenes consultados, el máximo es del 0,3 % en la cara; no se pudo abrir el texto oficial. Por eso no se añaden los retinoles de más del 0,3 %. El ensayo que cita la regla R10 usó un 0,4 %.

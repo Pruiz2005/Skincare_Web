@@ -197,5 +197,55 @@ export const RECORTES: Readonly<Record<string, Recorte>> = {
     "src": "/recortes/clinique-dramatically-different-gel.webp",
     "ancho": 100,
     "alto": 191
-  }
+  },
+  "cetaphil-locion-limpiadora": {
+    "src": "/recortes/cetaphil-locion-limpiadora.webp",
+    "ancho": 275,
+    "alto": 640
+  },
+  "cetaphil-gel-limpiador": {
+    "src": "/recortes/cetaphil-gel-limpiador.webp",
+    "ancho": 293,
+    "alto": 640
+  },
+  "cetaphil-sa-limpiador": {
+    "src": "/recortes/cetaphil-sa-limpiador.webp",
+    "ancho": 273,
+    "alto": 640
+  },
+  "garnier-pure-active-gel-hidratante": {
+    "src": "/recortes/garnier-pure-active-gel-hidratante.webp",
+    "ancho": 314,
+    "alto": 640
+  },
+  "lrp-effaclar-gel": {
+    "src": "/recortes/lrp-effaclar-gel.webp",
+    "ancho": 201,
+    "alto": 640
+  },
+  "lrp-effaclar-serum": {
+    "src": "/recortes/lrp-effaclar-serum.webp",
+    "ancho": 322,
+    "alto": 640
+  },
+  "lrp-rosaliac-ar": {
+    "src": "/recortes/lrp-rosaliac-ar.webp",
+    "ancho": 171,
+    "alto": 640
+  },
+  "avene-cleanance-aha": {
+    "src": "/recortes/avene-cleanance-aha.webp",
+    "ancho": 238,
+    "alto": 537
+  },
+  "avene-solar-sin-perfume": {
+    "src": "/recortes/avene-solar-sin-perfume.webp",
+    "ancho": 183,
+    "alto": 480
+  },
+  "neutrogena-ultra-sheer-grasa": {
+    "src": "/recortes/neutrogena-ultra-sheer-grasa.webp",
+    "ancho": 279,
+    "alto": 640
+  },
 };

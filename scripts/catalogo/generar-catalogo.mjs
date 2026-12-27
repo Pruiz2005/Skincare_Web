@@ -78,6 +78,16 @@ const FOTOS_OBF = {
   "vichy-mineral-89-crema": ["3337875831888", "333/787/583/1888/front_fr.3"],
   "avene-cicalfate": ["3282770204667", "328/277/020/4667/front_en.5"],
   "nivea-micelar-seca": ["4005900351258", "400/590/035/1258/front_es.3"],
+  "cetaphil-locion-limpiadora": ["3499320015431", "349/932/001/5431/front_en.5"],
+  "cetaphil-gel-limpiador": ["0772618072006", "077/261/807/2006/front_en.19"],
+  "cetaphil-sa-limpiador": ["5020465203964", "502/046/520/3964/front_en.3"],
+  "garnier-pure-active-gel-hidratante": ["3600542488075", "360/054/248/8075/front_es.4"],
+  "lrp-effaclar-gel": ["3337872411991", "333/787/241/1991/front_en.25"],
+  "lrp-effaclar-serum": ["3337875722827", "333/787/572/2827/front_en.22"],
+  "lrp-rosaliac-ar": ["3612624053767", "361/262/405/3767/front_fr.3"],
+  "avene-cleanance-aha": ["3282770390469", "328/277/039/0469/front_fr.4"],
+  "avene-solar-sin-perfume": ["3282770149494", "328/277/014/9494/front_fr.3"],
+  "neutrogena-ultra-sheer-grasa": ["3574661875255", "357/466/187/5255/front_de.3"],
 };
 const imagenObf = (url, codigo) => ({
   url,

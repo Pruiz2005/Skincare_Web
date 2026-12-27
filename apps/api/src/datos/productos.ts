@@ -630,7 +630,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "supermercado",
       "perfumeria"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/360/054/248/8075/front_es.4.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3600542488075",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.garnier.es/marcas/skin-active/pure-active/gel-limpiador-hidratante",
       "codigoBarras": "3600542488075",
@@ -904,7 +909,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "farmacia",
       "online"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/349/932/001/5431/front_en.5.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3499320015431",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.cetaphil.es/locion/cetaphil-loci%C3%B3n-limpiadora/3499320013888.html",
       "codigoBarras": null,
@@ -936,7 +946,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "farmacia",
       "online"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/077/261/807/2006/front_en.19.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/0772618072006",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.cetaphil.es/limpieza-facial/cetaphil-gel-limpiador-facial/3499320014047.html",
       "codigoBarras": null,
@@ -970,7 +985,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "farmacia",
       "online"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/502/046/520/3964/front_en.3.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/5020465203964",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.cetaphil.es/limpieza-facial/cetaphil%C2%AE-sa-limpiador-exfoliante-suave/3499320014049.html",
       "codigoBarras": null,
@@ -1089,7 +1109,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "farmacia",
       "online"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/241/1991/front_en.25.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337872411991",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.laroche-posay.es/effaclar/effaclar-gel-limpiador-purificante-plus-m",
       "codigoBarras": "3337872411991",
@@ -1624,7 +1649,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "farmacia",
       "online"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/361/262/405/3767/front_fr.3.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3612624053767",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.laroche-posay.es/toleriane/toleriane-rosaliac-ar-concentrado",
       "codigoBarras": "3337875807043",
@@ -2616,7 +2646,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "farmacia",
       "online"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/572/2827/front_en.22.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337875722827",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.laroche-posay.es/effaclar/effaclar-ultra-concentrated-serum",
       "codigoBarras": "3337875722827",
@@ -2854,7 +2889,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "farmacia",
       "online"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/328/277/039/0469/front_fr.4.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3282770390469",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.eau-thermale-avene.es/p/cleanance-serum-exfoliante-aha-3282770390469-cdb6f609",
       "codigoBarras": "3282770390469",
@@ -3313,7 +3353,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "farmacia",
       "online"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/328/277/014/9494/front_fr.3.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3282770149494",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.eau-thermale-avene.es/p/crema-spf-50-sin-perfume-3282770149494-cdb6f609",
       "codigoBarras": "3282770149494",
@@ -3345,7 +3390,12 @@ export const PRODUCTOS: readonly Producto[] = [
       "supermercado",
       "perfumeria"
     ],
-    "imagen": null,
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/357/466/187/5255/front_de.3.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3574661875255",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
     "fuenteIngredientes": {
       "url": "https://www.neutrogena.es/proteccion-solar/ultra-sheer-fluido-control-de-grasa-proteccion-facial-spf-50",
       "codigoBarras": "3574661875231",
