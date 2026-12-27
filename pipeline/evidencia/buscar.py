@@ -10,13 +10,14 @@ from evidencia.almacen import Entrada, actualizar, entrada_desde_articulo
 from evidencia.articulo import leer_articulos
 from evidencia.clasificar import TipoEstudio, clasificar
 from evidencia.consultas import Consulta
+from evidencia.europepmc import ClienteEuropePMC
 from evidencia.pubmed import ClientePubMed
 
 
 @dataclass
 class Informe:
     encontrados: dict[str, int] = field(default_factory=dict)
-    """Resultados totales en PubMed de cada búsqueda."""
+    """Resultados totales de cada búsqueda en su fuente."""
     nuevos: dict[str, list[str]] = field(default_factory=lambda: defaultdict(list))
     """PMIDs añadidos por cada búsqueda."""
     actualizados: int = 0
@@ -31,6 +32,7 @@ def buscar(
     consultas: Sequence[Consulta],
     entradas: dict[str, Entrada],
     hoy: str,
+    europepmc: ClienteEuropePMC | None = None,
 ) -> Informe:
     """Modifica `entradas`: añade candidatos nuevos y refresca los que ya estaban.
 
@@ -39,7 +41,12 @@ def buscar(
     informe = Informe()
     consultas_por_pmid: dict[str, list[str]] = defaultdict(list)
     for consulta in consultas:
-        resultado = cliente.buscar(consulta.termino_completo, maximo=consulta.maximo)
+        if consulta.fuente == "europepmc":
+            if europepmc is None:
+                raise ValueError(f"{consulta.id}: falta el cliente de Europe PMC")
+            resultado = europepmc.buscar(consulta.termino_completo, maximo=consulta.maximo)
+        else:
+            resultado = cliente.buscar(consulta.termino_completo, maximo=consulta.maximo)
         informe.encontrados[consulta.id] = resultado.total
         for pmid in resultado.pmids:
             consultas_por_pmid[pmid].append(consulta.id)

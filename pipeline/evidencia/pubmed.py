@@ -92,7 +92,9 @@ class ResultadoBusqueda:
     pmids: list[str]
 
 
-class ClientePubMed:
+class ClienteHttp:
+    """Peticiones GET con turnos, reintentos y caché. Lo comparten PubMed y Europe PMC."""
+
     def __init__(
         self,
         transporte: Transporte = transporte_http,
@@ -134,6 +136,8 @@ class ClientePubMed:
             self._cache.guardar(url, cuerpo)
         return cuerpo
 
+
+class ClientePubMed(ClienteHttp):
     def buscar(
         self,
         termino: str,

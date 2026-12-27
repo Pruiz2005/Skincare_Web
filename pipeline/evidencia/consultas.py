@@ -6,7 +6,7 @@ import re
 import tomllib
 from dataclasses import dataclass
 from pathlib import Path
-from typing import get_args
+from typing import Literal, get_args
 
 from evidencia.clasificar import TIPOS_PUBMED, TipoEstudio
 
@@ -26,6 +26,15 @@ def filtro_tipos(tipos: tuple[TipoEstudio, ...]) -> str:
     return "(" + " OR ".join(f'"{n}"[pt]' for n in nombres) + ")"
 
 
+def filtro_europepmc(tipos: tuple[TipoEstudio, ...]) -> str:
+    """El mismo filtro con la sintaxis de Europe PMC, limitado a lo que está en PubMed (SRC:MED)."""
+    nombres = sorted(nombre for tipo, grupo in TIPOS_PUBMED if tipo in tipos for nombre in grupo)
+    return "(" + " OR ".join(f'PUB_TYPE:"{n}"' for n in nombres) + ") AND SRC:MED"
+
+
+Fuente = Literal["pubmed", "europepmc"]
+FUENTES: tuple[Fuente, ...] = get_args(Fuente)
+
 ID_VALIDO = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
@@ -42,9 +51,13 @@ class Consulta:
     termino: str
     tipos: tuple[TipoEstudio, ...] = TODOS_LOS_TIPOS
     maximo: int = MAXIMO_POR_DEFECTO
+    fuente: Fuente = "pubmed"
+    """Dónde se busca. Los datos de cada artículo salen siempre de PubMed."""
 
     @property
     def termino_completo(self) -> str:
+        if self.fuente == "europepmc":
+            return f"({self.termino}) AND {filtro_europepmc(self.tipos)}"
         return f"({self.termino}) AND {filtro_tipos(self.tipos)} {FILTRO_HUMANOS}"
 
 
@@ -78,6 +91,13 @@ def _tipos(valor: object, id_: str) -> tuple[TipoEstudio, ...]:
     if not textos or len(validos) != len(set(textos)):
         raise ErrorConsultas(f"{id_}: «tipos» debe elegir entre {list(TODOS_LOS_TIPOS)}")
     return tuple(validos)
+
+
+def _fuente(valor: object, id_: str) -> Fuente:
+    for fuente in FUENTES:
+        if valor == fuente:
+            return fuente
+    raise ErrorConsultas(f"{id_}: «fuente» debe ser una de {list(FUENTES)}")
 
 
 def _maximo(valor: object, id_: str) -> int:
@@ -114,7 +134,16 @@ def leer_consultas(
             raise ErrorConsultas(f"{id_}: el id solo puede tener minúsculas, números y guiones")
         if id_ in {c.id for c in consultas}:
             raise ErrorConsultas(f"{id_}: id repetido")
-        sobrantes = set(bruto) - {"id", "descripcion", "reglas", "ingredientes", "termino", "tipos", "maximo"}
+        sobrantes = set(bruto) - {
+            "id",
+            "descripcion",
+            "reglas",
+            "ingredientes",
+            "termino",
+            "tipos",
+            "maximo",
+            "fuente",
+        }
         if sobrantes:
             raise ErrorConsultas(f"{id_}: campos desconocidos {sorted(sobrantes)}")
         consulta = Consulta(
@@ -125,6 +154,7 @@ def leer_consultas(
             termino=_texto(bruto, "termino", id_),
             tipos=_tipos(bruto.get("tipos", list(TODOS_LOS_TIPOS)), id_),
             maximo=_maximo(bruto.get("maximo", MAXIMO_POR_DEFECTO), id_),
+            fuente=_fuente(bruto.get("fuente", "pubmed"), id_),
         )
         if not consulta.reglas:
             raise ErrorConsultas(f"{id_}: debe respaldar al menos una regla")

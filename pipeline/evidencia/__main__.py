@@ -14,6 +14,7 @@ from evidencia.articulo import leer_articulos
 from evidencia.buscar import anadir, buscar, comprobar
 from evidencia.clasificar import TipoEstudio
 from evidencia.consultas import RAIZ_PIPELINE, ingredientes_de_la_app, leer_consultas
+from evidencia.europepmc import ClienteEuropePMC
 from evidencia.exportar import ARCHIVO_TS, generar_ts, ingredientes
 from evidencia.pubmed import Cache, ClientePubMed, ErrorPubMed
 from evidencia.revisar import Filtro, cola, leer_ingredientes, revisar
@@ -29,6 +30,10 @@ def cliente() -> ClientePubMed:
     return ClientePubMed(cache=Cache(CARPETA_CACHE))
 
 
+def cliente_europepmc() -> ClienteEuropePMC:
+    return ClienteEuropePMC(cache=Cache(CARPETA_CACHE.with_name("europepmc")))
+
+
 def comando_buscar(args: argparse.Namespace) -> int:
     consultas = leer_consultas()
     if args.consulta:
@@ -39,14 +44,14 @@ def comando_buscar(args: argparse.Namespace) -> int:
         consultas = [c for c in consultas if c.id in args.consulta]
     entradas = almacen.cargar()
     antes = len(entradas)
-    print(f"Buscando en PubMed ({len(consultas)} búsquedas)…")
-    informe = buscar(cliente(), consultas, entradas, hoy())
+    print(f"Buscando en PubMed y Europe PMC ({len(consultas)} búsquedas)…")
+    informe = buscar(cliente(), consultas, entradas, hoy(), cliente_europepmc())
     almacen.guardar(entradas)
 
     for consulta in consultas:
         nuevos = len(informe.nuevos.get(consulta.id, []))
         total = informe.encontrados[consulta.id]
-        print(f"  {consulta.id:32} {total:5d} en PubMed, {nuevos:3d} candidatos nuevos")
+        print(f"  {consulta.id:32} {total:5d} en {consulta.fuente}, {nuevos:3d} candidatos nuevos")
     print(f"\nCandidatos nuevos: {len(entradas) - antes}.")
     print(f"Ya estaban en la base (datos actualizados): {informe.actualizados}.")
     print(f"No propuestos (retractados, cartas, otros tipos): {len(informe.no_propuestos)}.")
@@ -178,7 +183,7 @@ def comando_exportar(args: argparse.Namespace) -> int:
 def crear_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="python -m evidencia",
-        description="Busca estudios en PubMed y los propone para la base de evidencia de la app.",
+        description="Busca estudios en PubMed y Europe PMC y los propone para la evidencia de la app.",
     )
     sub = parser.add_subparsers(dest="comando", required=True)
     p = sub.add_parser("buscar", help="Ejecuta las búsquedas de datos/consultas.toml y añade candidatos")
