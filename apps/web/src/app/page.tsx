@@ -86,6 +86,9 @@ export default async function Inicio() {
               <a href="#como-funciona" className="text-sm font-medium text-tinta-suave underline-offset-4 hover:text-acento hover:underline">
                 ¿Cómo funciona?
               </a>
+              <Link href="/asistente" transitionTypes={["adelante"]} className="text-sm font-medium text-tinta-suave underline-offset-4 hover:text-acento hover:underline">
+                ¿Tienes una duda?
+              </Link>
             </div>
           </div>
           <div>

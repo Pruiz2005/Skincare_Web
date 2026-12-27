@@ -15,7 +15,7 @@ export function EnlaceTest() {
       href="/cuestionario"
       transitionTypes={["adelante"]}
       onClick={() => window.dispatchEvent(new Event(EVENTO_REINICIAR_TEST))}
-      className="boton-holo rounded-full px-4 py-2 text-sm"
+      className="boton-holo rounded-full px-4 py-2 text-sm whitespace-nowrap"
     >
       Hacer el test
     </Link>

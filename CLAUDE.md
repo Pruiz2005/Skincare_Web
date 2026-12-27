@@ -29,7 +29,7 @@ El proyecto usa Next.js 16, que trae cambios respecto a versiones anteriores. An
 - `apps/web`: pantallas y cliente de la API. Los datos se piden solo desde `src/lib/datos/`.
 - `apps/api`: API HTTP (catálogo, evidencia, opiniones y guardado de rutinas) y los archivos de datos generados.
 - `packages/contrato`: tipos y validación de lo que se intercambian. Es lo único que comparten web y API.
-- `packages/motor`: reglas y generación de la rutina. Lo usa la web, en el navegador, porque necesita datos de salud.
+- `packages/motor`: reglas, generación de la rutina y asistente (`src/asistente`: respuestas preparadas, sin IA ni red). Lo usa la web, en el navegador, porque necesita datos de salud.
 - `tests`: tests que cruzan varias partes (p. ej. el motor con el catálogo real).
 
 La web y la API no se importan nunca entre sí; ESLint lo comprueba.

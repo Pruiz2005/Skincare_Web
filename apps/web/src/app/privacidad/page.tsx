@@ -47,6 +47,15 @@ export default function PaginaPrivacidad() {
         </p>
       </Apartado>
 
+      <Apartado titulo="El asistente">
+        <p>
+          No es una inteligencia artificial: tu navegador busca la respuesta entre textos ya preparados y nuestro
+          catálogo. Lo que escribes no se envía a ningún servidor ni se guarda, y se borra al salir de la página. Para
+          responderte tiene en cuenta lo que contestaste en el test.
+        </p>
+        <p>«Buscar tiendas» abre Google con el nombre del producto, y nada más. Google aplica sus propias normas de privacidad.</p>
+      </Apartado>
+
       <Apartado titulo="Cuentas">
         {hayCuentas ? (
           <p>
@@ -81,7 +90,7 @@ export default function PaginaPrivacidad() {
         </p>
       </Apartado>
 
-      <p className="text-sm text-tinta-suave">Última actualización: 25 de diciembre de 2026.</p>
+      <p className="text-sm text-tinta-suave">Última actualización: 27 de diciembre de 2026.</p>
     </div>
   );
 }

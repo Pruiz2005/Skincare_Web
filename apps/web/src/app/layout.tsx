@@ -44,11 +44,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 aria-hidden
                 className="h-5 w-5 rounded-full bg-[conic-gradient(from_0deg,var(--color-holo-rosa),var(--color-holo-lila),var(--color-holo-cielo),var(--color-holo-menta),var(--color-holo-rosa))] shadow-[0_0_16px_rgb(167_139_250/0.7)] transition-transform duration-700 group-hover:rotate-180"
               />
-              <span>
+              <span className="max-[359px]:sr-only">
                 piel<span className="texto-holo">·</span>evidencia
               </span>
             </Link>
-            <EnlaceTest />
+            <nav aria-label="Principal" className="flex items-center gap-3 sm:gap-5">
+              <Link href="/asistente" transitionTypes={["adelante"]} className="text-sm font-medium text-tinta-suave underline-offset-4 hover:text-acento hover:underline">
+                Asistente
+              </Link>
+              <EnlaceTest />
+            </nav>
           </div>
         </header>
         <main className="flex-1">{children}</main>

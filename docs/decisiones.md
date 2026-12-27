@@ -185,8 +185,26 @@ La web guarda en caché las respuestas y falla al compilar si la API no responde
 ### Agentes de frontend y backend
 Los cambios que tocan las dos partes los reparte la sesión principal entre dos subagentes de Claude Code (`.claude/agents/`), cada uno con su carpeta. Alternativa: equipos de agentes, que hablan entre sí pero gastan más. Los límites de carpeta son instrucciones que revisa la coordinadora, no un bloqueo.
 
+## 2026-12-27 · Asistente
+
+### Respuestas preparadas, sin IA generativa
+Paloma no quiere costes. El asistente (`/asistente`) reconoce palabras, busca en el catálogo y contesta dudas escritas a mano. Alternativas descartadas: la API de Claude (se paga por uso), un modelo dentro del navegador (descarga grande y más errores en temas de piel) y planes gratuitos de otras empresas (límites y condiciones que pueden cambiar). La página dice que no es una IA.
+
+### Todo ocurre en el navegador
+En un chat se escriben datos de salud sin pensarlo ("estoy embarazada"). La lógica está en `packages/motor/src/asistente` y no usa la red: lo escrito no se envía ni se guarda, y se pierde al salir de la página.
+
+### La seguridad va primero y usa las mismas reglas
+Antes de buscar nada se mira si hay que derivar a un profesional (embarazo, medicación, acné grave, lesiones, alergias, reacciones graves). Lo contado se recuerda durante la conversación. Qué ingredientes se excluyen lo deciden R18, R19 y R20, sin una lista aparte. Como solo reconoce palabras, puede no detectar un caso contado de otra forma.
+
+### Si no sabe, lo dice
+Una pregunta sin respuesta preparada no se contesta con una lista de productos. Las dudas citan las reglas en las que se basan; si no hay ninguna, se avisa.
+
+### Enlaces de compra: web oficial o búsqueda neutral
+"Web oficial" solo sale si ya teníamos comprobada la página de la marca (10 productos). Para todos hay "Buscar tiendas", que abre Google con el nombre del producto: no favorece a ninguna tienda y no caduca. Sin afiliados.
+
 ## Pendiente
-- Publicar la separación en Vercel (dos proyectos; pasos en el README) antes de llevarla a `main`.
+- Asistente: que un profesional sanitario revise las dudas (`dudas.ts`) y las derivaciones (`seguridad.ts`) antes de quitar el modo de prueba.
+- Asistente: comprobar y añadir la web oficial de los 43 productos que no la tienen.
 - Antes de quitar el modo de prueba: revisión sanitaria, y revisión legal de la página de privacidad (con quién es responsable y un contacto).
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
 - Catálogo: hacer fotos propias de los productos sin foto (ingredientes tomados de la web de la marca) y subirlas a Open Beauty Facts.

@@ -48,7 +48,7 @@ Hacen falta dos proyectos de Vercel conectados a este repositorio. Hazlo en este
 
 ## Estructura
 
-- `apps/web/`: la web (Next.js): portada, cuestionario (`/cuestionario`), resultado (`/rutina`) y cliente de la API (`src/lib/datos/`).
+- `apps/web/`: la web (Next.js): portada, cuestionario (`/cuestionario`), resultado (`/rutina`), asistente (`/asistente`) y cliente de la API (`src/lib/datos/`).
 - `apps/api/`: la API (Hono): catálogo, evidencia, opiniones y guardado de rutinas. En `src/datos/` están los archivos generados (`productos.ts` es el respaldo si Supabase no responde).
 - `packages/contrato/`: tipos y validación de lo que se intercambian la web y la API.
 - `packages/motor/`: reglas, referencias y selección de productos con presupuesto. Se ejecuta en el navegador.
