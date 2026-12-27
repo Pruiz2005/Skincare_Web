@@ -235,7 +235,7 @@ Bakuchiol (12 de 15 ensayos sin grupo de control), péptidos en crema (el benefi
 - **Al regenerar:** los recortes antiguos salieron de originales más pequeños; con los de tamaño completo cambian. Se han dejado como estaban.
 
 ### Ilustraciones propias para productos sin foto
-- **Qué son:** dibujos hechos en código (`IlustracionEnvase`), con el tipo de envase y uno o dos colores. Sin logos ni texto y sin copiar la etiqueta. La app los marca como «Ilustración».
+- **Qué son:** dibujos hechos en código (`IlustracionEnvase`), con el tipo de envase y uno o dos colores. Sin logos ni texto y sin copiar la etiqueta. La imagen no lleva rótulo (decisión de Paloma); que es una ilustración se dice en «¿Por qué este producto?» y en el texto para lectores de pantalla.
 - **Por qué:** las capturas de fotos de marcas o tiendas no se pueden publicar, y el icono decía poco. Los 31 productos sin foto tienen el suyo. La forma del envase se miró en la web de la marca o en Open Beauty Facts, solo como referencia. El icono queda para los productos que se añadan sin dibujo.
 - **Si llega una foto con licencia,** sale la foto y no el dibujo.
 
