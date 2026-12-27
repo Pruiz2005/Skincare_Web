@@ -11,15 +11,16 @@ describe("frase con la evidencia de un ingrediente", () => {
           { tipo: "ensayo-aleatorizado", cantidad: 2 },
           { tipo: "revision", cantidad: 1 },
         ],
+        limites: [],
       }),
     ).toBe("Lo respaldan 4 estudios que hemos revisado: 1 guía clínica, 2 ensayos clínicos y 1 revisión.");
-    expect(textoEvidencia({ total: 1, porTipo: [{ tipo: "ensayo-aleatorizado", cantidad: 1 }] })).toBe(
+    expect(textoEvidencia({ total: 1, porTipo: [{ tipo: "ensayo-aleatorizado", cantidad: 1 }], limites: [] })).toBe(
       "Lo respalda 1 estudio que hemos revisado: 1 ensayo clínico.",
     );
   });
 
   it("no dice nada si no hay estudios revisados", () => {
     expect(textoEvidencia(undefined)).toBeNull();
-    expect(textoEvidencia({ total: 0, porTipo: [] })).toBeNull();
+    expect(textoEvidencia({ total: 0, porTipo: [], limites: [] })).toBeNull();
   });
 });

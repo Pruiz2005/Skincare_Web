@@ -33,7 +33,7 @@ const CACHE_CATALOGO = "public, max-age=300, s-maxage=600, stale-while-revalidat
 const CACHE_RESPALDO = "public, max-age=60";
 
 const EVIDENCIA: EvidenciaPorIngrediente = Object.fromEntries(
-  INGREDIENTES.map((i) => [i, resumirEvidencia(i, ESTUDIOS)] as const).filter(([, r]) => r.total > 0),
+  INGREDIENTES.map((i) => [i, resumirEvidencia(i, ESTUDIOS)] as const).filter(([, r]) => r.total > 0 || r.limites.length > 0),
 );
 
 function fallo(c: Context, estado: 400 | 401 | 404 | 413 | 500 | 503, error: string) {

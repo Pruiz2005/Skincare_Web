@@ -47,6 +47,16 @@ class CorreccionIngredientes:
 
 
 @dataclass(frozen=True)
+class Limite:
+    """Resultado en contra o con matices que la app enseña junto a los estudios a favor."""
+
+    ingredientes: tuple[str, ...]
+    texto: str
+    """Frase para la app, en lenguaje claro."""
+    fecha: str
+
+
+@dataclass(frozen=True)
 class Entrada:
     pmid: str
     titulo: str
@@ -69,6 +79,8 @@ class Entrada:
     """Tipo asignado a mano cuando PubMed no marca bien el artículo (se explica en la nota)."""
     correccion: CorreccionIngredientes | None = None
     """Si existe, manda sobre los ingredientes de las búsquedas."""
+    limite: Limite | None = None
+    """Lo que el estudio no demuestra o tiene en contra. No cuenta como respaldo."""
 
     @property
     def en_la_app(self) -> bool:
@@ -110,6 +122,7 @@ def actualizar(anterior: Entrada, articulo: Articulo, consultas: tuple[str, ...]
         encontrado=anterior.encontrado,
         revision=anterior.revision,
         correccion=anterior.correccion,
+        limite=anterior.limite,
     )
 
 
@@ -123,6 +136,8 @@ def _a_json(entrada: Entrada) -> dict[str, object]:
     datos["consultas"] = list(entrada.consultas)
     if entrada.correccion is None:
         del datos["correccion"]  # solo se guarda en los estudios corregidos
+    if entrada.limite is None:
+        del datos["limite"]
     return datos
 
 
@@ -182,6 +197,19 @@ def _correccion(datos: dict[str, object], pmid: str, ingredientes: set[str]) -> 
     )
 
 
+def _limite(datos: dict[str, object], pmid: str, ingredientes: set[str]) -> Limite | None:
+    bruto = _opcional(datos, "limite", dict, pmid)
+    if bruto is None:
+        return None
+    lista = _textos(bruto, "ingredientes", pmid)
+    if not lista or set(lista) - ingredientes:
+        raise ErrorAlmacen(f"{pmid}: el límite debe nombrar ingredientes de la app, no {list(lista)}")
+    texto = _campo(bruto, "texto", str, pmid)
+    if not texto.strip():
+        raise ErrorAlmacen(f"{pmid}: el límite no tiene texto")
+    return Limite(ingredientes=lista, texto=texto, fecha=_fecha(bruto, "fecha", pmid))
+
+
 def _entrada(pmid: str, datos: object, ingredientes: set[str]) -> Entrada:
     if not pmid.isdigit() or not isinstance(datos, dict):
         raise ErrorAlmacen(f"Entrada no válida: {pmid!r}")
@@ -215,6 +243,7 @@ def _entrada(pmid: str, datos: object, ingredientes: set[str]) -> Entrada:
         if tipo_manual is None
         else _literal(tipo_manual, get_args(TipoEstudio), "tipo_manual", pmid),
         correccion=_correccion(datos, pmid, ingredientes),
+        limite=_limite(datos, pmid, ingredientes),
     )
 
 

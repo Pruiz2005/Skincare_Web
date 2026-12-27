@@ -13,8 +13,9 @@ ARCHIVO_TS = RAIZ_APP / "apps/api/src/datos" / "evidencia.ts"
 CABECERA = """\
 // ARCHIVO GENERADO por `python -m evidencia exportar` (pipeline/). No editar a mano:
 // los cambios se hacen revisando en pipeline/datos/evidencia.json.
-// Solo incluye estudios aceptados en la revisión humana y no retractados.
-// Fuente de los datos: PubMed (NCBI). Sin resúmenes: pueden tener copyright.
+// Solo incluye estudios aceptados en la revisión y no retractados.
+// Fuente de los datos: PubMed (NCBI); algunos se encontraron con Europe PMC.
+// Sin resúmenes: pueden tener copyright.
 import type { Estudio } from "@skincare/contrato";
 
 export const ESTUDIOS: readonly Estudio[] = """
@@ -51,6 +52,9 @@ def estudio(e: Entrada, consultas: Sequence[Consulta]) -> dict[str, object]:
         "nivel": e.nivel,
         "reglas": sorted({r for c in usadas for r in c.reglas}, key=lambda r: int(r[1:])),
         "ingredientes": ingredientes(e, consultas),
+        "limite": None
+        if e.limite is None
+        else {"ingredientes": sorted(e.limite.ingredientes), "texto": e.limite.texto},
         "revisado": e.revision.fecha,
         "comprobado": e.comprobado,
     }

@@ -4,7 +4,7 @@ from dataclasses import replace
 from typing import get_args
 
 from evidencia import almacen
-from evidencia.almacen import CorreccionIngredientes, Entrada, Revision
+from evidencia.almacen import CorreccionIngredientes, Entrada, Limite, Revision
 from evidencia.clasificar import TipoEstudio
 from evidencia.consultas import RAIZ_APP, Consulta, leer_consultas
 from evidencia.exportar import ARCHIVO_TS, cita, generar_ts
@@ -62,6 +62,7 @@ def test_reglas_e_ingredientes_salen_de_las_busquedas() -> None:
         "nivel": "alta",
         "reglas": ["R08", "R09", "R13"],
         "ingredientes": ["acido-azelaico", "niacinamida"],
+        "limite": None,
         "revisado": "2026-12-22",
         "comprobado": "2026-12-21",
     }
@@ -97,3 +98,11 @@ def test_los_tipos_de_estudio_coinciden_con_typescript() -> None:
     ts = (RAIZ_APP / "packages/contrato/src" / "evidencia.ts").read_text(encoding="utf-8")
     lista = ts.split("export const TIPOS_ESTUDIO = [", 1)[1].split("]", 1)[0]
     assert tuple(re.findall(r'"([a-z-]+)"', lista)) == get_args(TipoEstudio)
+
+
+def test_el_limite_se_exporta_aparte_de_los_ingredientes() -> None:
+    limite = Limite(("niacinamida",), "Las pruebas son flojas.", "2026-12-27")
+    correccion = CorreccionIngredientes(("acido-azelaico",), "2026-12-27", "motivo interno")
+    [estudio] = datos(generar_ts([replace(ACEPTADA, correccion=correccion, limite=limite)], CONSULTAS))
+    assert estudio["ingredientes"] == ["acido-azelaico"]
+    assert estudio["limite"] == {"ingredientes": ["niacinamida"], "texto": "Las pruebas son flojas."}

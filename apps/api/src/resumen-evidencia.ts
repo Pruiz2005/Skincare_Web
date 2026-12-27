@@ -6,5 +6,8 @@ export function resumirEvidencia(ingrediente: Ingrediente, estudios: readonly Es
     tipo,
     cantidad: delIngrediente.filter((e) => e.tipo === tipo).length,
   })).filter((t) => t.cantidad > 0);
-  return { total: delIngrediente.length, porTipo };
+  const limites = estudios.flatMap((e) =>
+    e.limite?.ingredientes.includes(ingrediente) ? [{ texto: e.limite.texto, pmid: e.pmid }] : [],
+  );
+  return { total: delIngrediente.length, porTipo, limites };
 }

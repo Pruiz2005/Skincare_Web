@@ -197,3 +197,15 @@ def test_comprobar_detecta_retractados_entre_los_aceptados_sin_usar_la_cache(tmp
     assert entradas["39624444"].revision.estado == "aceptado"  # la decisión no se toca…
     assert not entradas["39624444"].en_la_app  # …pero ya no llega a la app
     assert entradas["41847993"].comprobado == "2026-12-21"
+
+
+def test_el_limite_se_guarda_se_carga_y_se_valida(tmp_path: Path) -> None:
+    ruta = tmp_path / "evidencia.json"
+    limite = almacen.Limite(("zinc",), "Las pruebas son flojas.", "2026-12-27")
+    [primera, *_] = almacen.cargar().values()
+    entrada = replace(primera, limite=limite)
+    almacen.guardar({entrada.pmid: entrada}, ruta)
+    assert almacen.cargar(ruta)[entrada.pmid].limite == limite
+    almacen.guardar({entrada.pmid: replace(entrada, limite=replace(limite, ingredientes=("oro",)))}, ruta)
+    with pytest.raises(almacen.ErrorAlmacen, match="límite"):
+        almacen.cargar(ruta)

@@ -195,6 +195,19 @@ export function PasoCard({
                       <li key={i} className="text-tinta">
                         <span className="font-medium">{INFO_INGREDIENTES[i].nombre}:</span> {INFO_INGREDIENTES[i].queHace}
                         {respaldo && <span className="block text-xs text-tinta-suave">{respaldo}</span>}
+                        {evidencia[i]?.limites.map((l) => (
+                          <span key={l.pmid} className="mt-1 block text-xs text-tinta-suave">
+                            <span className="font-medium text-tinta">Lo que no está tan claro:</span> {l.texto}{" "}
+                            <a
+                              className="underline hover:text-acento"
+                              href={`https://pubmed.ncbi.nlm.nih.gov/${l.pmid}/`}
+                              target="_blank"
+                              rel="noreferrer"
+                            >
+                              Ver estudio
+                            </a>
+                          </span>
+                        ))}
                       </li>
                     );
                   })}

@@ -1,7 +1,8 @@
 // ARCHIVO GENERADO por `python -m evidencia exportar` (pipeline/). No editar a mano:
 // los cambios se hacen revisando en pipeline/datos/evidencia.json.
-// Solo incluye estudios aceptados en la revisión humana y no retractados.
-// Fuente de los datos: PubMed (NCBI). Sin resúmenes: pueden tener copyright.
+// Solo incluye estudios aceptados en la revisión y no retractados.
+// Fuente de los datos: PubMed (NCBI); algunos se encontraron con Europe PMC.
+// Sin resúmenes: pueden tener copyright.
 import type { Estudio } from "@skincare/contrato";
 
 export const ESTUDIOS: readonly Estudio[] = [
@@ -19,8 +20,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "9204089",
@@ -34,8 +36,66 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R21"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "9598014",
+    "cita": "Thibault PK et al. A double-blind randomized clinical trial on the effectiveness of a daily glycolic acid 5% formulation in the treatment of photoaging. Dermatol Surg. 1998.",
+    "doi": "10.1111/j.1524-4725.1998.tb04209.x",
+    "anio": 1998,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R15",
+      "R16"
+    ],
+    "ingredientes": [
+      "aha"
+    ],
+    "limite": {
+      "ingredientes": [
+        "aha"
+      ],
+      "texto": "en un ensayo con glicólico al 5 % mejoraron la textura y el tono, pero la mejora de las arrugas no fue concluyente."
+    },
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "9737831",
+    "cita": "Spellman MC et al. Efficacy and safety of azelaic acid and glycolic acid combination therapy compared with tretinoin therapy for acne. Clin Ther. 1998.",
+    "doi": "10.1016/s0149-2918(98)80134-3",
+    "anio": 1998,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R09",
+      "R17"
+    ],
+    "ingredientes": [
+      "acido-azelaico",
+      "aha"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "10393518",
+    "cita": "Appa Y. Retinoid therapy: compatible skin care. Skin Pharmacol Appl Skin Physiol. 1999.",
+    "doi": "10.1159/000029864",
+    "anio": 1999,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R17"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "10965426",
@@ -51,8 +111,46 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "pantenol"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "11499328",
+    "cita": "Leyden J et al. Randomized facial tolerability studies comparing gel formulations of retinoids used to treat acne vulgaris. Cutis. 2001.",
+    "doi": null,
+    "anio": 2001,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "11737814",
+    "cita": "Lodén M et al. Instrumental and dermatologist evaluation of the effect of glycerine and urea on dry skin in atopic dermatitis. Skin Res Technol. 2001.",
+    "doi": null,
+    "anio": 2001,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [],
+    "limite": {
+      "ingredientes": [
+        "glicerina"
+      ],
+      "texto": "en un ensayo con personas con dermatitis atópica, una crema con glicerina no redujo la pérdida de agua más que la misma crema sin ella."
+    },
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "12100180",
@@ -67,8 +165,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "12823436",
@@ -83,8 +182,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "14572299",
@@ -103,8 +203,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "ceramidas",
       "urea"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "14572300",
@@ -118,8 +219,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "14641355",
@@ -135,8 +237,43 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "pantenol"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "15674885",
+    "cita": "Samuel M et al. Interventions for photodamaged skin. Cochrane Database Syst Rev. 2005.",
+    "doi": "10.1002/14651858.CD001782.pub2",
+    "anio": 2005,
+    "tipo": "metaanalisis",
+    "nivel": "alta",
+    "reglas": [
+      "R10",
+      "R17"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "15898282",
+    "cita": "Webster G. Mechanism-based treatment of acne vulgaris: the value of combination therapy. J Drugs Dermatol. 2005.",
+    "doi": null,
+    "anio": 2005,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "16679823",
@@ -152,8 +289,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "glicerina"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "16766489",
@@ -172,8 +310,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "16864974",
@@ -188,8 +327,62 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R06"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "17121065",
+    "cita": "Draelos ZD et al. Facilitating facial retinization through barrier improvement. Cutis. 2006.",
+    "doi": null,
+    "anio": 2006,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "17373148",
+    "cita": "Laquieze S et al. Beneficial effect of a moisturizing cream as adjunctive treatment to oral isotretinoin or topical tretinoin in the management of acne. J Drugs Dermatol. 2006.",
+    "doi": null,
+    "anio": 2006,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R17",
+      "R19",
+      "R21"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "17377389",
+    "cita": "Dreno B et al. Combined 0.1% retinaldehyde/ 6% glycolic acid cream in prophylaxis and treatment of acne scarring. Dermatology. 2007.",
+    "doi": "10.1159/000099593",
+    "anio": 2007,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R15",
+      "R16",
+      "R17"
+    ],
+    "ingredientes": [
+      "aha",
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "17515510",
@@ -204,8 +397,25 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "retinoide"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "17519560",
+    "cita": "Heinrich U et al. In vivo assessment of Ectoin: a randomized, vehicle-controlled clinical trial. Skin Pharmacol Physiol. 2007.",
+    "doi": "10.1159/000103204",
+    "anio": 2007,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05",
+      "R13"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "18046911",
@@ -222,8 +432,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "retinoide"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "18510666",
@@ -239,8 +450,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "glicerina"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "18561584",
@@ -256,8 +468,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "18786494",
@@ -272,8 +485,44 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-salicilico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "19209947",
+    "cita": "Goodman G. Cleansing and moisturizing in acne patients. Am J Clin Dermatol. 2009.",
+    "doi": "10.2165/0128071-200910001-00001",
+    "anio": 2009,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R02",
+      "R03",
+      "R06"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "19439881",
+    "cita": "NilFroushzadeh MA et al. Clindamycin lotion alone versus combination lotion of clindamycin phosphate plus tretinoin versus combination lotion of clindamycin phosphate plus salicylic acid in the topical treatment of mild to moderate acne vulgaris: a randomized control trial. Indian J Dermatol Venereol Leprol. 2009.",
+    "doi": "10.4103/0378-6323.51247",
+    "anio": 2009,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R15",
+      "R16"
+    ],
+    "ingredientes": [
+      "acido-salicilico"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "19508310",
@@ -288,8 +537,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "urea"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "19657604",
@@ -307,8 +557,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "urea",
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "19753737",
@@ -324,8 +575,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "pantenol"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "20124857",
@@ -342,8 +594,46 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares",
       "glicerina"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "20374604",
+    "cita": "Fu JJ et al. A randomized, controlled comparative study of the wrinkle reduction benefits of a cosmetic niacinamide/peptide/retinyl propionate product regimen vs. a prescription 0.02% tretinoin product regimen. Br J Dermatol. 2010.",
+    "doi": "10.1111/j.1365-2133.2009.09436.x",
+    "anio": 2010,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "niacinamida",
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "20666879",
+    "cita": "Babayeva L et al. Comparison of tretinoin 0.05% cream and 3% alcohol-based salicylic acid preparation in the treatment of acne vulgaris. J Eur Acad Dermatol Venereol. 2011.",
+    "doi": "10.1111/j.1468-3083.2010.03793.x",
+    "anio": 2011,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R15",
+      "R16",
+      "R17"
+    ],
+    "ingredientes": [
+      "acido-salicilico"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "21477388",
@@ -362,8 +652,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "21533301",
@@ -376,8 +667,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R05"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "21673209",
@@ -390,8 +682,27 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R18"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "21896132",
+    "cita": "Abels C et al. A 10% glycolic acid containing oil-in-water emulsion improves mild acne: a randomized double-blind placebo-controlled trial. J Cosmet Dermatol. 2011.",
+    "doi": "10.1111/j.1473-2165.2011.00572.x",
+    "anio": 2011,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R15",
+      "R16"
+    ],
+    "ingredientes": [
+      "aha"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "22052267",
@@ -406,8 +717,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-hialuronico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "22206073",
@@ -424,8 +736,57 @@ export const ESTUDIOS: readonly Estudio[] = [
       "glicerina",
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "22206079",
+    "cita": "Ho ET et al. A randomized, double-blind, controlled comparative trial of the anti-aging properties of non-prescription tri-retinol 1.1% vs. prescription tretinoin 0.025%. J Drugs Dermatol. 2012.",
+    "doi": null,
+    "anio": 2012,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "22384983",
+    "cita": "Matsunaga K et al. Adjunctive usage of a non-comedogenic moisturizer with adapalene gel 0.1% improves local tolerance: a randomized, investigator-blinded, split-face study in healthy Asian subjects. J Dermatolog Treat. 2013.",
+    "doi": "10.3109/09546634.2012.661037",
+    "anio": 2013,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "22722766",
+    "cita": "Sakuma TH et al. Oily skin: an overview. Skin Pharmacol Physiol. 2012.",
+    "doi": "10.1159/000338978",
+    "anio": 2012,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R06"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "22812593",
@@ -440,8 +801,43 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "ceramidas"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "22916351",
+    "cita": "Babilas P et al. Cosmetic and dermatologic use of alpha hydroxy acids. J Dtsch Dermatol Ges. 2012.",
+    "doi": "10.1111/j.1610-0387.2012.07939.x",
+    "anio": 2012,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R15",
+      "R16"
+    ],
+    "ingredientes": [
+      "aha"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "23135655",
+    "cita": "Schorr ES et al. Adjunctive use of a facial moisturizer SPF 30 containing ceramide precursor improves tolerability of topical tretinoin 0.05%: a randomized, investigator-blinded, split-face study. J Drugs Dermatol. 2012.",
+    "doi": null,
+    "anio": 2012,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "23637225",
@@ -456,8 +852,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R20"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "23732711",
@@ -472,8 +869,28 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "23786503",
+    "cita": "Khodaeiani E et al. Topical 4% nicotinamide vs. 1% clindamycin in moderate inflammatory acne vulgaris. Int J Dermatol. 2013.",
+    "doi": "10.1111/ijd.12002",
+    "anio": 2013,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R06",
+      "R08",
+      "R12"
+    ],
+    "ingredientes": [
+      "niacinamida"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "24313385",
@@ -488,8 +905,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "24656778",
@@ -503,8 +921,24 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "25399616",
+    "cita": "Yokoi A et al. A cleanser based on sodium laureth carboxylate and alkyl carboxylates washes facial sebum well but does not induce dry skin. J Cosmet Dermatol. 2014.",
+    "doi": "10.1111/jocd.12118",
+    "anio": 2014,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R06"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "25399625",
@@ -521,8 +955,26 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "25603890",
+    "cita": "Bouloc A et al. A double-blind randomized study comparing the association of Retinol and LR2412 with tretinoin 0.025% in photoaged skin. J Cosmet Dermatol. 2015.",
+    "doi": "10.1111/jocd.12131",
+    "anio": 2015,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "25890456",
@@ -539,8 +991,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "25919144",
@@ -557,8 +1010,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "26208767",
@@ -573,8 +1027,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "26267423",
@@ -591,8 +1046,25 @@ export const ESTUDIOS: readonly Estudio[] = [
       "glicerina",
       "urea"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "26293170",
+    "cita": "Chularojanamontri L et al. A double-blinded, randomized, vehicle-controlled study to access skin tolerability and efficacy of an anti-inflammatory moisturizer in treatment of acne with 0.1% adapalene gel. J Dermatolog Treat. 2016.",
+    "doi": "10.3109/09546634.2015.1079298",
+    "anio": 2016,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "26347269",
@@ -605,8 +1077,26 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R15"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "26682289",
+    "cita": "Draelos ZD et al. Tolerance of fragranced and fragrance-free facial cleansers in adults with clinically sensitive skin. Cutis. 2015.",
+    "doi": null,
+    "anio": 2015,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R02",
+      "R07",
+      "R13"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "26805416",
@@ -620,8 +1110,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "26939643",
@@ -635,8 +1126,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "26957383",
@@ -651,8 +1143,26 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "26969582",
+    "cita": "Riahi RR et al. Topical Retinoids: Therapeutic Mechanisms in the Treatment of Photodamaged Skin. Am J Clin Dermatol. 2016.",
+    "doi": "10.1007/s40257-016-0185-5",
+    "anio": 2016,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "27224897",
@@ -668,8 +1178,26 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico",
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "27272084",
+    "cita": "Roure R et al. A Double-Blind, 12-Week Study to Evaluate the Antiaging Efficacy of a Cream Containing the NFκB Inhibitor 4-Hexyl-1, 3-Phenylenediol and Ascorbic Acid-2 Glucoside in Adult Females. J Drugs Dermatol. 2016.",
+    "doi": null,
+    "anio": 2016,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [
+      "vitamina-c"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "27425824",
@@ -685,8 +1213,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "pantenol"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "27843919",
@@ -703,8 +1232,24 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "27988044",
+    "cita": "Parnsamut N et al. Development and efficacy assessments of tea seed oil makeup remover. Ann Pharm Fr. 2017.",
+    "doi": "10.1016/j.pharma.2016.11.001",
+    "anio": 2017,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R03"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "28166390",
@@ -722,8 +1267,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "glicerina",
       "urea"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "28210389",
@@ -738,8 +1284,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-salicilico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "28220628",
@@ -755,8 +1302,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "28503966",
@@ -775,8 +1323,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "pantenol"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "28510141",
@@ -791,8 +1340,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "28542914",
@@ -805,8 +1355,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R19"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "28726212",
@@ -819,8 +1370,26 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "28762645",
+    "cita": "McDaniel DH et al. Efficacy and tolerability of a double-conjugated retinoid cream vs 1.0% retinol cream or 0.025% tretinoin cream in subjects with mild to severe photoaging. J Cosmet Dermatol. 2017.",
+    "doi": "10.1111/jocd.12381",
+    "anio": 2017,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "28805671",
@@ -833,8 +1402,26 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R11"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "28833652",
+    "cita": "Humbert P et al. Bateman purpura (dermatoporosis): a localized scurvy treated by topical vitamin C - double-blind randomized placebo-controlled clinical trial. J Eur Acad Dermatol Venereol. 2018.",
+    "doi": "10.1111/jdv.14525",
+    "anio": 2018,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [
+      "vitamina-c"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "28915283",
@@ -849,8 +1436,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-hialuronico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "28917452",
@@ -863,8 +1451,24 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "28979664",
+    "cita": "Endly DC et al. Oily Skin: A review of Treatment Options. J Clin Aesthet Dermatol. 2017.",
+    "doi": null,
+    "anio": 2017,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R06"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "29104718",
@@ -879,8 +1483,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "29127053",
@@ -895,8 +1500,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R20"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "29193602",
@@ -912,8 +1518,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "zinc"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "29229630",
@@ -928,8 +1535,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "29231284",
@@ -944,8 +1552,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R06"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "29368843",
@@ -962,8 +1571,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "glicerina",
       "urea"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "29460655",
@@ -973,11 +1583,13 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "revision-sistematica",
     "nivel": "alta",
     "reglas": [
+      "R02",
       "R15"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "29499797",
@@ -993,8 +1605,29 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "29564872",
+    "cita": "Cannizzaro MV et al. Reducing the oral isotretinoin skin side effects: efficacy of 8% omega-ceramides, hydrophilic sugars, 5% niacinamide cream compound in acne patients. G Ital Dermatol Venereol. 2018.",
+    "doi": "10.23736/S0392-0488.17.05742-X",
+    "anio": 2018,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R08",
+      "R12",
+      "R19"
+    ],
+    "ingredientes": [
+      "ceramidas",
+      "niacinamida"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "29642579",
@@ -1004,13 +1637,15 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "revision",
     "nivel": "moderada",
     "reglas": [
+      "R15",
       "R16"
     ],
     "ingredientes": [
       "aha"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "29947134",
@@ -1027,8 +1662,44 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "retinoide"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "30022595",
+    "cita": "Weber N et al. Effect of a botanical cleansing lotion on skin sebum and erythema of the face: A randomized controlled blinded half-side comparison. J Cosmet Dermatol. 2019.",
+    "doi": "10.1111/jocd.12680",
+    "anio": 2019,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R06"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "30027612",
+    "cita": "Rouvrais C et al. Antiaging efficacy of a retinaldehyde-based cream compared with glycolic acid peel sessions: A randomized controlled study. J Cosmet Dermatol. 2018.",
+    "doi": "10.1111/jocd.12511",
+    "anio": 2018,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R10",
+      "R15",
+      "R16",
+      "R17"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30130782",
@@ -1043,8 +1714,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R06"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30173582",
@@ -1054,13 +1726,31 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "ensayo-aleatorizado",
     "nivel": "alta",
     "reglas": [
-      "R15"
+      "R15",
+      "R16"
     ],
     "ingredientes": [
       "acido-salicilico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "30187864",
+    "cita": "Tan J et al. The safety and efficacy of four different fixed combination regimens of adapalene 0.1%/benzoyl peroxide 2.5% gel for the treatment of acne vulgaris: results from a randomised controlled study. Eur J Dermatol. 2018.",
+    "doi": "10.1684/ejd.2018.3367",
+    "anio": 2018,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30213422",
@@ -1073,8 +1763,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30336483",
@@ -1089,8 +1780,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "ceramidas"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30370565",
@@ -1104,8 +1796,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30378232",
@@ -1122,8 +1815,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "urea"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30444533",
@@ -1138,8 +1832,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30466682",
@@ -1154,8 +1849,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R06"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30585305",
@@ -1171,8 +1867,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30674002",
@@ -1192,8 +1889,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R21"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30674003",
@@ -1208,8 +1906,26 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "30681231",
+    "cita": "Whiteman DC et al. When to apply sunscreen: a consensus statement for Australia and New Zealand. Aust N Z J Public Health. 2019.",
+    "doi": "10.1111/1753-6405.12873",
+    "anio": 2019,
+    "tipo": "guia",
+    "nivel": "alta",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30681816",
@@ -1224,8 +1940,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R06"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30731327",
@@ -1240,8 +1957,24 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "30945275",
+    "cita": "Neale RE et al. The effect of sunscreen on vitamin D: a review. Br J Dermatol. 2019.",
+    "doi": "10.1111/bjd.17980",
+    "anio": 2019,
+    "tipo": "revision-sistematica",
+    "nivel": "alta",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "30998081",
@@ -1256,8 +1989,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "31276265",
@@ -1272,8 +2006,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "ceramidas"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "31313746",
@@ -1287,8 +2022,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "31320184",
@@ -1302,8 +2038,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "31392722",
@@ -1317,8 +2054,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "31433385",
@@ -1332,8 +2070,61 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "31461548",
+    "cita": "Santos-Caetano JP et al. Cosmetic benefits of a novel biomimetic lamellar formulation containing niacinamide in healthy females with oily, blemish-prone skin in a randomized proof-of-concept study. Int J Cosmet Sci. 2020.",
+    "doi": "10.1111/ics.12576",
+    "anio": 2020,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R06",
+      "R08",
+      "R12"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "31585489",
+    "cita": "Lueangarun S et al. The 24-hr, 28-day, and 7-day post-moisturizing efficacy of ceramides 1, 3, 6-II containing moisturizing cream compared with hydrophilic cream on skin dryness and barrier disruption in senile xerosis treatment. Dermatol Ther. 2019.",
+    "doi": "10.1111/dth.13090",
+    "anio": 2019,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "ceramidas"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "31616211",
+    "cita": "Zasada M et al. Retinoids: active molecules influencing skin structure formation in cosmetic and dermatological treatments. Postepy Dermatol Alergol. 2019.",
+    "doi": "10.5114/ada.2019.87443",
+    "anio": 2019,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "31802394",
@@ -1348,8 +2139,27 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R21"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "31916515",
+    "cita": "Huang HC et al. Lactic Acid Bacteria and Lactic Acid for Skin Health and Melanogenesis Inhibition. Curr Pharm Biotechnol. 2020.",
+    "doi": "10.2174/1389201021666200109104701",
+    "anio": 2020,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R15",
+      "R16"
+    ],
+    "ingredientes": [
+      "aha"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "31945604",
@@ -1368,8 +2178,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "glicerina"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "31975502",
@@ -1384,8 +2195,27 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "32029932",
+    "cita": "Fatima S et al. The Role of Sunscreen in Melasma and Postinflammatory Hyperpigmentation. Indian J Dermatol. 2020.",
+    "doi": "10.4103/ijd.IJD_295_18",
+    "anio": 2020,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01",
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "32107726",
@@ -1398,8 +2228,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R19"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "32175593",
@@ -1414,8 +2245,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R20"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "32217811",
@@ -1430,8 +2262,45 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "32239984",
+    "cita": "Kim S et al. A consistent skin care regimen leads to objective and subjective improvements in dry human skin: investigator-blinded randomized clinical trial. J Dermatolog Treat. 2022.",
+    "doi": "10.1080/09546634.2020.1751037",
+    "anio": 2022,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R02",
+      "R04",
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "32272513",
+    "cita": "Draelos ZD et al. The Effect of a Ceramide-Containing Product on Stratum Corneum Lipid Levels in Dry Legs. J Drugs Dermatol. 2020.",
+    "doi": "10.36849/JDD.2020.4796",
+    "anio": 2020,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "ceramidas"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "32335182",
@@ -1441,13 +2310,15 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "revision",
     "nivel": "moderada",
     "reglas": [
+      "R01",
       "R12"
     ],
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "32356369",
@@ -1460,6 +2331,7 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R06",
       "R08",
       "R09",
+      "R12",
       "R15",
       "R16",
       "R19",
@@ -1468,8 +2340,28 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "32574009",
+    "cita": "Draelos ZD et al. A Double-Blind, Comparative Clinical Study of Newly Formulated Retinol Serums vs Tretinoin Cream in Escalating Doses: A Method for Rapid Retinization With Minimized Irritation. J Drugs Dermatol. 2020.",
+    "doi": "10.36849/JDD.2020.10.36849/JDD.2020.5085",
+    "anio": 2020,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R10",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "32730109",
@@ -1485,8 +2377,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "32744074",
@@ -1499,8 +2392,134 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R19"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "33022197",
+    "cita": "Kalasho BD et al. Evaluating the Safety and Efficacy of a Topical Formulation Containing Epidermal Growth Factor, Tranexamic Acid, Vitamin C, Arbutin, Niacinamide and Other Ingredients as Hydroquinone 4% Alternatives to Improve Hyperpigmentation: A Prospective, Randomized, Controlled Split Face Study. J Cosmet Sci. 2020.",
+    "doi": null,
+    "anio": 2020,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R08",
+      "R11",
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "niacinamida",
+      "vitamina-c"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "33034949",
+    "cita": "Liu H et al. Evidence-based topical treatments (azelaic acid, salicylic acid, nicotinamide, sulfur, zinc, and fruit acid) for acne: an abridged version of a Cochrane systematic review. J Evid Based Med. 2020.",
+    "doi": "10.1111/jebm.12411",
+    "anio": 2020,
+    "tipo": "revision-sistematica",
+    "nivel": "alta",
+    "reglas": [
+      "R08",
+      "R09",
+      "R12",
+      "R15",
+      "R19",
+      "R20"
+    ],
+    "ingredientes": [
+      "acido-azelaico"
+    ],
+    "limite": {
+      "ingredientes": [
+        "acido-salicilico",
+        "niacinamida",
+        "zinc"
+      ],
+      "texto": "una revisión Cochrane de 49 ensayos sobre el acné considera que las pruebas son de calidad baja o muy baja, así que su efecto real no es seguro."
+    },
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "33150170",
+    "cita": "Kulthanan K et al. A Double-Blinded, Randomized, Vehicle-Controlled Study of the Efficacy of Moisturizer Containing Licochalcone A, Decanediol, L-Carnitine, and Salicylic Acid for Prevention of Acne Relapse in Asian Population. Biomed Res Int. 2020.",
+    "doi": "10.1155/2020/2857812",
+    "anio": 2020,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R15",
+      "R16",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [
+      "acido-salicilico"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "33377285",
+    "cita": "Bertolani MB et al. Efficacy and tolerability of short contact therapy with tretinoin, clindamycin, and glycolic acid gel in acne: A randomized, controlled, assessor-blinded two-center trial: The MASCOTTE study. Dermatol Ther. 2021.",
+    "doi": "10.1111/dth.14724",
+    "anio": 2021,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R15",
+      "R16",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "33529350",
+    "cita": "Fossa Shirata MM et al. Sunscreens and Cosmetic Formulations Containing Ascorbyl Tetraisopalmitate and Rice Peptides for the Improvement of Skin Photoaging: A Double-blind, Randomized Placebo-controlled Clinical Study. Photochem Photobiol. 2021.",
+    "doi": "10.1111/php.13390",
+    "anio": 2021,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R01",
+      "R10",
+      "R11"
+    ],
+    "ingredientes": [
+      "filtros-solares",
+      "vitamina-c"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "33569865",
+    "cita": "Kim J et al. The efficacy and safety of multilamellar vesicle containing retinaldehyde: A double-blinded, randomized, split-face controlled study. J Cosmet Dermatol. 2021.",
+    "doi": "10.1111/jocd.13993",
+    "anio": 2021,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "33764577",
@@ -1516,8 +2535,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "33825196",
@@ -1532,8 +2552,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R20"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "33849384",
@@ -1546,8 +2567,27 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R12"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "33852258",
+    "cita": "Dumbuya H et al. ARTICLE: Efficacy of Ceramide-Containing Formulations on UV-Induced Skin Surface Barrier Alterations. J Drugs Dermatol. 2021.",
+    "doi": "10.36849/JDD.2021.589E",
+    "anio": 2021,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "ceramidas"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "33896049",
@@ -1562,8 +2602,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "33998768",
@@ -1580,8 +2621,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "aha",
       "despigmentante"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34214362",
@@ -1591,14 +2633,17 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "ensayo-aleatorizado",
     "nivel": "alta",
     "reglas": [
-      "R13"
+      "R05",
+      "R13",
+      "R14"
     ],
     "ingredientes": [
       "centella",
       "ceramidas"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34379039",
@@ -1611,8 +2656,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R19"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34387824",
@@ -1627,8 +2673,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34439563",
@@ -1638,13 +2685,15 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "revision",
     "nivel": "moderada",
     "reglas": [
+      "R08",
       "R12"
     ],
     "ingredientes": [
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34525885",
@@ -1663,8 +2712,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida",
       "retinoide"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34559950",
@@ -1679,8 +2729,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34596890",
@@ -1697,8 +2748,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "urea"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34660626",
@@ -1716,8 +2768,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "despigmentante",
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34691199",
@@ -1730,8 +2783,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R19"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34698021",
@@ -1746,8 +2800,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34812859",
@@ -1762,8 +2817,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "34910367",
@@ -1778,8 +2834,27 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "35038127",
+    "cita": "Kauth M et al. Topical Ectoine Application in Children and Adults to Treat Inflammatory Diseases Associated with an Impaired Skin Barrier: A Systematic Review. Dermatol Ther (Heidelb). 2022.",
+    "doi": "10.1007/s13555-021-00676-9",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R05",
+      "R13",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35104917",
@@ -1795,8 +2870,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35158001",
@@ -1811,8 +2887,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35167133",
@@ -1829,8 +2906,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "glicerina",
       "urea"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35229368",
@@ -1846,8 +2924,26 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "35290998",
+    "cita": "Henderson SI et al. Effectiveness, compliance and application of sunscreen for solar ultraviolet radiation protection in Australia. Public Health Res Pract. 2022.",
+    "doi": "10.17061/phrp3212205",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35335373",
@@ -1862,8 +2958,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R06"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35642229",
@@ -1886,8 +2983,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida",
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35682048",
@@ -1900,8 +2998,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R19"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35720053",
@@ -1919,8 +3018,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35789996",
@@ -1936,8 +3036,26 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R20"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "35816071",
+    "cita": "Farris P. SUPPLEMENT ARTICLE: Retinol: The Ideal Retinoid for Cosmetic Solutions. J Drugs Dermatol. 2022.",
+    "doi": "10.36849/JDD.SO722",
+    "anio": 2022,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35841269",
@@ -1952,8 +3070,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35854432",
@@ -1968,8 +3087,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35887707",
@@ -1985,8 +3105,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "pantenol"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35888607",
@@ -2001,8 +3122,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "35929658",
@@ -2018,8 +3140,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "36200921",
@@ -2029,13 +3152,15 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "revision",
     "nivel": "moderada",
     "reglas": [
+      "R05",
       "R14"
     ],
     "ingredientes": [
       "acido-hialuronico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "36220974",
@@ -2050,8 +3175,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R21"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "36409588",
@@ -2070,8 +3196,26 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "36443500",
+    "cita": "McDonald KA et al. Review on photoprotection: a clinician's guide to the ingredients, characteristics, adverse effects, and disease-specific benefits of chemical and physical sunscreen compounds. Arch Dermatol Res. 2023.",
+    "doi": "10.1007/s00403-022-02483-4",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "36447117",
@@ -2086,8 +3230,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "36606378",
@@ -2102,8 +3247,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "despigmentante"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "36924935",
@@ -2120,8 +3266,26 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "37026889",
+    "cita": "Desai S et al. Optimizing Melasma Management With Topical Tranexamic Acid: An Expert Consensus. J Drugs Dermatol. 2023.",
+    "doi": "10.36849/JDD.7104",
+    "anio": 2023,
+    "tipo": "guia",
+    "nivel": "alta",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "37128827",
@@ -2136,8 +3300,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "37169404",
@@ -2157,8 +3322,24 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide",
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "37194909",
+    "cita": "Detudom P et al. Efficacy of anti-sebum moisturizing cream containing 2% l-carnitine and 5% epigallocatechin gallate in seborrhea: A randomized clinical trial. J Cosmet Dermatol. 2023.",
+    "doi": "10.1111/jocd.15816",
+    "anio": 2023,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R06"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "37276158",
@@ -2180,8 +3361,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "ceramidas"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "37315800",
@@ -2196,8 +3378,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "37457606",
@@ -2212,8 +3395,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "37487721",
@@ -2228,8 +3412,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R20"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "37550898",
@@ -2248,8 +3433,47 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "37605504",
+    "cita": "Schachner LA et al. Insights into acne and the skin barrier: Optimizing treatment regimens with ceramide-containing skincare. J Cosmet Dermatol. 2023.",
+    "doi": "10.1111/jocd.15946",
+    "anio": 2023,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [
+      "ceramidas"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "37683066",
+    "cita": "Sanabria B et al. Clinical Efficacy of Topical Vitamin C on the Appearance of Wrinkles: A Systematic Literature Review. J Drugs Dermatol. 2023.",
+    "doi": "10.36849/JDD.7332",
+    "anio": 2023,
+    "tipo": "revision-sistematica",
+    "nivel": "alta",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [],
+    "limite": {
+      "ingredientes": [
+        "vitamina-c"
+      ],
+      "texto": "en una revisión de 7 estudios sobre arrugas, todos la usaban junto a otros ingredientes o técnicas, así que no se sabe cuánto se debe a ella."
+    },
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "37717558",
@@ -2264,8 +3488,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R14"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "37903073",
@@ -2280,8 +3505,29 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "retinoide"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "37941097",
+    "cita": "Dal Belo SE et al. Efficacy of a multitargeted, salicylic acid-based dermocosmetic cream compared to benzoyl peroxide 5% in Acne vulgaris: Results from a randomized study. J Cosmet Dermatol. 2024.",
+    "doi": "10.1111/jocd.16052",
+    "anio": 2024,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R15",
+      "R16"
+    ],
+    "ingredientes": [
+      "acido-salicilico",
+      "niacinamida",
+      "zinc"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38002296",
@@ -2296,8 +3542,44 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "retinoide"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "38059683",
+    "cita": "Liang R et al. Comparative efficacy and safety of tranexamic acid for melasma by different administration methods: A systematic review and network meta-analysis. J Cosmet Dermatol. 2024.",
+    "doi": "10.1111/jocd.16104",
+    "anio": 2024,
+    "tipo": "metaanalisis",
+    "nivel": "alta",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "38073075",
+    "cita": "Zhou C et al. Guide to tinted sunscreens in skin of color. Int J Dermatol. 2024.",
+    "doi": "10.1111/ijd.16954",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01",
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38099013",
@@ -2315,8 +3597,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "despigmentante",
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38140732",
@@ -2330,8 +3613,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38154809",
@@ -2345,8 +3629,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R21"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38206142",
@@ -2363,8 +3648,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "ceramidas"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38206152",
@@ -2383,8 +3669,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "filtros-solares",
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38282869",
@@ -2400,8 +3687,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38299457",
@@ -2411,15 +3699,21 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "ensayo-aleatorizado",
     "nivel": "alta",
     "reglas": [
+      "R05",
       "R06",
-      "R08"
+      "R08",
+      "R12",
+      "R14",
+      "R17",
+      "R21"
     ],
     "ingredientes": [
       "ceramidas",
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38300170",
@@ -2439,8 +3733,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico",
       "acido-salicilico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38453786",
@@ -2460,8 +3755,29 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico",
       "acido-salicilico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "38525606",
+    "cita": "Afzal N et al. Prospective randomized double-blind comparative study of topical acetyl zingerone with tetrahexyldecyl ascorbate versus tetrahexyldecyl ascorbate alone on facial photoaging. J Cosmet Dermatol. 2024.",
+    "doi": "10.1111/jocd.16292",
+    "anio": 2024,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [],
+    "limite": {
+      "ingredientes": [
+        "vitamina-c"
+      ],
+      "texto": "no todas las formas funcionan igual: en un ensayo con 44 personas, las arrugas empeoraron con un derivado (THDA) usado solo."
+    },
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38549597",
@@ -2476,8 +3792,27 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "despigmentante"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "38590107",
+    "cita": "Ye CX et al. 2% supramolecular salicylic acid hydrogel vs. adapaline gel in mild to moderate acne vulgaris treatment: A multicenter, randomized, evaluator-blind, parallel-controlled trial. J Cosmet Dermatol. 2024.",
+    "doi": "10.1111/jocd.16238",
+    "anio": 2024,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R15",
+      "R16"
+    ],
+    "ingredientes": [
+      "acido-salicilico"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38722460",
@@ -2490,13 +3825,15 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R02",
       "R03",
       "R06",
-      "R08"
+      "R08",
+      "R12"
     ],
     "ingredientes": [
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38725769",
@@ -2514,8 +3851,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico",
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38772426",
@@ -2531,8 +3869,28 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "38787441",
+    "cita": "Gern A et al. A randomized controlled double-blinded split-face prospective clinical trial to assess the efficacy, safety, and tolerability of a novel 3-step routine compared to benzoyl peroxide for the treatment of mild to moderate acne vulgaris. Arch Dermatol Res. 2024.",
+    "doi": "10.1007/s00403-024-02874-9",
+    "anio": 2024,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R17"
+    ],
+    "ingredientes": [
+      "acido-azelaico",
+      "acido-salicilico",
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38800358",
@@ -2548,8 +3906,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "despigmentante",
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38807451",
@@ -2565,8 +3924,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38829483",
@@ -2576,13 +3936,15 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "ensayo-aleatorizado",
     "nivel": "alta",
     "reglas": [
+      "R05",
       "R14"
     ],
     "ingredientes": [
       "acido-hialuronico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38831627",
@@ -2597,8 +3959,42 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "centella"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "38834224",
+    "cita": "Baldwin H et al. Going Beyond Ceramides in Moisturizers: The Role of Natural Moisturizing Factors. J Drugs Dermatol. 2024.",
+    "doi": "10.36849/JDD.8358",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R05",
+      "R14"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "38843906",
+    "cita": "Calacattawi R et al. Tranexamic acid as a therapeutic option for melasma management: meta-analysis and systematic review of randomized controlled trials. J Dermatolog Treat. 2024.",
+    "doi": "10.1080/09546634.2024.2361106",
+    "anio": 2024,
+    "tipo": "metaanalisis",
+    "nivel": "alta",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38853652",
@@ -2614,8 +4010,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38881445",
@@ -2634,8 +4031,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide",
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38896402",
@@ -2650,8 +4048,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38905551",
@@ -2669,8 +4068,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico",
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38918942",
@@ -2685,8 +4085,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "despigmentante"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38924160",
@@ -2702,8 +4103,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "38943431",
@@ -2718,8 +4120,27 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R20"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "39050562",
+    "cita": "Almeman AA. Evaluating the Efficacy and Safety of Alpha-Hydroxy Acids in Dermatological Practice: A Comprehensive Clinical and Legal Review. Clin Cosmet Investig Dermatol. 2024.",
+    "doi": "10.2147/CCID.S453243",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R15",
+      "R16"
+    ],
+    "ingredientes": [
+      "aha"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39113291",
@@ -2729,13 +4150,15 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "revision",
     "nivel": "moderada",
     "reglas": [
-      "R05"
+      "R05",
+      "R14"
     ],
     "ingredientes": [
       "ceramidas"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39128883",
@@ -2750,8 +4173,27 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "retinoide"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "39184919",
+    "cita": "Narsa AC et al. A Comprehensive Review of the Strategies to Reduce Retinoid-Induced Skin Irritation in Topical Formulation. Dermatol Res Pract. 2024.",
+    "doi": "10.1155/2024/5551774",
+    "anio": 2024,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R05",
+      "R13",
+      "R17",
+      "R21"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39301780",
@@ -2766,8 +4208,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-salicilico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39348007",
@@ -2785,8 +4228,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "retinoide"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39350932",
@@ -2801,8 +4245,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "despigmentante"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39415312",
@@ -2817,8 +4262,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39420562",
@@ -2834,8 +4280,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico",
       "acido-salicilico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39440650",
@@ -2850,8 +4297,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R20"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39464747",
@@ -2867,8 +4315,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39542559",
@@ -2883,8 +4332,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39551973",
@@ -2907,8 +4357,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "glicerina",
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "39913224",
@@ -2923,8 +4374,30 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "40062688",
+    "cita": "Rocio J et al. Evaluation of the Efficacy of a Serum Containing Niacinamide, Tranexamic Acid, Vitamin C, and Hydroxy Acid Compared to 4% Hydroquinone in the Management of Melasma. J Cosmet Dermatol. 2025.",
+    "doi": "10.1111/jocd.70097",
+    "anio": 2025,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R08",
+      "R11",
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante",
+      "niacinamida",
+      "vitamina-c"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40072791",
@@ -2937,8 +4410,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R01"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40231699",
@@ -2957,8 +4431,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "glicerina",
       "urea"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40233838",
@@ -2988,8 +4463,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "retinoide",
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40246142",
@@ -3005,8 +4481,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40265493",
@@ -3024,8 +4501,26 @@ export const ESTUDIOS: readonly Estudio[] = [
       "glicerina",
       "urea"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "40371942",
+    "cita": "Ziglar J et al. Sunscreens: Updates on Sunscreen Filters and Formulations. Photodermatol Photoimmunol Photomed. 2025.",
+    "doi": "10.1111/phpp.70026",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40408261",
@@ -3041,8 +4536,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "ceramidas"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40444760",
@@ -3059,8 +4555,27 @@ export const ESTUDIOS: readonly Estudio[] = [
       "glicerina",
       "urea"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "40552645",
+    "cita": "He M et al. Visible Light Protection: An Updated Review of Tinted Sunscreens. Photodermatol Photoimmunol Photomed. 2025.",
+    "doi": "10.1111/phpp.70033",
+    "anio": 2025,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01",
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40707570",
@@ -3071,14 +4586,16 @@ export const ESTUDIOS: readonly Estudio[] = [
     "nivel": "alta",
     "reglas": [
       "R10",
-      "R16"
+      "R16",
+      "R17"
     ],
     "ingredientes": [
       "aha",
       "retinoide"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40730431",
@@ -3096,8 +4613,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico",
       "acido-salicilico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40776734",
@@ -3112,8 +4630,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40836652",
@@ -3130,8 +4649,46 @@ export const ESTUDIOS: readonly Estudio[] = [
       "acido-azelaico",
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "40923777",
+    "cita": "Heidary B et al. Randomized Clinical Trial on the Efficacy of Oral Tranexamic Acid Versus Topical Tranexamic Acid in Treatment of Melasma. J Cosmet Dermatol. 2025.",
+    "doi": "10.1111/jocd.70428",
+    "anio": 2025,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "40927943",
+    "cita": "Tran V et al. Effect of daily sunscreen application on vitamin D: findings from the open-label randomized controlled Sun-D Trial. Br J Dermatol. 2025.",
+    "doi": "10.1093/bjd/ljaf310",
+    "anio": 2025,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [],
+    "limite": {
+      "ingredientes": [
+        "filtros-solares"
+      ],
+      "texto": "en un ensayo de un año, usar SPF 50+ a diario bajó algo la vitamina D. No es motivo para dejar el protector; si te preocupa, consúltalo con tu médico."
+    },
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "40996222",
@@ -3149,8 +4706,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "despigmentante",
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "41011144",
@@ -3168,8 +4726,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "41134517",
@@ -3183,8 +4742,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R13"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "41307217",
@@ -3203,8 +4763,9 @@ export const ESTUDIOS: readonly Estudio[] = [
       "niacinamida",
       "vitamina-c"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "41315336",
@@ -3214,14 +4775,16 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "ensayo-aleatorizado",
     "nivel": "alta",
     "reglas": [
+      "R08",
       "R12"
     ],
     "ingredientes": [
       "despigmentante",
       "niacinamida"
     ],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "41362125",
@@ -3236,8 +4799,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "41463312",
@@ -3252,8 +4816,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-hialuronico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "41508749",
@@ -3268,8 +4833,60 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "despigmentante"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "41601401",
+    "cita": "AlJabr A et al. Tranexamic Acid for Hyperpigmentation Disorders: A Literature Review on Efficacy and Safety in Melasma and PIH. J Cosmet Dermatol. 2026.",
+    "doi": "10.1111/jocd.70692",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R12"
+    ],
+    "ingredientes": [
+      "despigmentante"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "41690651",
+    "cita": "Badash A et al. Vitamins and the skin: Vitamin C in dermatology. Clin Dermatol. 2026.",
+    "doi": "10.1016/j.clindermatol.2026.02.007",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [
+      "vitamina-c"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "41692081",
+    "cita": "Dessinioti C et al. Vitamins and the skin: Vitamin A and retinoids in dermatology. Clin Dermatol. 2026.",
+    "doi": "10.1016/j.clindermatol.2026.02.005",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R10"
+    ],
+    "ingredientes": [
+      "retinoide"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "41846007",
@@ -3287,8 +4904,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "retinoide"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "41847987",
@@ -3303,8 +4921,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "filtros-solares"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "41847993",
@@ -3319,8 +4938,67 @@ export const ESTUDIOS: readonly Estudio[] = [
       "R20"
     ],
     "ingredientes": [],
+    "limite": null,
     "revisado": "2026-12-21",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "41906718",
+    "cita": "Maldonado López AM et al. A serum and cream moisturization regimen outperforms separate use in sustaining hydration, reducing TEWL, and balancing surface lipids over an 8-h study. Int J Cosmet Sci. 2026.",
+    "doi": "10.1111/ics.70100",
+    "anio": 2026,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R02",
+      "R14"
+    ],
+    "ingredientes": [
+      "acido-hialuronico"
+    ],
+    "limite": {
+      "ingredientes": [
+        "acido-hialuronico"
+      ],
+      "texto": "en un ensayo, el sérum solo no mantuvo la piel hidratada 8 horas; con una crema encima, sí."
+    },
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "42081626",
+    "cita": "Doan V et al. Iron Oxides in Tinted Sunscreen for Hyperpigmentation: A Product Analysis and Literature Review. J Drugs Dermatol. 2026.",
+    "doi": "10.36849/JDD.9919",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01",
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "42087444",
+    "cita": "Zi Y et al. Study on the Multiple Efficacies of Vitamin C Serum in Anti-Glycation, Anti-Carbonylation, Antioxidation, and Anti-Inflammation of Human Skin Based on In Vivo Tests. J Cosmet Dermatol. 2026.",
+    "doi": "10.1111/jocd.70888",
+    "anio": 2026,
+    "tipo": "ensayo-aleatorizado",
+    "nivel": "alta",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [
+      "vitamina-c"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "42244270",
@@ -3335,8 +5013,9 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "retinoide"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "42515667",
@@ -3352,8 +5031,61 @@ export const ESTUDIOS: readonly Estudio[] = [
     "ingredientes": [
       "acido-azelaico"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "42761976",
+    "cita": "Boghosian T et al. Clinical Applications of Vitamin C in Dermatology: A Systematic Review. J Clin Aesthet Dermatol. 2026.",
+    "doi": null,
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R11"
+    ],
+    "ingredientes": [
+      "vitamina-c"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "42765188",
+    "cita": "Panahi M et al. Determinants of real-world sunscreen effectiveness: from ultraviolet radiation photobiology to human behaviour. Br J Dermatol. 2026.",
+    "doi": "10.1093/bjd/ljag408",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "42793277",
+    "cita": "Azevedo B et al. The Influence of Sunscreen Use on Skin Pigmentation Disorders: Melasma, Post-Inflammatory Hyperpigmentation, and Vitiligo. Curr Issues Mol Biol. 2026.",
+    "doi": "10.3390/cimb48090921",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R01",
+      "R12"
+    ],
+    "ingredientes": [
+      "filtros-solares"
+    ],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   },
   {
     "pmid": "42876425",
@@ -3363,15 +5095,34 @@ export const ESTUDIOS: readonly Estudio[] = [
     "tipo": "ensayo-aleatorizado",
     "nivel": "alta",
     "reglas": [
+      "R05",
       "R07",
-      "R13"
+      "R13",
+      "R14"
     ],
     "ingredientes": [
       "centella",
       "ceramidas",
       "pantenol"
     ],
+    "limite": null,
     "revisado": "2026-12-22",
-    "comprobado": "2026-12-22"
+    "comprobado": "2026-12-27"
+  },
+  {
+    "pmid": "43129716",
+    "cita": "Godse K et al. An Indian Perspective of the Adoption of a Holistic Skincare Routine: Cleansing, Treatment, Moisturization, and Photoprotection in Acne Care. Cureus. 2026.",
+    "doi": "10.7759/cureus.118995",
+    "anio": 2026,
+    "tipo": "revision",
+    "nivel": "moderada",
+    "reglas": [
+      "R02",
+      "R17"
+    ],
+    "ingredientes": [],
+    "limite": null,
+    "revisado": "2026-12-27",
+    "comprobado": "2026-12-27"
   }
 ];

@@ -202,8 +202,27 @@ Una pregunta sin respuesta preparada no se contesta con una lista de productos. 
 ### Enlaces de compra: web oficial o búsqueda neutral
 "Web oficial" solo sale si ya teníamos comprobada la página de la marca (10 productos). Para todos hay "Buscar tiendas", que abre Google con el nombre del producto: no favorece a ninguna tienda y no caduca. Sin afiliados.
 
+## 2026-12-27 · Más evidencia
+
+### Sin revisión de un profesional sanitario
+Decisión de Paloma: no se cuenta con un dermatólogo, así que la app se apoya solo en estudios publicados. La web lo dice en todas las páginas y sigue derivando los casos delicados. Sustituye a lo anotado antes sobre esperar a esa revisión.
+
+### Europe PMC como segundo buscador
+En una búsqueda de prueba, solo 11 de 637 estudios de Europe PMC no estaban en PubMed: lo que aporta es otro orden de pertinencia. Por eso solo se usa para encontrar artículos (`fuente = "europepmc"` en `consultas.toml`), y los datos y las retractaciones se leen siempre de PubMed. Descartados: OpenAlex (su uso sin clave comparte un cupo diario pequeño y clasifica peor el tipo de estudio) y ClinicalTrials.gov (registra ensayos, no conclusiones revisadas).
+
+### Los estudios los decide Claude, también los de nivel alto
+Delegado por Paloma. De los 265 candidatos nuevos se aceptan 85, leyendo los resúmenes, no los artículos completos. Se descartan los que no tienen grupo de control, los que no tienen resumen y los de recetas, láser o inyecciones. Total: 285 (también se acepta uno antes descartado, como resultado en contra).
+
+### La app enseña también los resultados en contra
+Campo `limite` de `evidencia.json`: una frase y los ingredientes a los que afecta. Sale en "¿Por qué este producto?" con el enlace al estudio y no cuenta como respaldo.
+
+### Niveles de las reglas
+R06 y R21 pasan de consenso a moderada, con ensayos pequeños citados. R03 y R17 siguen en consenso, pero ya citan un estudio. Ninguna cambia lo que recomienda.
+
+### Ingredientes estudiados que no se añaden
+Bakuchiol (12 de 15 ensayos sin grupo de control), péptidos en crema (el beneficio demostrado viene sobre todo de los orales) y ectoína (prometedora, pero con pocos estudios y casi todos en dermatitis atópica). El ácido tranexámico ya entraba como activo antimanchas y ahora tiene más respaldo.
+
 ## Pendiente
-- Asistente: que un profesional sanitario revise las dudas (`dudas.ts`) y las derivaciones (`seguridad.ts`) antes de quitar el modo de prueba.
 - Asistente: comprobar y añadir la web oficial de los 43 productos que no la tienen.
 - Antes de quitar el modo de prueba: revisión sanitaria, y revisión legal de la página de privacidad (con quién es responsable y un contacto).
 - Comprobar los precios en tiendas españolas y pasarlos a `tipo: "comprobado"`.
@@ -216,9 +235,8 @@ Una pregunta sin respuesta preparada no se contesta con una lista de productos. 
 - Fase 2: mostrar las rutinas guardadas y cargar el perfil de la cuenta al entrar desde otro dispositivo (volviendo a preguntar embarazo e isotretinoína, que no están en el servidor).
 - Fase 3: revisados todos los candidatos: los de nivel alto el 2026-12-21 (propuesta de Claude, aprobada por Paloma) y las 232 revisiones narrativas de nivel moderado el 2026-12-22 (decididas por Claude sin aprobación: 108 aceptadas, 124 descartadas). Entonces había 181 estudios aceptados. **Antes de publicar la app, un profesional sanitario debe revisar lo aceptado.** Las 15 referencias de la Fase 1 se aceptaron al migrarlas, sin revisión de Paloma.
 - Fase 3: PMID 16243460 aplazado: el retinol en crema apenas pasa a la sangre. Decidir si la explicación de R18 (sin retinoides en el embarazo) menciona este matiz; la regla se mantiene por precaución.
-- Fase 3: que un profesional sanitario revise los estudios aceptados antes de publicar la app.
 - Fase 3: al aceptar estudios nuevos, comprobar sus ingredientes y corregirlos si hace falta (tecla `i` en `revisar`).
 - Fase 3: mirar en el texto completo si los PMID 31392722 y 25890456 (azelaico) y 40072791 y 28917452 (filtros solares) respaldan el ingrediente que se les quitó porque el resumen no lo menciona.
 - Fase 3: búsquedas de glicerina, urea, escualano, pantenol y centella añadidas el 2026-12-22. Las 26 revisiones narrativas ya están decididas por Claude (6 aceptadas, 20 descartadas). Los 51 de nivel alto, según la propuesta de Claude aprobada por Paloma: 12 aceptados y 39 descartados. En total hay 199 estudios aceptados. Resultado contrario a tener en cuenta: PMID 11737814 (la glicerina no redujo la pérdida de agua más que el placebo); la app solo cuenta estudios a favor, así que no se ve.
-- Fase 3: el escualano sigue sin estudios que lo respalden: PubMed solo da dos resultados y ninguno sirve (el escualeno, más estudiado, es otra molécula).
+- Fase 3: el escualano sigue sin estudios que lo respalden, ni en PubMed ni en Europe PMC (el escualeno, más estudiado, es otra molécula).
 - Fase 3: las reglas no cambian de nivel solas. Cuando haya más estudios aceptados, revisar a mano si alguna regla de consenso puede subir a moderada o alta.

@@ -72,7 +72,7 @@ describe("dirección de la API", () => {
 
 describe("leer datos", () => {
   const catalogo = { productos: [PRODUCTO], origen: "supabase" };
-  const evidencia = { niacinamida: { total: 1, porTipo: [{ tipo: "guia", cantidad: 1 }] } };
+  const evidencia = { niacinamida: { total: 1, porTipo: [{ tipo: "guia", cantidad: 1 }], limites: [] } };
   const opiniones = {
     fuente: { nombre: "Reseñas", autoria: "Alguien", url: "https://ejemplo.test", licencia: "CC BY 4.0", tienda: "Tienda" },
     productos: { "marca-gel": [{ texto: "Me gusta", sobre: null, tipoPiel: "seca", anio: 2020 }] },

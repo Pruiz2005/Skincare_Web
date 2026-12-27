@@ -13,6 +13,7 @@ function estudio(pmid: string, tipo: Estudio["tipo"], ingredientes: Estudio["ing
     nivel: tipo === "revision" ? "moderada" : "alta",
     reglas: ["R09"],
     ingredientes,
+    limite: null,
     revisado: "2026-12-21",
     comprobado: "2026-12-21",
   };
@@ -34,11 +35,25 @@ describe("resumen de la evidencia de un ingrediente", () => {
         { tipo: "ensayo-aleatorizado", cantidad: 2 },
         { tipo: "revision", cantidad: 1 },
       ],
+      limites: [],
     });
   });
 
+  it("enseña los límites aparte, sin contarlos como respaldo", () => {
+    const conLimite: Estudio = {
+      ...estudio("5", "revision-sistematica", ["acido-azelaico"]),
+      limite: { ingredientes: ["niacinamida"], texto: "Las pruebas son flojas." },
+    };
+    expect(resumirEvidencia("niacinamida", [conLimite])).toEqual({
+      total: 0,
+      porTipo: [],
+      limites: [{ texto: "Las pruebas son flojas.", pmid: "5" }],
+    });
+    expect(resumirEvidencia("acido-azelaico", [conLimite]).limites).toEqual([]);
+  });
+
   it("da cero si no hay estudios y funciona con los reales", () => {
-    expect(resumirEvidencia("glicerina", ESTUDIOS_PRUEBA)).toEqual({ total: 0, porTipo: [] });
+    expect(resumirEvidencia("glicerina", ESTUDIOS_PRUEBA)).toEqual({ total: 0, porTipo: [], limites: [] });
     expect(resumirEvidencia("acido-azelaico", ESTUDIOS).total).toBeGreaterThan(0);
   });
 });

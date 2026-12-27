@@ -35,7 +35,7 @@ La versión de prueba está en https://skincare-web-wine.vercel.app (Vercel, pla
 
 - **Sin cuentas:** no se añaden en Vercel las variables de Supabase. La API usa el catálogo del archivo y la web oculta «Guarda tu rutina».
 - **Probarla igual en el ordenador:** con la API en marcha (`npm run dev:api`), compila con las dos variables `NEXT_PUBLIC_SUPABASE_…` vacías (`npm run build:web`) y arranca con `npm start -w @skincare/web`.
-- **Aviso y buscadores:** `VERSION_PRUEBA`, en `apps/web/src/lib/version-prueba.ts`, muestra el aviso y pide a los buscadores que no incluyan la web. No ponerla en `false` hasta que un profesional sanitario revise las recomendaciones.
+- **Aviso y buscadores:** `VERSION_PRUEBA`, en `apps/web/src/lib/version-prueba.ts`, muestra el aviso y pide a los buscadores que no incluyan la web. Ningún profesional sanitario va a revisar las recomendaciones: si algún día se pone en `false`, la web tiene que seguir diciéndolo.
 - **Volver a una versión anterior o retirarla:** en el panel de Vercel, desde *Deployments* o borrando el proyecto en *Settings*.
 
 ### Publicar la web y la API por separado

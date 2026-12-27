@@ -175,9 +175,9 @@ export const REGLAS: readonly Regla[] = [
       },
     ],
     justificacion:
-      "El maquillaje y algunos protectores resistentes al agua no se van del todo con un limpiador normal. Una primera limpieza con agua micelar o aceite los disuelve sin frotar.",
+      "El maquillaje y algunos protectores resistentes al agua no se van del todo con un limpiador normal. Una primera limpieza con agua micelar o aceite los disuelve sin frotar. En un estudio pequeño, un desmaquillante en aceite retiró más del 90 % de la base de maquillaje sin irritar.",
     evidencia: "consenso",
-    referencias: [],
+    referencias: [REF.desmaquillanteAceite2017],
   },
   {
     id: "R04",
@@ -216,9 +216,9 @@ export const REGLAS: readonly Regla[] = [
       { tipo: "anadir-paso", paso: limpiador(["zinc", "niacinamida"]) },
     ],
     justificacion:
-      "En piel grasa conviene un limpiador que retire el exceso de sebo sin resecar, y no saltarse la hidratante: no reduce la grasa. Basta con una textura ligera (gel o fluido). La niacinamida y el zinc ayudan a controlar el brillo.",
-    evidencia: "consenso",
-    referencias: [],
+      "En piel grasa conviene un limpiador que retire el exceso de sebo sin resecar, y no saltarse la hidratante: no reduce la grasa. Basta con una textura ligera (gel o fluido). Dos ensayos pequeños lo apoyan: un limpiador suave retiró bien la grasa sin resecar, y una hidratante ligera pensada para piel grasa la hidrató y redujo el sebo. La niacinamida y el zinc pueden ayudar con el brillo, aunque hay menos pruebas.",
+    evidencia: "moderada",
+    referencias: [REF.limpiadorGrasa2014, REF.hidratanteGrasa2023],
   },
   {
     id: "R07",
@@ -507,9 +507,9 @@ export const REGLAS: readonly Regla[] = [
       },
     ],
     justificacion:
-      "Retinoides, exfoliantes ácidos y otros activos irritan más si se acumulan en la misma aplicación. Repartirlos entre mañana y noche, o en noches alternas, mantiene sus beneficios con menos irritación.",
+      "Retinoides, exfoliantes ácidos y otros activos irritan más si se acumulan en la misma aplicación. Repartirlos entre mañana y noche, o en noches alternas, mantiene sus beneficios con menos irritación. En un ensayo, usar una loción con ácido glicólico por la mañana y un retinoide por la noche se toleró bien.",
     evidencia: "consenso",
-    referencias: [],
+    referencias: [REF.retinoideGlicolico1999],
   },
 
   /* --- Seguridad (siempre al final) -------------------------------- */
@@ -599,8 +599,8 @@ export const REGLAS: readonly Regla[] = [
       ];
     },
     justificacion:
-      "Introducir varios activos a la vez aumenta el riesgo de irritación y hace imposible saber cuál es el responsable si algo sienta mal. Añadir uno cada 2-4 semanas da tiempo a la piel a adaptarse.",
-    evidencia: "consenso",
-    referencias: [],
+      "Introducir varios activos a la vez aumenta el riesgo de irritación y hace imposible saber cuál es el responsable si algo sienta mal. Añadir uno cada 2-4 semanas da tiempo a la piel a adaptarse. Con los retinoides hay ensayos: empezar en noches alternas o acompañarlos de una hidratante redujo la irritación, y las noches alternas del primer mes no restaron eficacia. Añadirlos de uno en uno es práctica habitual, sin ensayos propios.",
+    evidencia: "moderada",
+    referencias: [REF.pautasAdapaleno2018, REF.hidratanteAdapaleno2013],
   },
 ];

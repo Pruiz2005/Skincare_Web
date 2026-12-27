@@ -1,4 +1,4 @@
-import type { ResumenEvidencia, TipoEstudio } from "./evidencia.ts";
+import type { LimiteEvidencia, ResumenEvidencia, TipoEstudio } from "./evidencia.ts";
 import { TIPOS_ESTUDIO } from "./evidencia.ts";
 import { INGREDIENTES, type Ingrediente } from "./ingredientes.ts";
 import type { Opinion, Opiniones, TipoPielOpinion } from "./opiniones.ts";
@@ -146,8 +146,15 @@ export function leerEvidencia(x: unknown): EvidenciaPorIngrediente | null {
     for (const t of resumen.porTipo as unknown[]) {
       if (esObjeto(t) && esUno(TIPOS_ESTUDIO, t.tipo) && esCantidad(t.cantidad)) porTipo.push({ tipo: t.tipo, cantidad: t.cantidad });
     }
+    // Opcionales: una API anterior no los envía.
+    const limites: LimiteEvidencia[] = [];
+    for (const l of Array.isArray(resumen.limites) ? (resumen.limites as unknown[]) : []) {
+      if (esObjeto(l) && esTexto(l.texto) && esTexto(l.pmid) && /^\d+$/.test(l.pmid)) limites.push({ texto: l.texto, pmid: l.pmid });
+    }
     // Si falta algún tipo, el total no cuadraría con el desglose: mejor no decir nada.
-    if (porTipo.reduce((s, t) => s + t.cantidad, 0) === resumen.total) evidencia[ingrediente] = { total: resumen.total, porTipo };
+    if (porTipo.reduce((s, t) => s + t.cantidad, 0) === resumen.total) {
+      evidencia[ingrediente] = { total: resumen.total, porTipo, limites };
+    }
   }
   return evidencia;
 }

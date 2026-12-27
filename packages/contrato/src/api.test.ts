@@ -58,7 +58,13 @@ describe("lo que recibe la web", () => {
   it("omite la evidencia cuyo desglose no cuadra", () => {
     const bien = { total: 2, porTipo: [{ tipo: "guia", cantidad: 2 }] };
     const mal = { total: 3, porTipo: [{ tipo: "guia", cantidad: 2 }, { tipo: "otro", cantidad: 1 }] };
-    expect(leerEvidencia({ urea: bien, zinc: mal, desconocido: bien })).toEqual({ urea: bien });
+    expect(leerEvidencia({ urea: bien, zinc: mal, desconocido: bien })).toEqual({ urea: { ...bien, limites: [] } });
+  });
+
+  it("lee los límites de la evidencia y descarta los que no llevan un PMID válido", () => {
+    const limite = { texto: "Las pruebas son flojas.", pmid: "33034949" };
+    const resumen = { total: 0, porTipo: [], limites: [limite, { texto: "x", pmid: "javascript:" }, { texto: 3, pmid: "1" }] };
+    expect(leerEvidencia({ zinc: resumen })?.zinc?.limites).toEqual([limite]);
   });
 
   it("no enseña una opinión si no se sabe de qué producto habla", () => {

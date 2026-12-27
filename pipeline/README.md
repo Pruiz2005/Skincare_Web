@@ -1,6 +1,6 @@
 # Pipeline de evidencia (Fase 3)
 
-Scripts en Python que buscan estudios en PubMed, los clasifican por tipo de estudio y los proponen para revisión. Solo los estudios aceptados llegan a la app. Las decisiones están en `docs/decisiones.md`.
+Scripts en Python que buscan estudios en PubMed y Europe PMC, los clasifican por tipo de estudio y los proponen para revisión. Solo los estudios aceptados llegan a la app. Las decisiones están en `docs/decisiones.md`.
 
 ## Preparar el entorno (una vez)
 
@@ -64,4 +64,6 @@ Para enlazar un producto del catálogo con Sephora, añade a `datos/opiniones-ca
 
 - En git (`datos/evidencia.json`): metadatos de PubMed (título, primer autor, revista, año, DOI, tipos), la clasificación y tu revisión con su nota.
 - Fuera de git (`.cache/`): las respuestas de PubMed, incluidos los resúmenes, que pueden tener copyright.
+- Europe PMC solo sirve para encontrar artículos (`fuente = "europepmc"` en `consultas.toml`); sus datos se leen siempre de PubMed.
+- Un resultado en contra se apunta en el campo `limite` de `evidencia.json` (ingredientes y una frase clara): la app lo enseña y no cuenta como respaldo.
 - A PubMed solo se envía `tool=skincare-app`: ningún correo ni dato personal. Como mucho 2 peticiones por segundo.

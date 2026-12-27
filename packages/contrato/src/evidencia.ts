@@ -29,7 +29,7 @@ export const NOMBRE_TIPO_ESTUDIO: Record<TipoEstudio, string> = {
 };
 
 /**
- * Estudio de PubMed aceptado en la revisión humana (pipeline de la Fase 3).
+ * Estudio de PubMed aceptado en la revisión (pipeline de la Fase 3).
  * Solo llegan aquí los aceptados y no retractados.
  */
 export interface Estudio {
@@ -43,14 +43,24 @@ export interface Estudio {
   /** Reglas e ingredientes que respalda, según las búsquedas en que apareció. */
   reglas: readonly string[];
   ingredientes: readonly Ingrediente[];
-  /** Fecha de la revisión humana. */
+  /** Lo que el estudio tiene en contra o no demuestra. No cuenta como respaldo. */
+  limite: { ingredientes: readonly Ingrediente[]; texto: string } | null;
+  /** Fecha de la revisión. */
   revisado: string;
   /** Última fecha en que se comprobó en PubMed (incluido si está retractado). */
   comprobado: string;
+}
+
+/** Resultado en contra o con matices, con el estudio que lo dice. */
+export interface LimiteEvidencia {
+  texto: string;
+  pmid: string;
 }
 
 export interface ResumenEvidencia {
   total: number;
   /** Recuento por tipo, de más fuerte a más débil, sin los tipos que no aparecen. */
   porTipo: readonly { tipo: TipoEstudio; cantidad: number }[];
+  /** Se enseñan junto a los estudios a favor, para no contar solo la parte buena. */
+  limites: readonly LimiteEvidencia[];
 }

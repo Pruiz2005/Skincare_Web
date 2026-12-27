@@ -12,7 +12,10 @@ from evidencia.consultas import (
 def test_las_consultas_del_proyecto_son_validas() -> None:
     consultas = leer_consultas()
     assert len(consultas) >= 15
-    assert all(FILTRO_HUMANOS in c.termino_completo for c in consultas)
+    for c in consultas:
+        # Europe PMC no tiene ese filtro: ahí se exige que el artículo esté en PubMed.
+        filtro = FILTRO_HUMANOS if c.fuente == "pubmed" else "SRC:MED"
+        assert filtro in c.termino_completo, c.id
 
 
 def test_lee_las_reglas_e_ingredientes_de_la_app() -> None:

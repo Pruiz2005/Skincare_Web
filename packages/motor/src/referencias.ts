@@ -2,7 +2,7 @@ import type { Referencia } from "@skincare/contrato";
 
 /**
  * Referencias usadas por las reglas. Todas comprobadas en PubMed (PMID y DOI)
- * el 2026-12-21. No añadir ninguna sin verificarla antes.
+ * el 2026-12-21 o el 2026-12-27. No añadir ninguna sin verificarla antes.
  */
 export const REF = {
   hughes2013: {
@@ -79,5 +79,35 @@ export const REF = {
     cita: "Bozzo P et al. Safety of skin care products during pregnancy. Can Fam Physician. 2011;57(6):665-7.",
     pmid: "21673209",
     doi: null,
+  },
+  desmaquillanteAceite2017: {
+    cita: "Parnsamut N et al. Development and efficacy assessments of tea seed oil makeup remover. Ann Pharm Fr. 2017.",
+    pmid: "27988044",
+    doi: "10.1016/j.pharma.2016.11.001",
+  },
+  limpiadorGrasa2014: {
+    cita: "Yokoi A et al. A cleanser based on sodium laureth carboxylate and alkyl carboxylates washes facial sebum well but does not induce dry skin. J Cosmet Dermatol. 2014.",
+    pmid: "25399616",
+    doi: "10.1111/jocd.12118",
+  },
+  hidratanteGrasa2023: {
+    cita: "Detudom P et al. Efficacy of anti-sebum moisturizing cream containing 2% l-carnitine and 5% epigallocatechin gallate in seborrhea: A randomized clinical trial. J Cosmet Dermatol. 2023.",
+    pmid: "37194909",
+    doi: "10.1111/jocd.15816",
+  },
+  retinoideGlicolico1999: {
+    cita: "Appa Y. Retinoid therapy: compatible skin care. Skin Pharmacol Appl Skin Physiol. 1999.",
+    pmid: "10393518",
+    doi: "10.1159/000029864",
+  },
+  pautasAdapaleno2018: {
+    cita: "Tan J et al. The safety and efficacy of four different fixed combination regimens of adapalene 0.1%/benzoyl peroxide 2.5% gel for the treatment of acne vulgaris: results from a randomised controlled study. Eur J Dermatol. 2018.",
+    pmid: "30187864",
+    doi: "10.1684/ejd.2018.3367",
+  },
+  hidratanteAdapaleno2013: {
+    cita: "Matsunaga K et al. Adjunctive usage of a non-comedogenic moisturizer with adapalene gel 0.1% improves local tolerance: a randomized, investigator-blinded, split-face study in healthy Asian subjects. J Dermatolog Treat. 2013.",
+    pmid: "22384983",
+    doi: "10.3109/09546634.2012.661037",
   },
 } as const satisfies Record<string, Referencia>;
