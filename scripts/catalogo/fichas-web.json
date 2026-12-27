@@ -69,5 +69,236 @@
   "codigoBarras": null,
   "ingredientes": "Water Aqua Eau, Dimethicone, Butylene Glycol, Glycerin, Trisiloxane, Trehalose, Saccharomyces Lysate Extract, Sodium Hyaluronate, Aloe Barbadensis Leaf Extract, Aloe Barbadensis Leaf Water, Silybum Marianum (lady's Thistle) Extract, Camellia Sinensis Leaf Extract, Aloe Barbadensis Leaf Polysaccharides, Sorbitol, Sodium Polyaspartate, Caffeine, Thermus Thermophillus Ferment, Lactobacillus Ferment Lysate, Palmitoyl Hexapeptide-12, Caprylyl Glycol, Sucrose, Hydroxyethyl Urea, Ammonium Acryloyldimethyltaurate/vp Copolymer, Oleth-10, Acrylates/c10-30 Alkyl Acrylate Crosspolymer, Saccharide Isomerate, Hydrogenated Lecithin, Tromethamine, Glyceryl Polymethacrylate, Disodium Edta, Peg-8, Hexylene Glycol, Citric Acid, Sodium Citrate, Tocopheryl Acetate, Bht, Magnesium Ascorbyl Phosphate, Phenoxyethanol, Sodium Benzoate, Potassium Sorbate, Red 4 (ci 14700), Yellow 5 (ci 19140)",
   "comprobado": "2026-12-22"
+ },
+ "cerave-aceite-limpiador": {
+  "url": "https://www.cerave.es/todos-los-productos/limpiadores/aceite-limpiador-espumoso",
+  "nombreEnLaWeb": "Limpiador en Aceite Espumoso Hidratante",
+  "codigoBarras": "3337875773447",
+  "ingredientes": "AQUA/WATER, GLYCERIN, PEG-200 HYDROGENATED GLYCERYL PALMATE, COCO-BETAINE, DISODIUM COCOYL GLUTAMATE, PEG-120 METHYL GLUCOSE DIOLEATE, POLYSORBATE 20, PEG-7 GLYCERYL COCOATE, PEG-150 PENTAERYTHRITYL TETRASTEARATE, PPG-5-CETETH-20, PEG-6 CAPRYLIC/CAPRIC GLYCERIDES, SQUALANE, CERAMIDENP, CERAMIDE AP, CERAMIDE EOP, CARBOMER, TRIETHYL CITRATE, SODIUM CHLORIDE, SODIUM HYDROXIDE, SODIUM COCOYL GLUTAMATE, SODIUM LAUROYL LACTYLATE, SODIUM HYALURONATE, CHOLESTEROL, CITRIC ACID, CAPRYLOYL GLYCINE, HYDROXYACETOPHENONE, CAPRYLYL GLYCOL, CAPRYLIC/ CAPRIC TRIGLYCERIDE, TRISODIUM ETHYLENEDIAMINE DISUCCINATE, PHYTOSPHINGOSINE, XANTHAN GUM, BENZOIC ACID. (Code F.I.L. C273796/1)",
+  "comprobado": "2026-12-27"
+ },
+ "cerave-serum-vitamina-c": {
+  "url": "https://www.cerave.es/todos-los-productos/antiedad/serum-con-vitamina-c-skin-renewing",
+  "nombreEnLaWeb": "Skin Renewing Sérum con Vitamina C CeraVe",
+  "codigoBarras": "3337875903196",
+  "ingredientes": "AQUA / WATER • ASCORBIC ACID • GLYCERIN • DIMETHICONE • CETEARYL ETHYLHEXANOATE • ALCOHOL DENAT. • SODIUM HYDROXIDE • AMMONIUM POLYACRYLOYLDIMETHYL TAURATE • PANTHENOL • CERAMIDE NP • CERAMIDE AP • CERAMIDE EOP • CARBOMER • CETEARYL ALCOHOL • BEHENTRIMONIUM METHOSULFATE • SODIUM HYALURONATE • SODIUM LAUROYL LACTYLATE • CHOLESTEROL • PHENOXYETHANOL • TOCOPHERYL ACETATE • DISODIUM EDTA • ISOPROPYL MYRISTATE • CAPRYLYL GLYCOL • XANTHAN GUM • PHYTOSPHINGOSINE • ETHYLHEXYLGLYCERIN (F.I.L. D231279/1).",
+  "comprobado": "2026-12-27"
+ },
+ "cerave-gel-imperfecciones": {
+  "url": "https://www.cerave.es/todos-los-productos/control-de-imperfecciones/gel-control-imperfecciones",
+  "nombreEnLaWeb": "Gel Control Imperfecciones",
+  "codigoBarras": null,
+  "ingredientes": "WATER, GLYCERIN, SODIUM HYDROXIDE, GLYCOLIC ACID, LACTIC ACID, SALICYLIC ACID, NIACINAMIDE, CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP, CARBOMER, CETEARYL ALCOHOL, BEHENTRIMONIUM METHOSULFATE, TRIETHYL CITRATE, SODIUM HYALURONATE, SODIUM LAUROYL LACTYLATE, CHOLESTEROL, CHLORPHENESIN, DISODIUM EDTA, HYDROXYPROPYL GUAR, CAPRYLYL GLYCOL, XANTHAN GUM, PHYTOSPHINGOSINE, BENZOIC ACID",
+  "comprobado": "2026-12-27"
+ },
+ "lrp-anthelios-uvmune-fluido": {
+  "url": "https://www.laroche-posay.es/anthelios/anthelios-uvmune-400-fluido-invisible-spf-50-plus-sin-perfume",
+  "nombreEnLaWeb": "Protector Solar Invisible SPF50+ – UVMune 400 Fluido | La Roche-Posay",
+  "codigoBarras": "3337875797597",
+  "ingredientes": "AQUA / WATER / EAU,ALCOHOL DENAT.,TRIETHYL CITRATE,DIISOPROPYL SEBACATE,SILICA,ETHYLHEXYL SALICYLATE,BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE,ETHYLHEXYL TRIAZONE,BUTYL METHOXYDIBENZOYLMETHANE,GLYCERIN,PROPANEDIOL,C12-22 ALKYL ACRYLATE/HYDROXYETHYLACRYLATE COPOLYMER,SODIUM CITRATE,METHOXYPROPYLAMINO CYCLOHEXENYLIDENE ETHOXYETHYLCYANOACETATE,PERLITE,TOCOPHEROL,CAPRYLIC/CAPRIC TRIGLYCERIDE,ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER,CAPRYLYL GLYCOL,CITRIC ACID,DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE,DROMETRIZOLE TRISILOXANE,HYDROXYETHYLCELLULOSE,TEREPHTHALYLIDENE DICAMPHOR SULFONIC ACID,TRIETHANOLAMINE,TRISODIUM ETHYLENEDIAMINE DISUCCINATE",
+  "comprobado": "2026-12-27"
+ },
+ "lrp-anthelios-oil-control": {
+  "url": "https://www.laroche-posay.es/anthelios/anthelios-uvmune-400-oil-control-gel-crema-spf-50-plus-sin-perfume",
+  "nombreEnLaWeb": "Anthelios UVMune 400 Oil Control Gel-Crema SPF50+ | La Roche Posay",
+  "codigoBarras": "3337875546430",
+  "ingredientes": "AQUA / WATER,DIISOPROPYL SEBACATE,SILICA,ALCOHOL DENAT.,ETHYLHEXYL SALICYLATE,ETHYLHEXYL TRIAZONE,BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE,DIISOPROPYL ADIPATE,PEG-8,DIPROPYLENE GLYCOL,C12-22 ALKYL ACRYLATE/HYDROXYETHYLACRYLATE COPOLYMER,GLYCERIN,DROMETRIZOLE TRISILOXANE,ALUMINUM STARCH OCTENYLSUCCINATE,BUTYL METHOXYDIBENZOYLMETHANE,METHOXYPROPYLAMINO CYCLOHEXENYLIDENE ETHOXYETHYLCYANOACETATE,TOCOPHEROL,DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE,ACRYLATES COPOLYMER,ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER,BIXA ORELLANA SEED EXTRACT,CAPRYLYL GLYCOL,CITRIC ACID,HYDROXYACETOPHENONE,MALTODEXTRIN,PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE,PENTYLENE GLYCOL,SILICA SILYLATE,SODIUM POLYACRYLATE,TEREPHTHALYLIDENE DICAMPHOR SULFONIC ACID,TRIETHANOLAMINE,TRISODIUM ETHYLENEDIAMINE DISUCCINATE,ZINC PCA",
+  "comprobado": "2026-12-27"
+ },
+ "lrp-toleriane-dermolimpiador": {
+  "url": "https://www.laroche-posay.es/toleriane/toleriane-dermolimpiador",
+  "nombreEnLaWeb": "Toleriane Dermolimpiador para piel sensible | La Roche Posay",
+  "codigoBarras": "3337872411830",
+  "ingredientes": "AQUA / WATER,ETHYLHEXYL PALMITATE,GLYCERIN,DIPROPYLENE GLYCOL,CARBOMER,SODIUM HYDROXIDE,CAPRYL GLYCOL / CAPRYLYL GLYCOL,ETHYLHEXYLGLYCERIN",
+  "comprobado": "2026-12-27"
+ },
+ "lrp-toleriane-crema-limpiadora": {
+  "url": "https://www.laroche-posay.es/toleriane/toleriane-crema-limpiadora",
+  "nombreEnLaWeb": "Toleriane Crema Limpiadora | Calmante, Anti-Sequedad - Producto",
+  "codigoBarras": null,
+  "ingredientes": "AQUA / WATER,GLYCERIN,PENTAERYTHRITYL TETRAETHYLHEXANOATE,PROPYLENE GLYCOL,AMMONIUM POLYACRYLOYLDIMETHYL TAURATE,POLYSORBATE 60,CERAMIDE NP,NIACINAMIDE,SODIUM CHLORIDE,COCO-BETAINE,DISODIUM EDTA,CAPRYLYL GLYCOL,PANTHENOL,T-BUTYL ALCOHOL,TOCOPHEROL.",
+  "comprobado": "2026-12-27"
+ },
+ "lrp-retinol-b3": {
+  "url": "https://www.laroche-posay.es/retinol/retinol-b3-serum",
+  "nombreEnLaWeb": "Sérum Retinol B3 Anti-arrugas piel sensible | La Roche-Posay",
+  "codigoBarras": "3337875694469",
+  "ingredientes": "AQUA / WATER / EAU • GLYCERIN • DIMETHICONE • ALCOHOL DENAT. • PENTYLENE GLYCOL • NIACINAMIDE • GLYCINE SOJA OIL / SOYBEAN OIL • PPG-6-DECYLTETRADECETH-30 • SODIUM HYALURONATE • RETINOL • ADENOSINE • AMMONIUM POLYACRYLOYLDIMETHYL TAURATE • CAPRYLYL GLYCOL • CITRIC ACID • TRISODIUM ETHYLENEDIAMINE DISUCCINATE • XANTHAN GUM • POLYSILICONE-11 • RETINYL PALMITATE • TOCOPHEROL • PHENOXYETHANOL • PARFUM / FRAGRANCE.",
+  "comprobado": "2026-12-27"
+ },
+ "lrp-effaclar-serum": {
+  "url": "https://www.laroche-posay.es/effaclar/effaclar-ultra-concentrated-serum",
+  "nombreEnLaWeb": "Sérum Ultra-Concentrado con Ácido Salicílico – Effaclar Sérum | La Roche-Posay",
+  "codigoBarras": "3337875722827",
+  "ingredientes": "AQUA / WATER / EAU • ALCOHOL DENAT. • PROPANEDIOL • GLYCOLIC ACID • NIACINAMIDE • DIMETHYL ISOSORBIDE • PENTYLENE GLYCOL • SALICYLIC ACID • SODIUM HYDROXIDE • PEG-60 HYDROGENATED CASTOR OIL • HYDROXYETHYLPIPERAZINE ETHANE SULFONIC ACID • CITRIC ACID • PEG-30 GLYCERYL COCOATE • CAPRYLOYL SALICYLIC ACID • BIOSACCHARIDE GUM-1 • MALTODEXTRIN • PHYTIC ACID • POLYQUATERNIUM-10 • PARFUM / FRAGRANCE",
+  "comprobado": "2026-12-27"
+ },
+ "lrp-effaclar-micro-exfoliante": {
+  "url": "https://www.laroche-posay.es/effaclar/effaclar-gel-purificante-micro-exfoliante",
+  "nombreEnLaWeb": "Effaclar Gel Purificante Micro-Exfoliante | La Roche Posay",
+  "codigoBarras": "3337875708265",
+  "ingredientes": "AQUA / WATER,SODIUM LAURETH SULFATE,DECYL GLUCOSIDE,GLYCERIN,SODIUM CHLORIDE,COCO-BETAINE,SALICYLIC ACID,PEG-150 PENTAERYTHRITYL TETRASTEARATE,PEG-6 CAPRYLIC/CAPRIC GLYCERIDES,ZINC GLUCONATE,SODIUM HYDROXIDE,CAPRYLOYL SALICYLIC ACID,TETRASODIUM EDTA,CITRIC ACID,MENTHOL,POLYQUATERNIUM-47,HEXYLENE GLYCOL,SODIUM BENZOATE",
+  "comprobado": "2026-12-27"
+ },
+ "lrp-rosaliac-ar": {
+  "url": "https://www.laroche-posay.es/toleriane/toleriane-rosaliac-ar-concentrado",
+  "nombreEnLaWeb": "Toleriane Rosaliac AR Concentrado Antirojeces | Crema para la Rosácea",
+  "codigoBarras": "3337875807043",
+  "ingredientes": "AQUA /WATER / EAU • GLYCERIN • ISOSTEARYL NEOPENTANOATE • BUTYLENE GLYCOL • BORON NITRIDE • BUTYROSPERMUM PARKII BUTTER / SHEA BUTTER • CI 77891 / TITANIUM DIOXIDE • PENTYLENE GLYCOL • HYDROGENATED COCO-GLYCERIDES • POLYSORBATE 20 • ZEA MAYS STARCH / CORN STARCH • SCHISANDRA SPHENANTHERA FRUIT EXTRACT • TIN OXIDE • SORBITAN OLEATE • GLYCERYL ACRYLATE/ACRYLIC ACID COPOLYMER • GLYCERYL STEARATE CITRATE • ISOHEXADECANE • SPHINGOMONAS FERMENT EXTRACT • SILICA • ALUMINUM HYDROXIDE • MANNITOL • AMMONIUM POLYACRYLOYLDIMETHYL TAURATE • HYDROGENATED LECITHIN • CAPRYLYL GLYCOL • CITRIC ACID • TRISODIUM ETHYLENEDIAMINE DISUCCINATE • ACETYL DIPEPTIDE-1 CETYL ESTER • MALTODEXTRIN • POLYSORBATE 80 • ACRYLAMIDE/SODIUMACRYLOYLDIMETHYLTAURATE COPOLYMER • MICA • CI 77288 / CHROMIUM OXIDE GREENS • CI 77491 / IRON OXIDES • CI 77492 / IRON OXIDES • CI 77499 / IRON OXIDES",
+  "comprobado": "2026-12-27"
+ },
+ "vichy-vitamina-c": {
+  "url": "https://www.vichy.es/todos-los-productos/cuidado-de-la-piel/serums-faciales/signos-de-envejecimiento/liftactiv-serum-vitamina-c-20-ml",
+  "nombreEnLaWeb": "LIFTACTIV SÉRUM ILUMINADOR 16% VITAMINA C PURA",
+  "codigoBarras": "3337875796583",
+  "ingredientes": "AQUA / WATER ● ASCORBIC ACID ● GLYCERIN ● SODIUM HYDROXIDE ● PENTYLENE GLYCOL ● LAURETH-23 ● HAEMATOCOCCUS PLUVIALIS EXTRACT ● CARNOSINE ● NEOHESPERIDIN DIHYDROCHALCONE ● SODIUM HYALURONATE ● TRISODIUM ETHYLENEDIAMINE DISUCCINATE ● TOCOPHEROL ● DIPOTASSIUM GLYCYRRHIZATE ● CAPRYLIC/CAPRIC TRIGLYCERIDE ● CAPRYLYL GLYCOL ● CARRAGEENAN ● PHENOXYETHANOL",
+  "comprobado": "2026-12-27"
+ },
+ "vichy-mineral-89-crema": {
+  "url": "https://www.vichy.es/todos-los-productos/cuidado-de-la-piel/cremas-e-hidratantes-faciales/sequedad/mineral-89-crema-hidratante-72h",
+  "nombreEnLaWeb": "MINÉRAL 89 CREMA HIDRATANTE FUNCIÓN BARRERA",
+  "codigoBarras": "3337875831888",
+  "ingredientes": "AQUA / WATER / EAU - GLYCERIN - DICAPRYLYL ETHER - PENTYLENE GLYCOL - POLYGLYCERYL-6 DISTEARATE - NIACINAMIDE - PROPANEDIOL - CETYL ESTERS - JOJOBA ESTERS - CETEARYL ISONONANOATE - SQUALANE - BEHENYL ALCOHOL - ADENOSINE - CAPRYLOYL SALICYLIC ACID - HYDROXYACETOPHENONE - MINERAL SALTS - SODIUM HYALURONATE - TRISODIUM ETHYLENEDIAMINE DISUCCINATE - VITREOSCILLA FERMENT - TOCOPHEROL - ACACIA DECURRENS FLOWER CERA / ACACIA DECURRENS FLOWER WAX - ACRYLAMIDE/SODIUM ACRYLOYLDIMETHYLTAURATE COPOLYMER - CETYL ALCOHOL - HELIANTHUS ANNUUS SEED CERA / SUNFLOWER SEED WAX - HYDROXYPROPYL STARCH PHOSPHATE - ISOHEXADECANE - POLYGLYCERIN-3 - POLYGLYCERYL-3 BEESWAX - POLYSORBATE 80 - SODIUM STEAROYL GLUTAMATE - SORBITAN OLEATE - PARFUM / FRAGRANCE",
+  "comprobado": "2026-12-27"
+ },
+ "vichy-mineral-89-sorbete": {
+  "url": "https://www.vichy.es/todos-los-productos/cuidado-de-la-piel/cremas-e-hidratantes-faciales/sequedad/mineral-89-gel-sorbete-mate-hidratante-48h",
+  "nombreEnLaWeb": "MINÉRAL 89 GEL SORBETE MATE HIDRATANTE 48H",
+  "codigoBarras": "3337875894104",
+  "ingredientes": "AQUA / WATER / EAU, GLYCERIN, ALCOHOL DENAT., NIACINAMIDE, BUTYLENE GLYCOL, SODIUM CARBOMER, SQUALANE, CITRIC ACID, HYDROXYACETOPHENONE, MINERAL SALTS, SODIUM HYALURONATE, SODIUM HYDROXIDE, TRISODIUM ETHYLENEDIAMINE DISUCCINATE, DIPOTASSIUM GLYCYRRHIZATE, SILICA, BIOSACCHARIDE GUM-1, CAPRYLYL GLYCOL, GLYCERYL ISOSTEARATE, MALTODEXTRIN, XANTHAN GUM, SALICYLIC ACID.",
+  "comprobado": "2026-12-27"
+ },
+ "vichy-normaderm-serum": {
+  "url": "https://www.vichy.es/todos-los-productos/cuidado-de-la-piel/serums-faciales/acne/normaderm-serum-antiimperfecciones-probio-bha",
+  "nombreEnLaWeb": "NORMADERM Sérum Antimperfecciones Probio-BHA",
+  "codigoBarras": "3337875791984",
+  "ingredientes": "AQUA / WATER • ALCOHOL DENAT. • HYDROXYETHYLPIPERAZINE ETHANE SULFONIC ACID • GLYCOLIC ACID • GLYCERIN • PROPANEDIOL • SODIUM HYDROXIDE • PEG/PPG/POLYBUTYLENE GLYCOL-8/5/3 GLYCERIN • SALICYLIC ACID • SODIUM POLYACRYLATE • ADENOSINE • AMMONIUM POLYACRYLOYLDIMETHYL TAURATE • ASCORBYL GLUCOSIDE • VITREOSCILLA FERMENT • TRISODIUM ETHYLENEDIAMINE DISUCCINATE • XANTHAN GUM • PANTHENOL • MENTHOL",
+  "comprobado": "2026-12-27"
+ },
+ "vichy-uv-clear": {
+  "url": "https://www.vichy.es/todos-los-productos/proteccion-solar/protectores-solares/proteccion-uv/capital-soleil-uv-clear",
+  "nombreEnLaWeb": "CAPITAL SOLEIL UV-CLEAR SPF 50+",
+  "codigoBarras": "3337875837149",
+  "ingredientes": "AQUA / WATER / EAU • ALCOHOL DENAT. • DIISOPROPYL SEBACATE • SILICA • ISOPROPYL MYRISTATE • ETHYLHEXYL SALICYLATE • ETHYLHEXYL TRIAZONE • BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE • BUTYL METHOXYDIBENZOYLMETHANE • GLYCERIN • PROPANEDIOL • C12-22 ALKYL ACRYLATE/HYDROXYETHYLACRYLATE COPOLYMER • NIACINAMIDE • DROMETRIZOLE TRISILOXANE • PERLITE • CAPRYLIC/CAPRIC TRIGLYCERIDE • ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER • BUTYLENE GLYCOL • CAPRYLYL GLYCOL • CITRIC ACID • HYDROXYACETOPHENONE • HYDROXYETHYLCELLULOSE • SALICYLIC ACID • SARCOSINE • SILICA SILYLATE • TEREPHTHALYLIDENE DICAMPHOR SULFONIC ACID • TOCOPHEROL • TRIETHANOLAMINE • TRISODIUM ETHYLENEDIAMINE DISUCCINATE • VITREOSCILLA FERMENT • ZINC PCA • PARFUM / FRAGRANCE",
+  "comprobado": "2026-12-27"
+ },
+ "nivea-derma-gel": {
+  "url": "https://www.nivea.es/productos/derma-skin-clear-gel-limpiador-40059009737260244.html",
+  "nombreEnLaWeb": "Derma Skin Clear Gel Limpiador",
+  "codigoBarras": "4005900973726",
+  "ingredientes": "Aqua, Sodium Cocoamphoacetate, Propylene Glycol, Sodium Laureth Sulfate, Sodium Chloride, Citric Acid, Salicylic Acid, Maris Sal, Niacinamide, Sodium Benzoate",
+  "comprobado": "2026-12-27"
+ },
+ "nivea-uv-sensitive": {
+  "url": "https://www.nivea.es/productos/proteccion-facial-uv-sensitive-40060002202770244.html",
+  "nombreEnLaWeb": "Protección Facial UV Sensitive Transpirable SPF 50+",
+  "codigoBarras": "4006000220277",
+  "ingredientes": "Aqua, Propylene Glycol Dicaprylate/Dicaprate, Alcohol Denat., Butyl Methoxydibenzoylmethane, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Glycerin, Ethylhexyl Triazone, Distarch Phosphate, Tapioca Starch, Silica Dimethyl Silylate, Undecane, Glyceryl Stearate Citrate, Phenylbenzimidazole Sulfonic Acid, Oryza Sativa Starch, Glyceryl Stearate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Methylpropanediol, Glycyrrhiza Inflata Root Extract, Panthenol, Tocopheryl Acetate, Tocopherol, Pantolactone, Stearyl Alcohol, Myristyl Myristate, Xanthan Gum, Sodium Hydroxide, Cocoglycerides, Tridecane, Carrageenan, Citric Acid, Ethylhexylglycerin, Hydroxyacetophenone, Trisodium EDTA",
+  "comprobado": "2026-12-27"
+ },
+ "nivea-uv-brillos": {
+  "url": "https://www.nivea.es/productos/proteccion-facial-uv-control-de-brillos-40060002203450244.html",
+  "nombreEnLaWeb": "Protección Facial UV Control de Brillos Transpirable SPF 50+",
+  "codigoBarras": "4006000220345",
+  "ingredientes": "Aqua, Propylene Glycol Dicaprylate/Dicaprate, Alcohol Denat., Butyl Methoxydibenzoylmethane, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Ethylhexyl Triazone, Distarch Phosphate, Tapioca Starch, Silica Dimethyl Silylate, Undecane, Glyceryl Stearate Citrate, Phenylbenzimidazole Sulfonic Acid, Oryza Sativa Starch, Glyceryl Stearate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Glycerin, Glycyrrhiza Inflata Root Extract, Carnitine, Tocopheryl Acetate, Tocopherol, Tridecane, Stearyl Alcohol, Myristyl Myristate, Xanthan Gum, Sodium Hydroxide, Cocoglycerides, Carrageenan, Hydroxyacetophenone, Trisodium EDTA, Phenoxyethanol, Parfum",
+  "comprobado": "2026-12-27"
+ },
+ "nivea-micelar-seca": {
+  "url": "https://www.nivea.es/productos/agua-micelar-piel-seca-40059003512580244.html",
+  "nombreEnLaWeb": "Agua Micelar Suave Piel Seca / Sensible",
+  "codigoBarras": "4005900351258",
+  "ingredientes": "Aqua, PEG-40 Hydrogenated Castor Oil, Glycine, Prunus Amygdalus Dulcis Oil, Panthenol, Glycerin, Sorbitol, Pantolactone, Decyl Glucoside, Disodium Cocoyl Glutamate, Propylene Glycol, 1,2-Hexanediol, Citric Acid, Poloxamer 124, Trisodium EDTA, Polyquaternium-10, Phenoxyethanol, Cetrimonium Chloride, BHT",
+  "comprobado": "2026-12-27"
+ },
+ "cetaphil-locion-limpiadora": {
+  "url": "https://www.cetaphil.es/locion/cetaphil-loci%C3%B3n-limpiadora/3499320013888.html",
+  "nombreEnLaWeb": "Cetaphil Loción Limpiadora",
+  "codigoBarras": null,
+  "ingredientes": "Aqua, Glycerin, Cetearyl Alcohol, Panthenol, Niacinamide, Pantolactone, Xanthan Gum, Sodium Cocoyl Isethionate, Sodium Benzoate, Citric Acid. FIL.1747.V00",
+  "comprobado": "2026-12-27"
+ },
+ "cetaphil-gel-limpiador": {
+  "url": "https://www.cetaphil.es/limpieza-facial/cetaphil-gel-limpiador-facial/3499320014047.html",
+  "nombreEnLaWeb": "Cetaphil Gel Limpiador Facial",
+  "codigoBarras": null,
+  "ingredientes": "AQUA, GLYCERIN, COCAMIDOPROPYL BETAINE, DISODIUM LAURETH SULFOSUCCINATE, SODIUM COCOAMPHOACETATE, PANTHENOL, NIACINAMIDE, PANTOLACTONE, ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER, SODIUM BENZOATE, PARFUM, AMYL CINNAMAL, CITRONELLOL, GERANIOL, HYDROXYCITRONELLAL, LINALOOL, SODIUM CHLORIDE, CITRIC ACID. FIL.1744.V00",
+  "comprobado": "2026-12-27"
+ },
+ "cetaphil-crema-dia": {
+  "url": "https://www.cetaphil.es/hidratantes-faciales/cetaphil-hidratante-facial-de-d%C3%ADa/ES_3499320009867.html",
+  "nombreEnLaWeb": "Cetaphil Hidratante Facial de Día",
+  "codigoBarras": "3499320009867",
+  "ingredientes": "Aqua, Dicaprylyl Carbonate, Cyclopentasiloxane, Glycerin, Hydroxyethyl Urea, Glyceryl Stearate, Peg-100 Stearate, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Caprylyl Glycol, Cetyl Alcohol, Erythritol, Glycine Soja Oil, Homarine Hcl, Hydrolyzed Hyaluronic Acid, Phenoxyethanol, Potassium Sorbate, Sodium Benzoate, Sodium Hydroxide, Sodium Pca, Tocopherol. FIL.1407.V00",
+  "comprobado": "2026-12-27"
+ },
+ "cetaphil-sa-limpiador": {
+  "url": "https://www.cetaphil.es/limpieza-facial/cetaphil%C2%AE-sa-limpiador-exfoliante-suave/3499320014049.html",
+  "nombreEnLaWeb": "Cetaphil® SA Limpiador Exfoliante Suave",
+  "codigoBarras": null,
+  "ingredientes": "AQUA, GLYCERIN, COCAMIDOPROPYL BETAINE, COCO-GLUCOSIDE, GLUCONOLACTONE, BETAINE, PEG-120 METHYL GLUCOSE DIOLEATE, SODIUM COCOAMPHOACETATE, GLYCERETH-26, PANTHENOL, MANDELIC ACID, SODIUM CITRATE, SODIUM HYDROXIDE, PHENOXYETHANOL, CITRIC ACID, ETHYLHEXYLGLYCERIN, DISODIUM EDTA, NIACINAMIDE, SALICYLIC ACID, PANTOLACTONE, TOCOPHEROL, HELIANTHUS ANNUUS SEED OIL. FIL.1904.V01",
+  "comprobado": "2026-12-27"
+ },
+ "the-ordinary-ascorbyl-12": {
+  "url": "https://theordinary.com/es-es/ascorbyl-glucoside-solution-12-vitamin-c-100405.html",
+  "nombreEnLaWeb": "Ascorbyl Glucoside Solution 12%",
+  "codigoBarras": null,
+  "ingredientes": "Aqua (Water), Ascorbyl Glucoside, Propanediol, Aminomethyl Propanol, Triethanolamine, Isoceteth-20, Xanthan Gum, Dimethyl Isosorbide, Ethoxydiglycol, Trisodium Ethylenediamine Disuccinate, 1,2-Hexanediol, Caprylyl Glycol.",
+  "comprobado": "2026-12-27"
+ },
+ "the-ordinary-glucoside-limpiador": {
+  "url": "https://theordinary.com/es-es/glucoside-foaming-face-cleanser-100616.html",
+  "nombreEnLaWeb": "Glucoside Foaming Cleanser",
+  "codigoBarras": null,
+  "ingredientes": "Aqua (Water), Decyl Glucoside, Coco Glucoside, Xanthan Gum, Tocopherol, Phytic Acid, Benzyl Alcohol, Ethylhexylglycerin.",
+  "comprobado": "2026-12-27"
+ },
+ "the-ordinary-glicolipidos-limpiador": {
+  "url": "https://theordinary.com/es-es/glycolipid-cream-face-cleanser-100615.html",
+  "nombreEnLaWeb": "Glycolipid Cream Cleanser",
+  "codigoBarras": null,
+  "ingredientes": "Aqua (Water), Behenyl Alcohol, Polyglyceryl-2 Stearate, Glycolipids, Pentylene Glycol, Polyglyceryl-6 Dicaprate, Glyceryl Stearate, Stearyl Alcohol, Diutan Gum, Polyacrylate Crosspolymer-6, Sodium Phytate, Phytic Acid, Trisodium Ethylenediamine Disuccinate, Sodium Benzoate, Phenoxyethanol, Chlorphenesin.",
+  "comprobado": "2026-12-27"
+ },
+ "the-ordinary-lactico-5": {
+  "url": "https://theordinary.com/es-es/lactic-acid-5-ha-exfoliator-100427.html",
+  "nombreEnLaWeb": "Lactic Acid 5% + HA",
+  "codigoBarras": null,
+  "ingredientes": "Aqua (Water), Lactic Acid, Glycerin, Pentylene Glycol, Propanediol, Sodium Hyaluronate Crosspolymer, Tasmannia Lanceolata Fruit/Leaf Extract, Acacia Senegal Gum, Xanthan Gum, Isoceteth-20, Trisodium Ethylenediamine Disuccinate, Sodium Hydroxide, Ethylhexylglycerin, 1,2-Hexanediol, Caprylyl Glycol.",
+  "comprobado": "2026-12-27"
+ },
+ "the-ordinary-beta-glucano": {
+  "url": "https://theordinary.com/es-es/natural-moisturizing-factors-beta-glucan-moisturizer-100612.html",
+  "nombreEnLaWeb": "Natural Moisturizing Factors + Beta Glucan",
+  "codigoBarras": null,
+  "ingredientes": "Aqua (Water), PPG-24-Glycereth-24, Propanediol, Betaine, Beta-Glucan, Arginine, Glycine, Alanine, Serine, Proline, Threonine, Glutamic Acid, Lysine HCl, Glucose, Maltose, Fructose, Trehalose, Xylitol, Anhydroxylitol, Xylitylglucoside, Sodium PCA, PCA, Sodium Lactate, Urea, Allantoin, Sodium Hyaluronate, Phospholipids, Sphingolipids, Glycerin, Pentylene Glycol, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Sodium Hydroxide, Sodium Chloride, Sodium Citrate, Citric Acid, Tocopherol, P-Anisic Acid, Aminomethyl Propanol, Phenoxyethanol, Chlorphenesin.",
+  "comprobado": "2026-12-27"
+ },
+ "the-ordinary-fitoceramidas": {
+  "url": "https://theordinary.com/es-es/natural-moisturizing-factors-phytoceramides-moisturizer-100610.html",
+  "nombreEnLaWeb": "Natural Moisturizing Factors + PhytoCeramides",
+  "codigoBarras": null,
+  "ingredientes": "Aqua (Water), Caprylic/Capric Triglyceride, Cetyl Ethylhexanoate, Isodecyl Neopentanoate, Glycerin, Propanediol, Polyglyceryl-6 Polyricinoleate, Hydrogenated Vegetable Oil, Polyglyceryl-2 Isostearate, Isosorbide Dicaprylate, Disteardimonium Hectorite, Phytosteryl Canola Glycerides, Glycosphingolipids, Glycolipids, Linoleic Acid, Oleic Acid, Palmitic Acid, Stearic Acid, Arginine, Glycine, Alanine, Serine, Proline, Threonine, Glutamic Acid, Lysine HCl, Betaine, Xylitylglucoside, Anhydroxylitol, Xylitol, Glucose, Maltose, Fructose, Trehalose, Sodium PCA, PCA, Sodium Lactate, Urea, Allantoin, Sodium Hyaluronate, Lecithin, Triolein, Dimethyl Isosorbide, Pentylene Glycol, Tocopherol, Hydroxymethoxyphenyl Decanone, Citric Acid, Trisodium Ethylenediamine Disuccinate, Magnesium Sulfate, Sodium Chloride, Sodium Hydroxide, Phenoxyethanol, Chlorphenesin.",
+  "comprobado": "2026-12-27"
+ },
+ "the-ordinary-uv-45": {
+  "url": "https://theordinary.com/es-es/uv-filters-spf-45-serum-100720.html",
+  "nombreEnLaWeb": "UV Filters SPF 45 Serum",
+  "codigoBarras": null,
+  "ingredientes": "Aqua/Water/Eau, Isododecane, Octocrylene, Dimethicone/Vinyl Dimethicone Crosspolymer, Homosalate, Butyloctyl Salicylate, Ethylhexyl Salicylate, Diethylhexyl 2,6-naphthalate, Tri(Polyglyceryl-3/Lauryl) Hydrogenated Trilinoleate, Butyl Methoxydibenzoylmethane, Poly C10-30 Alkyl Acrylate, Acetyl Carnosine, Biosaccharide Gum-2, Phospholipids, Sphingolipids, Glycerin, Propanediol, Pentylene Glycol, Magnesium Sulfate, p-Anisic acid, Sodium Citrate, Tocopherol, Trisodium Ethylenediamine Disuccinate, Phenoxyethanol, Chlorphenesin.",
+  "comprobado": "2026-12-27"
+ },
+ "the-ordinary-retinol-03": {
+  "url": "https://theordinary.com/es-es/retinol-03-emulsion-100751.html",
+  "nombreEnLaWeb": "Retinol 0.3% Emulsion",
+  "codigoBarras": null,
+  "ingredientes": "Aqua/Water/Eau, Caprylic/Capric Triglyceride, Coco-Caprylate/Caprate, Glycerin, Isopentyldiol, Retinol, Bisabolol, Biosaccharide Gum-1, Crambe Abyssinica Seed Oil, Cetyl Palmitate, Cetearyl Alcohol, Glyceryl Stearate, Caesalpinia Spinosa Gum, Pentylene Glycol, Polyacrylate Crosspolymer-6, Sodium Polyacrylate, Hydroxypropyl Starch Phosphate, Maltodextrin, Ceteareth-12, Ceteareth-20, Ceteth-20, Isoceteth-20, Tocopherol, Pentaerythrityl Tetra-di-t-butyl Hydroxyhydrocinnamate, Polysorbate 20, Trisodium Ethylenediamine Disuccinate, Citric Acid, Sodium Citrate, Ethylhexylglycerin, Phenoxyethanol, Chlorphenesin.",
+  "comprobado": "2026-12-27"
+ },
+ "the-ordinary-salicilico-2-agua": {
+  "url": "https://theordinary.com/es-es/salicylic-acid-2-solution-exfoliator-100619.html",
+  "nombreEnLaWeb": "Salicylic Acid 2% Solution",
+  "codigoBarras": null,
+  "ingredientes": "Aqua (Water), Saccharide Isomerate, Cocamidopropyl Dimethylamine, Salicylic Acid, Hydroxyethylcellulose, Polysorbate 20, Citric Acid, Sodium Citrate, Sodium Hydroxide, Phenoxyethanol, Chlorphenesin.",
+  "comprobado": "2026-12-27"
  }
 }

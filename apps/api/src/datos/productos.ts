@@ -1,8 +1,8 @@
-// ARCHIVO GENERADO por scripts/catalogo/generar-catalogo.mjs (2026-12-21). No editar a mano.
+// ARCHIVO GENERADO por scripts/catalogo/generar-catalogo.mjs (2026-12-27). No editar a mano.
 // Ingredientes: fichas de Open Beauty Facts o, si no hay ficha completa, la web oficial
 // de la marca (ver fuenteIngredientes). Los ingredientes clave y "sinFragancia" se
-// detectaron automáticamente en la lista INCI. Los precios son ESTIMACIONES pendientes
-// de comprobar. Imágenes: Open Beauty Facts, licencia CC BY-SA 3.0.
+// detectaron automáticamente en la lista INCI. Los precios son orientativos: "comprobado" si
+// se vio en una tienda española en esa fecha y "estimado" si es aproximado. Imágenes: Open Beauty Facts, licencia CC BY-SA 3.0.
 import type { Producto } from "@skincare/contrato";
 
 export const PRODUCTOS: readonly Producto[] = [
@@ -180,6 +180,42 @@ export const PRODUCTOS: readonly Producto[] = [
       "url": "https://world.openbeautyfacts.org/product/3600541744523",
       "codigoBarras": "3600541744523",
       "comprobado": "2026-12-21"
+    }
+  },
+  {
+    "id": "nivea-micelar-seca",
+    "marca": "Nivea",
+    "nombre": "Agua Micelar Suave Piel Seca y Sensible",
+    "categoria": "desmaquillante",
+    "descripcion": "Desmaquilla sin perfume y sin gastar mucho; con pantenol.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "sensible"
+    ],
+    "ingredientesClave": [
+      "pantenol"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 5.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "supermercado",
+      "perfumeria"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/400/590/035/1258/front_es.3.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/4005900351258",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://www.nivea.es/productos/agua-micelar-piel-seca-40059003512580244.html",
+      "codigoBarras": "4005900351258",
+      "comprobado": "2026-12-27"
     }
   },
   {
@@ -669,6 +705,334 @@ export const PRODUCTOS: readonly Producto[] = [
       "url": "https://world.openbeautyfacts.org/product/8480000468772",
       "codigoBarras": "8480000468772",
       "comprobado": "2026-12-21"
+    }
+  },
+  {
+    "id": "cerave-aceite-limpiador",
+    "marca": "CeraVe",
+    "nombre": "Limpiador en Aceite Espumoso Hidratante",
+    "categoria": "limpiador",
+    "descripcion": "Aceite que hace espuma suave, con ceramidas; para piel seca o muy seca.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "sensible"
+    ],
+    "ingredientesClave": [
+      "ceramidas",
+      "acido-hialuronico",
+      "escualano"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 16.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/577/3447/front_en.8.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337875773447",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://www.cerave.es/todos-los-productos/limpiadores/aceite-limpiador-espumoso",
+      "codigoBarras": "3337875773447",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "lrp-toleriane-dermolimpiador",
+    "marca": "La Roche-Posay",
+    "nombre": "Toleriane Dermolimpiador",
+    "categoria": "limpiador",
+    "descripcion": "Leche limpiadora de fórmula muy corta para piel sensible o reactiva.",
+    "tiposPiel": [
+      "sensible",
+      "seca",
+      "normal"
+    ],
+    "ingredientesClave": [],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 21.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/241/1830/front_fr.3.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337872411830",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://www.laroche-posay.es/toleriane/toleriane-dermolimpiador",
+      "codigoBarras": "3337872411830",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "lrp-toleriane-crema-limpiadora",
+    "marca": "La Roche-Posay",
+    "nombre": "Toleriane Crema Limpiadora",
+    "categoria": "limpiador",
+    "descripcion": "Limpiador cremoso con ceramidas y niacinamida que no reseca.",
+    "tiposPiel": [
+      "sensible",
+      "seca",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "ceramidas",
+      "pantenol",
+      "niacinamida"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 22,
+      "tipo": "estimado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/554/5778/front_en.9.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337875545778",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://www.laroche-posay.es/toleriane/toleriane-crema-limpiadora",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "lrp-effaclar-micro-exfoliante",
+    "marca": "La Roche-Posay",
+    "nombre": "Effaclar Gel Purificante Micro-Exfoliante",
+    "categoria": "limpiador",
+    "descripcion": "Gel con ácido salicílico para piel grasa con granitos y puntos negros.",
+    "tiposPiel": [
+      "grasa",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "zinc",
+      "acido-salicilico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 17.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.laroche-posay.es/effaclar/effaclar-gel-purificante-micro-exfoliante",
+      "codigoBarras": "3337875708265",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "nivea-derma-gel",
+    "marca": "Nivea",
+    "nombre": "Derma Skin Clear Gel Limpiador",
+    "categoria": "limpiador",
+    "descripcion": "Gel barato con ácido salicílico y niacinamida para piel con granitos.",
+    "tiposPiel": [
+      "grasa",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "niacinamida",
+      "acido-salicilico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 7.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "supermercado",
+      "perfumeria"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.nivea.es/productos/derma-skin-clear-gel-limpiador-40059009737260244.html",
+      "codigoBarras": "4005900973726",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "cetaphil-locion-limpiadora",
+    "marca": "Cetaphil",
+    "nombre": "Loción Limpiadora",
+    "categoria": "limpiador",
+    "descripcion": "Limpia sin espuma ni perfume; muy suave para piel seca y sensible.",
+    "tiposPiel": [
+      "seca",
+      "sensible",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "pantenol",
+      "niacinamida"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 12,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.cetaphil.es/locion/cetaphil-loci%C3%B3n-limpiadora/3499320013888.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "cetaphil-gel-limpiador",
+    "marca": "Cetaphil",
+    "nombre": "Gel Limpiador Facial",
+    "categoria": "limpiador",
+    "descripcion": "Gel suave para el exceso de grasa sin dejar la piel tirante.",
+    "tiposPiel": [
+      "mixta",
+      "grasa",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "pantenol",
+      "niacinamida"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 10.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.cetaphil.es/limpieza-facial/cetaphil-gel-limpiador-facial/3499320014047.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "cetaphil-sa-limpiador",
+    "marca": "Cetaphil",
+    "nombre": "SA Limpiador Exfoliante Suave",
+    "categoria": "limpiador",
+    "descripcion": "Limpiador con ácidos suaves para piel áspera o con granitos; sin perfume.",
+    "tiposPiel": [
+      "normal",
+      "mixta",
+      "grasa"
+    ],
+    "ingredientesClave": [
+      "pantenol",
+      "niacinamida",
+      "acido-salicilico",
+      "aha"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 12,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.cetaphil.es/limpieza-facial/cetaphil%C2%AE-sa-limpiador-exfoliante-suave/3499320014049.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "the-ordinary-glucoside-limpiador",
+    "marca": "The Ordinary",
+    "nombre": "Glucoside Foaming Cleanser",
+    "categoria": "limpiador",
+    "descripcion": "Gel espumoso sencillo y económico, sin perfume.",
+    "tiposPiel": [
+      "normal",
+      "mixta",
+      "grasa"
+    ],
+    "ingredientesClave": [],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 7.1,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://theordinary.com/es-es/glucoside-foaming-face-cleanser-100616.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "the-ordinary-glicolipidos-limpiador",
+    "marca": "The Ordinary",
+    "nombre": "Glycolipid Cream Cleanser",
+    "categoria": "limpiador",
+    "descripcion": "Limpiador en crema económico y sin perfume para piel seca.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "sensible"
+    ],
+    "ingredientesClave": [],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 7.1,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://theordinary.com/es-es/glycolipid-cream-face-cleanser-100615.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
     }
   },
   {
@@ -1177,6 +1541,202 @@ export const PRODUCTOS: readonly Producto[] = [
     }
   },
   {
+    "id": "lrp-rosaliac-ar",
+    "marca": "La Roche-Posay",
+    "nombre": "Toleriane Rosaliac AR Concentrado",
+    "categoria": "hidratante",
+    "descripcion": "Crema calmante con un tono verdoso que disimula las rojeces.",
+    "tiposPiel": [
+      "sensible",
+      "normal",
+      "mixta",
+      "seca"
+    ],
+    "ingredientesClave": [],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 27.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.laroche-posay.es/toleriane/toleriane-rosaliac-ar-concentrado",
+      "codigoBarras": "3337875807043",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "vichy-mineral-89-crema",
+    "marca": "Vichy",
+    "nombre": "Minéral 89 Crema Hidratante 72h Ligera",
+    "categoria": "hidratante",
+    "descripcion": "Crema ligera con ácido hialurónico, niacinamida y escualano.",
+    "tiposPiel": [
+      "normal",
+      "mixta",
+      "seca"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico",
+      "escualano",
+      "niacinamida",
+      "acido-salicilico"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 23.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/583/1888/front_fr.3.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337875831888",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://www.vichy.es/todos-los-productos/cuidado-de-la-piel/cremas-e-hidratantes-faciales/sequedad/mineral-89-crema-hidratante-72h",
+      "codigoBarras": "3337875831888",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "vichy-mineral-89-sorbete",
+    "marca": "Vichy",
+    "nombre": "Minéral 89 Gel Sorbete Mate",
+    "categoria": "hidratante",
+    "descripcion": "Gel fresco que hidrata y deja acabado mate.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico",
+      "escualano",
+      "niacinamida",
+      "acido-salicilico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 24.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.vichy.es/todos-los-productos/cuidado-de-la-piel/cremas-e-hidratantes-faciales/sequedad/mineral-89-gel-sorbete-mate-hidratante-48h",
+      "codigoBarras": "3337875894104",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "cetaphil-crema-dia",
+    "marca": "Cetaphil",
+    "nombre": "Hidratante Facial de Día",
+    "categoria": "hidratante",
+    "descripcion": "Loción ligera de día para piel seca o sensible, sin perfume.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "sensible"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 18.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.cetaphil.es/hidratantes-faciales/cetaphil-hidratante-facial-de-d%C3%ADa/ES_3499320009867.html",
+      "codigoBarras": "3499320009867",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "the-ordinary-beta-glucano",
+    "marca": "The Ordinary",
+    "nombre": "Natural Moisturizing Factors + Beta Glucan",
+    "categoria": "hidratante",
+    "descripcion": "Gel hidratante ligero, económico y sin perfume.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 7,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://theordinary.com/es-es/natural-moisturizing-factors-beta-glucan-moisturizer-100612.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "the-ordinary-fitoceramidas",
+    "marca": "The Ordinary",
+    "nombre": "Natural Moisturizing Factors + PhytoCeramides",
+    "categoria": "hidratante",
+    "descripcion": "Crema nutritiva con lípidos vegetales para piel seca.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "sensible"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 11.6,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://theordinary.com/es-es/natural-moisturizing-factors-phytoceramides-moisturizer-100610.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
     "id": "vichy-mineral-89",
     "marca": "Vichy",
     "nombre": "Minéral 89 Sérum",
@@ -1443,6 +2003,179 @@ export const PRODUCTOS: readonly Producto[] = [
     }
   },
   {
+    "id": "cerave-serum-vitamina-c",
+    "marca": "CeraVe",
+    "nombre": "Skin Renewing Sérum con Vitamina C",
+    "categoria": "serum",
+    "descripcion": "Vitamina C pura con ceramidas y ácido hialurónico; sin perfume.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "mixta",
+      "grasa",
+      "sensible"
+    ],
+    "ingredientesClave": [
+      "ceramidas",
+      "acido-hialuronico",
+      "pantenol",
+      "vitamina-c"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 27.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.cerave.es/todos-los-productos/antiedad/serum-con-vitamina-c-skin-renewing",
+      "codigoBarras": "3337875903196",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "vichy-vitamina-c",
+    "marca": "Vichy",
+    "nombre": "Liftactiv Sérum Iluminador 16% Vitamina C Pura",
+    "categoria": "serum",
+    "descripcion": "Sérum concentrado de vitamina C pura para luminosidad; sin perfume.",
+    "tiposPiel": [
+      "normal",
+      "seca",
+      "mixta",
+      "grasa"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico",
+      "vitamina-c"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 32.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.vichy.es/todos-los-productos/cuidado-de-la-piel/serums-faciales/signos-de-envejecimiento/liftactiv-serum-vitamina-c-20-ml",
+      "codigoBarras": "3337875796583",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "the-ordinary-ascorbyl-12",
+    "marca": "The Ordinary",
+    "nombre": "Ascorbyl Glucoside Solution 12%",
+    "categoria": "serum",
+    "descripcion": "Derivado suave de la vitamina C para luminosidad; sin perfume.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "mixta",
+      "grasa",
+      "sensible"
+    ],
+    "ingredientesClave": [
+      "vitamina-c"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 17,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://theordinary.com/es-es/ascorbyl-glucoside-solution-12-vitamin-c-100405.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "lrp-retinol-b3",
+    "marca": "La Roche-Posay",
+    "nombre": "Retinol B3 Sérum",
+    "categoria": "serum",
+    "descripcion": "Retinol con niacinamida para arrugas y tono desigual.",
+    "tiposPiel": [
+      "normal",
+      "seca",
+      "mixta",
+      "grasa"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico",
+      "niacinamida",
+      "retinoide"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 39.99,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/569/4469/front_en.7.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337875694469",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://www.laroche-posay.es/retinol/retinol-b3-serum",
+      "codigoBarras": "3337875694469",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "the-ordinary-retinol-03",
+    "marca": "The Ordinary",
+    "nombre": "Retinol 0.3% Emulsion",
+    "categoria": "serum",
+    "descripcion": "Retinol en emulsión económico y sin perfume.",
+    "tiposPiel": [
+      "normal",
+      "seca",
+      "mixta",
+      "grasa"
+    ],
+    "ingredientesClave": [
+      "retinoide"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 10.1,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://theordinary.com/es-es/retinol-03-emulsion-100751.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
     "id": "lrp-effaclar-duo",
     "marca": "La Roche-Posay",
     "nombre": "Effaclar Duo+",
@@ -1624,6 +2357,146 @@ export const PRODUCTOS: readonly Producto[] = [
     }
   },
   {
+    "id": "cerave-gel-imperfecciones",
+    "marca": "CeraVe",
+    "nombre": "Gel Control Imperfecciones",
+    "categoria": "tratamiento",
+    "descripcion": "Gel con ácidos y niacinamida para granitos y poros; sin perfume.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "ceramidas",
+      "acido-hialuronico",
+      "niacinamida",
+      "acido-salicilico",
+      "aha"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 16,
+      "tipo": "estimado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/578/2357/front_en.7.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337875782357",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://www.cerave.es/todos-los-productos/control-de-imperfecciones/gel-control-imperfecciones",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "lrp-effaclar-serum",
+    "marca": "La Roche-Posay",
+    "nombre": "Effaclar Sérum Ultra Concentrado",
+    "categoria": "tratamiento",
+    "descripcion": "Sérum de noche con ácidos y niacinamida para granitos y marcas.",
+    "tiposPiel": [
+      "grasa",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "niacinamida",
+      "acido-salicilico",
+      "aha"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 29.95,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.laroche-posay.es/effaclar/effaclar-ultra-concentrated-serum",
+      "codigoBarras": "3337875722827",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "vichy-normaderm-serum",
+    "marca": "Vichy",
+    "nombre": "Normaderm Sérum Probio-BHA",
+    "categoria": "tratamiento",
+    "descripcion": "Sérum con ácidos salicílico y glicólico para piel grasa con granitos.",
+    "tiposPiel": [
+      "grasa",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "pantenol",
+      "acido-salicilico",
+      "aha"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 23,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/579/1984/front_en.3.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337875791984",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://www.vichy.es/todos-los-productos/cuidado-de-la-piel/serums-faciales/acne/normaderm-serum-antiimperfecciones-probio-bha",
+      "codigoBarras": "3337875791984",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "the-ordinary-salicilico-2-agua",
+    "marca": "The Ordinary",
+    "nombre": "Salicylic Acid 2% Solution",
+    "categoria": "tratamiento",
+    "descripcion": "Sérum acuoso de ácido salicílico para granitos y puntos negros.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "acido-salicilico"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 7.5,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://theordinary.com/es-es/salicylic-acid-2-solution-exfoliator-100619.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
     "id": "the-ordinary-lactico-10",
     "marca": "The Ordinary",
     "nombre": "Lactic Acid 10% + HA",
@@ -1694,6 +2567,39 @@ export const PRODUCTOS: readonly Producto[] = [
       "url": "https://world.openbeautyfacts.org/product/0769915190977",
       "codigoBarras": "0769915190977",
       "comprobado": "2026-12-21"
+    }
+  },
+  {
+    "id": "the-ordinary-lactico-5",
+    "marca": "The Ordinary",
+    "nombre": "Lactic Acid 5% + HA",
+    "categoria": "exfoliante",
+    "descripcion": "La versión más suave del ácido láctico, para empezar a exfoliar.",
+    "tiposPiel": [
+      "sensible",
+      "normal",
+      "seca",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "acido-hialuronico",
+      "aha"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 9.3,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://theordinary.com/es-es/lactic-acid-5-ha-exfoliator-100427.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
     }
   },
   {
@@ -1924,6 +2830,208 @@ export const PRODUCTOS: readonly Producto[] = [
       "url": "https://world.openbeautyfacts.org/product/8809913830450",
       "codigoBarras": "8809913830450",
       "comprobado": "2026-12-21"
+    }
+  },
+  {
+    "id": "lrp-anthelios-uvmune-fluido",
+    "marca": "La Roche-Posay",
+    "nombre": "Anthelios UVMune 400 Fluido Invisible SPF 50+",
+    "categoria": "fotoprotector",
+    "descripcion": "Protector muy alto, fluido e invisible, sin perfume.",
+    "tiposPiel": [
+      "seca",
+      "normal",
+      "mixta",
+      "grasa",
+      "sensible"
+    ],
+    "ingredientesClave": [
+      "filtros-solares"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 17.1,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/333/787/579/7597/front_fr.10.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/3337875797597",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://www.laroche-posay.es/anthelios/anthelios-uvmune-400-fluido-invisible-spf-50-plus-sin-perfume",
+      "codigoBarras": "3337875797597",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "lrp-anthelios-oil-control",
+    "marca": "La Roche-Posay",
+    "nombre": "Anthelios UVMune 400 Oil Control Gel-Crema SPF 50+",
+    "categoria": "fotoprotector",
+    "descripcion": "Protector muy alto con acabado mate para piel grasa.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "sensible"
+    ],
+    "ingredientesClave": [
+      "filtros-solares",
+      "zinc"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 17.9,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.laroche-posay.es/anthelios/anthelios-uvmune-400-oil-control-gel-crema-spf-50-plus-sin-perfume",
+      "codigoBarras": "3337875546430",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "vichy-uv-clear",
+    "marca": "Vichy",
+    "nombre": "Capital Soleil UV-Clear SPF 50+",
+    "categoria": "fotoprotector",
+    "descripcion": "Protector fluido con niacinamida y ácido salicílico para piel con granitos.",
+    "tiposPiel": [
+      "grasa",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "filtros-solares",
+      "niacinamida",
+      "zinc",
+      "acido-salicilico"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 22.95,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "farmacia",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.vichy.es/todos-los-productos/proteccion-solar/protectores-solares/proteccion-uv/capital-soleil-uv-clear",
+      "codigoBarras": "3337875837149",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "nivea-uv-sensitive",
+    "marca": "Nivea",
+    "nombre": "Protección Facial UV Sensitive SPF 50+",
+    "categoria": "fotoprotector",
+    "descripcion": "Protector económico y sin perfume para piel sensible.",
+    "tiposPiel": [
+      "sensible",
+      "seca",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "filtros-solares",
+      "pantenol"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 12.7,
+      "tipo": "estimado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "supermercado",
+      "perfumeria"
+    ],
+    "imagen": {
+      "url": "https://images.openbeautyfacts.org/images/products/400/600/022/0277/front_es.3.400.jpg",
+      "fuenteUrl": "https://world.openbeautyfacts.org/product/4006000220277",
+      "autoria": "Colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0"
+    },
+    "fuenteIngredientes": {
+      "url": "https://www.nivea.es/productos/proteccion-facial-uv-sensitive-40060002202770244.html",
+      "codigoBarras": "4006000220277",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "nivea-uv-brillos",
+    "marca": "Nivea",
+    "nombre": "Protección Facial UV Control de Brillos SPF 50+",
+    "categoria": "fotoprotector",
+    "descripcion": "Protector económico con acabado mate para piel grasa.",
+    "tiposPiel": [
+      "grasa",
+      "mixta",
+      "normal"
+    ],
+    "ingredientesClave": [
+      "filtros-solares"
+    ],
+    "sinFragancia": false,
+    "precio": {
+      "euros": 11,
+      "tipo": "estimado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "supermercado",
+      "perfumeria"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://www.nivea.es/productos/proteccion-facial-uv-control-de-brillos-40060002203450244.html",
+      "codigoBarras": "4006000220345",
+      "comprobado": "2026-12-27"
+    }
+  },
+  {
+    "id": "the-ordinary-uv-45",
+    "marca": "The Ordinary",
+    "nombre": "UV Filters SPF 45 Serum",
+    "categoria": "fotoprotector",
+    "descripcion": "Protector ligero tipo sérum, sin perfume.",
+    "tiposPiel": [
+      "normal",
+      "seca",
+      "mixta"
+    ],
+    "ingredientesClave": [
+      "filtros-solares"
+    ],
+    "sinFragancia": true,
+    "precio": {
+      "euros": 19.9,
+      "tipo": "comprobado",
+      "fecha": "2026-12-27"
+    },
+    "dondeComprar": [
+      "perfumeria",
+      "online"
+    ],
+    "imagen": null,
+    "fuenteIngredientes": {
+      "url": "https://theordinary.com/es-es/uv-filters-spf-45-serum-100720.html",
+      "codigoBarras": null,
+      "comprobado": "2026-12-27"
     }
   }
 ];

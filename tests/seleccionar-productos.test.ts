@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { CategoriaPaso, Ingrediente, Perfil, Producto, TipoPiel } from "@skincare/contrato";
 import { generarRutina, type Paso, seleccionarProductos } from "@skincare/motor";
@@ -153,6 +154,18 @@ describe("generarRutina con el catálogo real", () => {
     const rutina = generarRutina({ ...BASE, embarazoOLactancia: true, problemas: ["arrugas", "acne"] }, PRODUCTOS);
     const todos = rutina.pasos.flatMap((p) => [p.recomendado, ...p.alternativas]).filter((o) => o !== null);
     expect(todos.some((o) => o.producto.ingredientesClave.includes("retinoide"))).toBe(false);
+  });
+
+  it("con isotretinoína no sale nada con ácidos exfoliantes en la lista de ingredientes, ni en cantidades pequeñas", () => {
+    const fichas: unknown = JSON.parse(readFileSync(new URL("../scripts/catalogo/fichas-web.json", import.meta.url), "utf8"));
+    for (const tipoPiel of ["seca", "normal", "mixta", "grasa", "sensible"] as const) {
+      const rutina = generarRutina({ ...BASE, tipoPiel, isotretinoinaOral: true, problemas: ["acne"] }, PRODUCTOS);
+      for (const o of rutina.pasos.flatMap((p) => [p.recomendado, ...p.alternativas])) {
+        if (!o) continue;
+        const ficha: unknown = typeof fichas === "object" && fichas !== null ? Reflect.get(fichas, o.producto.id) : undefined;
+        expect(JSON.stringify(ficha ?? ""), o.producto.id).not.toMatch(/salicylic acid|glycolic acid|mandelic acid|retinol/i);
+      }
+    }
   });
 
   it.each([30, 40, 70, 120])("con %i € el total no supera el presupuesto", (presupuesto) => {

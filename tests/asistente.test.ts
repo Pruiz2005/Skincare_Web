@@ -138,7 +138,9 @@ describe("búsqueda de productos", () => {
   });
 
   it("«un sérum» a secas no pone delante los activos que irritan", () => {
-    expect(hablar("quiero un sérum").productos[0]?.id).toBe("vichy-mineral-89");
+    const primero = hablar("quiero un sérum").productos[0];
+    expect(primero?.categoria).toBe("serum");
+    for (const i of ["retinoide", "aha", "acido-salicilico", "acido-azelaico"]) expect(primero?.ingredientesClave).not.toContain(i);
   });
 
   it("reconoce marcas y productos por su nombre", () => {
@@ -148,7 +150,7 @@ describe("búsqueda de productos", () => {
   });
 
   it("no inventa: marcas y productos que no están en el catálogo", () => {
-    for (const m of ["crema de Nivea", "una mascarilla", "contorno de ojos"]) {
+    for (const m of ["crema de Eucerin", "una mascarilla", "contorno de ojos"]) {
       const r = hablar(m);
       expect(r.tipo).toBe("no-entendido");
       expect(r.productos).toEqual([]);
